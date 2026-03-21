@@ -1,0 +1,241 @@
+{
+  "agents": [
+    {
+      "target": "claude",
+      "image_name": "claude",
+      "docker_context": "docker/claude",
+      "dockerfile": "docker/claude/Dockerfile",
+      "version_command": "claude --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "build_args": {
+        "CLAUDE_CODE_CHANNEL": "latest"
+      },
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "github_release",
+          "repo": "anthropics/claude-code"
+        }
+      },
+      "tracked": {
+        "agent_version": "v2.1.79",
+        "image_tag": "2026.03.3",
+        "last_updated": "2026-03-19T05:40:02Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-03-19T05:40:02Z",
+          "image_tag": "2026.03.3",
+          "agent_version": "v2.1.79",
+          "reason": "imported-from-dockerhub"
+        },
+        {
+          "released_at": "2026-03-15T21:30:42Z",
+          "image_tag": "2026.03.2",
+          "agent_version": "v2.1.76",
+          "reason": "imported-from-dockerhub"
+        }
+      ]
+    },
+    {
+      "target": "gemini",
+      "image_name": "gemini",
+      "docker_context": "docker/gemini",
+      "dockerfile": "docker/gemini/Dockerfile",
+      "version_command": "export HOME=/tmp/gemini-home; mkdir -p \"$HOME/.gemini\"; NODE_NO_WARNINGS=1 node /usr/local/bin/gemini --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "npm",
+          "package": "@google/gemini-cli"
+        }
+      },
+      "tracked": {
+        "agent_version": "0.34.0",
+        "image_tag": "next",
+        "last_updated": "2026-03-19T06:01:26Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-03-19T06:01:26Z",
+          "image_tag": "next",
+          "agent_version": "0.34.0",
+          "reason": "imported-from-dockerhub"
+        }
+      ]
+    },
+    {
+      "target": "opencode",
+      "image_name": "opencode",
+      "docker_context": "docker/opencode",
+      "dockerfile": "docker/opencode/Dockerfile",
+      "version_command": "opencode --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "npm",
+          "package": "opencode-ai"
+        }
+      },
+      "tracked": {
+        "agent_version": "1.2.27",
+        "image_tag": "next",
+        "last_updated": "2026-03-19T05:42:46Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-03-19T05:42:46Z",
+          "image_tag": "next",
+          "agent_version": "1.2.27",
+          "reason": "imported-from-dockerhub"
+        }
+      ]
+    },
+    {
+      "target": "devstral",
+      "image_name": "devstral",
+      "docker_context": "docker/devstral",
+      "dockerfile": "docker/devstral/Dockerfile",
+      "version_command": "vibe --version",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "github_release",
+          "repo": "mistralai/mistral-vibe"
+        }
+      },
+      "tracked": {
+        "agent_version": "v2.5.0",
+        "image_tag": "next",
+        "last_updated": "2026-03-16T21:51:01Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-03-16T21:51:01Z",
+          "image_tag": "next",
+          "agent_version": "v2.5.0",
+          "reason": "imported-from-dockerhub"
+        }
+      ]
+    },
+    {
+      "target": "auggie",
+      "image_name": "auggie",
+      "docker_context": "docker/auggie",
+      "dockerfile": "docker/auggie/Dockerfile",
+      "version_command": "auggie --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "npm",
+          "package": "@augmentcode/auggie"
+        }
+      },
+      "tracked": {
+        "agent_version": "0.20.0",
+        "image_tag": "next",
+        "last_updated": "2026-03-19T05:28:09Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-03-19T05:28:09Z",
+          "image_tag": "next",
+          "agent_version": "0.20.0",
+          "reason": "imported-from-dockerhub"
+        }
+      ]
+    },
+    {
+      "target": "copilot",
+      "image_name": "copilot",
+      "docker_context": "docker/copilot",
+      "dockerfile": "docker/copilot/Dockerfile",
+      "version_command": "copilot --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "npm",
+          "package": "@github/copilot"
+        }
+      },
+      "tracked": {
+        "agent_version": "1.0.9",
+        "image_tag": "next",
+        "last_updated": "2026-03-19T05:51:11Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-03-19T05:51:11Z",
+          "image_tag": "next",
+          "agent_version": "1.0.9",
+          "reason": "imported-from-dockerhub"
+        }
+      ]
+    },
+    {
+      "target": "codex",
+      "image_name": "codex",
+      "docker_context": "docker/codex",
+      "dockerfile": "docker/codex/Dockerfile",
+      "version_command": "codex --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "npm",
+          "package": "@openai/codex"
+        }
+      },
+      "tracked": {
+        "agent_version": "0.116.0",
+        "image_tag": "2026.03.3",
+        "last_updated": "2026-03-20T14:48:53Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-03-20T14:48:53Z",
+          "image_tag": "2026.03.3",
+          "agent_version": "0.116.0",
+          "reason": "imported-from-dockerhub"
+        },
+        {
+          "released_at": "2026-03-19T05:37:15Z",
+          "image_tag": "2026.03.2",
+          "agent_version": "0.115.0",
+          "reason": "imported-from-dockerhub"
+        },
+        {
+          "released_at": "2026-03-15T21:00:59Z",
+          "image_tag": "2026.03.1",
+          "agent_version": "0.114.0",
+          "reason": "imported-from-dockerhub"
+        }
+      ]
+    }
+  ]
+}
