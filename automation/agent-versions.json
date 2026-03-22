@@ -47,8 +47,7 @@
       "dockerfile": "docker/gemini/Dockerfile",
       "version_command": "export HOME=/tmp/gemini-home; mkdir -p \"$HOME/.gemini\"; NODE_NO_WARNINGS=1 node /usr/local/bin/gemini --version",
       "platforms": [
-        "linux/amd64",
-        "linux/arm64"
+        "linux/amd64"
       ],
       "automation": {
         "enabled": true,
