@@ -22,10 +22,16 @@
       },
       "tracked": {
         "agent_version": "v2.1.83",
-        "image_tag": "2026.03.5",
-        "last_updated": "2026-03-25T19:59:03Z"
+        "image_tag": "2026.03.6",
+        "last_updated": "2026-03-25T20:35:21Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-03-25T20:35:21Z",
+          "image_tag": "2026.03.6",
+          "agent_version": "v2.1.83",
+          "reason": "Manual force recreate of latest image"
+        },
         {
           "released_at": "2026-03-25T19:59:03Z",
           "image_tag": "2026.03.5",
@@ -70,10 +76,16 @@
       },
       "tracked": {
         "agent_version": "0.35.0",
-        "image_tag": "2026.03.2",
-        "last_updated": "2026-03-25T03:18:30Z"
+        "image_tag": "2026.03.3",
+        "last_updated": "2026-03-25T20:35:21Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-03-25T20:35:21Z",
+          "image_tag": "2026.03.3",
+          "agent_version": "0.35.0",
+          "reason": "Manual force recreate of latest image"
+        },
         {
           "released_at": "2026-03-25T03:18:30Z",
           "image_tag": "2026.03.2",
@@ -113,10 +125,16 @@
       },
       "tracked": {
         "agent_version": "1.3.2",
-        "image_tag": "2026.03.3",
-        "last_updated": "2026-03-25T03:18:30Z"
+        "image_tag": "2026.03.4",
+        "last_updated": "2026-03-25T20:35:21Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-03-25T20:35:21Z",
+          "image_tag": "2026.03.4",
+          "agent_version": "1.3.2",
+          "reason": "Manual force recreate of latest image"
+        },
         {
           "released_at": "2026-03-25T03:18:30Z",
           "image_tag": "2026.03.3",
@@ -161,10 +179,16 @@
       },
       "tracked": {
         "agent_version": "v2.6.2",
-        "image_tag": "2026.03.3",
-        "last_updated": "2026-03-24T03:13:12Z"
+        "image_tag": "2026.03.4",
+        "last_updated": "2026-03-25T20:35:21Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-03-25T20:35:21Z",
+          "image_tag": "2026.03.4",
+          "agent_version": "v2.6.2",
+          "reason": "Manual force recreate of latest image"
+        },
         {
           "released_at": "2026-03-24T03:13:12Z",
           "image_tag": "2026.03.3",
@@ -210,10 +234,16 @@
       },
       "tracked": {
         "agent_version": "0.20.1",
-        "image_tag": "2026.03.1",
-        "last_updated": "2026-03-22T00:18:40Z"
+        "image_tag": "2026.03.2",
+        "last_updated": "2026-03-25T20:35:21Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-03-25T20:35:21Z",
+          "image_tag": "2026.03.2",
+          "agent_version": "0.20.1",
+          "reason": "Manual force recreate of latest image"
+        },
         {
           "released_at": "2026-03-22T00:18:40Z",
           "image_tag": "2026.03.1",
@@ -247,10 +277,16 @@
       },
       "tracked": {
         "agent_version": "1.0.11",
-        "image_tag": "2026.03.2",
-        "last_updated": "2026-03-23T19:13:11Z"
+        "image_tag": "2026.03.3",
+        "last_updated": "2026-03-25T20:35:21Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-03-25T20:35:21Z",
+          "image_tag": "2026.03.3",
+          "agent_version": "1.0.11",
+          "reason": "Manual force recreate of latest image"
+        },
         {
           "released_at": "2026-03-23T19:13:11Z",
           "image_tag": "2026.03.2",
@@ -290,10 +326,16 @@
       },
       "tracked": {
         "agent_version": "0.116.0",
-        "image_tag": "2026.03.3",
-        "last_updated": "2026-03-20T14:48:53Z"
+        "image_tag": "2026.03.4",
+        "last_updated": "2026-03-25T20:35:21Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-03-25T20:35:21Z",
+          "image_tag": "2026.03.4",
+          "agent_version": "0.116.0",
+          "reason": "Manual force recreate of latest image"
+        },
         {
           "released_at": "2026-03-20T14:48:53Z",
           "image_tag": "2026.03.3",
