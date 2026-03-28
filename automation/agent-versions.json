@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.85",
-        "image_tag": "2026.03.9",
-        "last_updated": "2026-03-27T11:50:15Z"
+        "agent_version": "v2.1.86",
+        "image_tag": "2026.03.10",
+        "last_updated": "2026-03-28T03:15:39Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-03-28T03:15:39Z",
+          "image_tag": "2026.03.10",
+          "agent_version": "v2.1.86",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-03-27T11:50:15Z",
           "image_tag": "2026.03.9",

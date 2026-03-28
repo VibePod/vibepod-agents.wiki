@@ -1,14 +1,14 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-03-27T11:50:15Z
+Generated at: 2026-03-28T03:15:39Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.21.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-03-27T11:50:15Z |
-| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.85 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-03-27T11:50:15Z |
+| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.86 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-03-28T03:15:39Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.117.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-03-27T11:50:15Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.12 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-03-27T11:50:15Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.7.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-03-27T11:50:15Z |
@@ -30,6 +30,7 @@ Generated at: 2026-03-27T11:50:15Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.03.10](https://hub.docker.com/r/vibepod/claude/tags?name=2026.03.10) | v2.1.86 | 2026-03-28T03:15:39Z |
 | [2026.03.9](https://hub.docker.com/r/vibepod/claude/tags?name=2026.03.9) | v2.1.85 | 2026-03-27T11:50:15Z |
 | [2026.03.8](https://hub.docker.com/r/vibepod/claude/tags?name=2026.03.8) | v2.1.85 | 2026-03-27T03:29:42Z |
 | [2026.03.7](https://hub.docker.com/r/vibepod/claude/tags?name=2026.03.7) | v2.1.84 | 2026-03-26T03:27:00Z |
