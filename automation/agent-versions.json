@@ -153,11 +153,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.36.0",
-        "image_tag": "2026.04.1",
-        "last_updated": "2026-04-02T03:25:47Z"
+        "agent_version": "0.37.0",
+        "image_tag": "2026.04.2",
+        "last_updated": "2026-04-08T19:40:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-08T19:40:29Z",
+          "image_tag": "2026.04.2",
+          "agent_version": "0.37.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-04-02T03:25:47Z",
           "image_tag": "2026.04.1",
