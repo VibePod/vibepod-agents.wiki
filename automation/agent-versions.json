@@ -183,11 +183,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.37.2",
-        "image_tag": "2026.04.4",
-        "last_updated": "2026-04-14T03:42:05Z"
+        "agent_version": "0.38.0",
+        "image_tag": "2026.04.5",
+        "last_updated": "2026-04-15T03:40:07Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-15T03:40:07Z",
+          "image_tag": "2026.04.5",
+          "agent_version": "0.38.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-04-14T03:42:05Z",
           "image_tag": "2026.04.4",
@@ -280,11 +286,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.4.3",
-        "image_tag": "2026.04.7",
-        "last_updated": "2026-04-13T08:22:35Z"
+        "agent_version": "1.4.4",
+        "image_tag": "2026.04.8",
+        "last_updated": "2026-04-15T03:40:07Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-15T03:40:07Z",
+          "image_tag": "2026.04.8",
+          "agent_version": "1.4.4",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-04-13T08:22:35Z",
           "image_tag": "2026.04.7",
@@ -521,11 +533,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.23.0",
-        "image_tag": "2026.04.2",
-        "last_updated": "2026-04-08T03:32:19Z"
+        "agent_version": "0.24.0",
+        "image_tag": "2026.04.3",
+        "last_updated": "2026-04-15T03:40:07Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-15T03:40:07Z",
+          "image_tag": "2026.04.3",
+          "agent_version": "0.24.0",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-04-08T03:32:19Z",
           "image_tag": "2026.04.2",
@@ -588,11 +606,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.26",
-        "image_tag": "2026.04.10",
-        "last_updated": "2026-04-14T19:41:09Z"
+        "agent_version": "1.0.27",
+        "image_tag": "2026.04.11",
+        "last_updated": "2026-04-15T03:40:07Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-15T03:40:07Z",
+          "image_tag": "2026.04.11",
+          "agent_version": "1.0.27",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-04-14T19:41:09Z",
           "image_tag": "2026.04.10",
