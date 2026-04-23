@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.117",
-        "image_tag": "2026.04.18",
-        "last_updated": "2026-04-22T03:42:14Z"
+        "agent_version": "v2.1.118",
+        "image_tag": "2026.04.19",
+        "last_updated": "2026-04-23T08:10:04Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-23T08:10:04Z",
+          "image_tag": "2026.04.19",
+          "agent_version": "v2.1.118",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-04-22T03:42:14Z",
           "image_tag": "2026.04.18",
@@ -225,11 +231,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.38.2",
-        "image_tag": "2026.04.7",
-        "last_updated": "2026-04-17T19:30:45Z"
+        "agent_version": "0.39.0",
+        "image_tag": "2026.04.8",
+        "last_updated": "2026-04-23T08:10:04Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-23T08:10:04Z",
+          "image_tag": "2026.04.8",
+          "agent_version": "0.39.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-04-17T19:30:45Z",
           "image_tag": "2026.04.7",
@@ -340,11 +352,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.14.20",
-        "image_tag": "2026.04.18",
-        "last_updated": "2026-04-21T19:36:45Z"
+        "agent_version": "1.14.21",
+        "image_tag": "2026.04.19",
+        "last_updated": "2026-04-23T08:10:04Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-23T08:10:04Z",
+          "image_tag": "2026.04.19",
+          "agent_version": "1.14.21",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-04-21T19:36:45Z",
           "image_tag": "2026.04.18",
@@ -907,11 +925,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.122.0",
-        "image_tag": "2026.04.3",
-        "last_updated": "2026-04-20T19:33:17Z"
+        "agent_version": "0.123.0",
+        "image_tag": "2026.04.4",
+        "last_updated": "2026-04-23T08:10:04Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-23T08:10:04Z",
+          "image_tag": "2026.04.4",
+          "agent_version": "0.123.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-04-20T19:33:17Z",
           "image_tag": "2026.04.3",
