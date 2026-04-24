@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.118",
-        "image_tag": "2026.04.19",
-        "last_updated": "2026-04-23T08:10:04Z"
+        "agent_version": "v2.1.119",
+        "image_tag": "2026.04.20",
+        "last_updated": "2026-04-24T03:50:09Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-24T03:50:09Z",
+          "image_tag": "2026.04.20",
+          "agent_version": "v2.1.119",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-04-23T08:10:04Z",
           "image_tag": "2026.04.19",
@@ -231,11 +237,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.39.0",
-        "image_tag": "2026.04.8",
-        "last_updated": "2026-04-23T08:10:04Z"
+        "agent_version": "0.39.1",
+        "image_tag": "2026.04.9",
+        "last_updated": "2026-04-24T03:50:09Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-24T03:50:09Z",
+          "image_tag": "2026.04.9",
+          "agent_version": "0.39.1",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-04-23T08:10:04Z",
           "image_tag": "2026.04.8",
@@ -762,11 +774,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.34",
-        "image_tag": "2026.04.16",
-        "last_updated": "2026-04-20T19:33:17Z"
+        "agent_version": "1.0.35",
+        "image_tag": "2026.04.17",
+        "last_updated": "2026-04-24T03:50:09Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-24T03:50:09Z",
+          "image_tag": "2026.04.17",
+          "agent_version": "1.0.35",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-04-20T19:33:17Z",
           "image_tag": "2026.04.16",
