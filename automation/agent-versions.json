@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.119",
-        "image_tag": "2026.04.20",
-        "last_updated": "2026-04-24T03:50:09Z"
+        "agent_version": "v2.1.121",
+        "image_tag": "2026.04.21",
+        "last_updated": "2026-04-28T04:05:16Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-28T04:05:16Z",
+          "image_tag": "2026.04.21",
+          "agent_version": "v2.1.121",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-04-24T03:50:09Z",
           "image_tag": "2026.04.20",
@@ -804,11 +810,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.36",
-        "image_tag": "2026.04.18",
-        "last_updated": "2026-04-24T19:12:30Z"
+        "agent_version": "1.0.38",
+        "image_tag": "2026.04.19",
+        "last_updated": "2026-04-28T04:05:16Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-28T04:05:16Z",
+          "image_tag": "2026.04.19",
+          "agent_version": "1.0.38",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-04-24T19:12:30Z",
           "image_tag": "2026.04.18",
