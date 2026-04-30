@@ -382,11 +382,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.14.29",
-        "image_tag": "2026.04.26",
-        "last_updated": "2026-04-28T19:56:01Z"
+        "agent_version": "1.14.30",
+        "image_tag": "2026.04.27",
+        "last_updated": "2026-04-30T04:03:33Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-30T04:03:33Z",
+          "image_tag": "2026.04.27",
+          "agent_version": "1.14.30",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-04-28T19:56:01Z",
           "image_tag": "2026.04.26",
@@ -767,11 +773,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.24.0",
-        "image_tag": "2026.04.3",
-        "last_updated": "2026-04-15T03:40:07Z"
+        "agent_version": "0.25.0",
+        "image_tag": "2026.04.4",
+        "last_updated": "2026-04-30T04:03:33Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-04-30T04:03:33Z",
+          "image_tag": "2026.04.4",
+          "agent_version": "0.25.0",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-04-15T03:40:07Z",
           "image_tag": "2026.04.3",
