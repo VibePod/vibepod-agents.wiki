@@ -797,11 +797,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.25.0",
-        "image_tag": "2026.04.4",
-        "last_updated": "2026-04-30T04:03:33Z"
+        "agent_version": "0.25.1",
+        "image_tag": "2026.05.1",
+        "last_updated": "2026-05-02T03:50:37Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-02T03:50:37Z",
+          "image_tag": "2026.05.1",
+          "agent_version": "0.25.1",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-04-30T04:03:33Z",
           "image_tag": "2026.04.4",
