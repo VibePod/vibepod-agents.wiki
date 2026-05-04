@@ -1,13 +1,13 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-05-03T04:10:53Z
+Generated at: 2026-05-04T04:08:27Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.25.1 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-05-02T03:50:37Z |
+| [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.25.2 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-05-04T04:08:27Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.126 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-05-01T04:16:46Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.128.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-04-30T19:49:38Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.40 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-05-01T13:53:54Z |
@@ -21,6 +21,7 @@ Generated at: 2026-05-03T04:10:53Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.05.2](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.05.2) | 0.25.2 | 2026-05-04T04:08:27Z |
 | [2026.05.1](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.05.1) | 0.25.1 | 2026-05-02T03:50:37Z |
 | [2026.04.4](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.04.4) | 0.25.0 | 2026-04-30T04:03:33Z |
 | [2026.04.3](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.04.3) | 0.24.0 | 2026-04-15T03:40:07Z |
