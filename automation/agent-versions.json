@@ -273,11 +273,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.41.1",
-        "image_tag": "2026.05.1",
-        "last_updated": "2026-05-06T04:04:31Z"
+        "agent_version": "0.41.2",
+        "image_tag": "2026.05.2",
+        "last_updated": "2026-05-06T20:00:31Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-06T20:00:31Z",
+          "image_tag": "2026.05.2",
+          "agent_version": "0.41.2",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-05-06T04:04:31Z",
           "image_tag": "2026.05.1",
@@ -954,11 +960,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.41",
-        "image_tag": "2026.05.2",
-        "last_updated": "2026-05-06T04:04:31Z"
+        "agent_version": "1.0.42",
+        "image_tag": "2026.05.3",
+        "last_updated": "2026-05-06T20:00:31Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-06T20:00:31Z",
+          "image_tag": "2026.05.3",
+          "agent_version": "1.0.42",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-05-06T04:04:31Z",
           "image_tag": "2026.05.2",
