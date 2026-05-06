@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.129",
-        "image_tag": "2026.05.3",
-        "last_updated": "2026-05-06T04:04:31Z"
+        "agent_version": "v2.1.131",
+        "image_tag": "2026.05.4",
+        "last_updated": "2026-05-06T14:45:53Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-06T14:45:53Z",
+          "image_tag": "2026.05.4",
+          "agent_version": "v2.1.131",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-05-06T04:04:31Z",
           "image_tag": "2026.05.3",
@@ -851,11 +857,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.25.2",
-        "image_tag": "2026.05.2",
-        "last_updated": "2026-05-04T04:08:27Z"
+        "agent_version": "0.26.0",
+        "image_tag": "2026.05.3",
+        "last_updated": "2026-05-06T14:45:53Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-06T14:45:53Z",
+          "image_tag": "2026.05.3",
+          "agent_version": "0.26.0",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-05-04T04:08:27Z",
           "image_tag": "2026.05.2",

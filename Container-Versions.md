@@ -1,14 +1,14 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-05-06T04:04:31Z
+Generated at: 2026-05-06T14:45:53Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.25.2 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-05-04T04:08:27Z |
-| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.129 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-05-06T04:04:31Z |
+| [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.26.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-05-06T14:45:53Z |
+| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.131 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-05-06T14:45:53Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.128.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-04-30T19:49:38Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.41 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-05-06T04:04:31Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.9.4 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-05-05T14:23:51Z |
@@ -21,6 +21,7 @@ Generated at: 2026-05-06T04:04:31Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.05.3](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.05.3) | 0.26.0 | 2026-05-06T14:45:53Z |
 | [2026.05.2](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.05.2) | 0.25.2 | 2026-05-04T04:08:27Z |
 | [2026.05.1](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.05.1) | 0.25.1 | 2026-05-02T03:50:37Z |
 | [2026.04.4](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.04.4) | 0.25.0 | 2026-04-30T04:03:33Z |
@@ -36,6 +37,7 @@ Generated at: 2026-05-06T04:04:31Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.05.4](https://hub.docker.com/r/vibepod/claude/tags?name=2026.05.4) | v2.1.131 | 2026-05-06T14:45:53Z |
 | [2026.05.3](https://hub.docker.com/r/vibepod/claude/tags?name=2026.05.3) | v2.1.129 | 2026-05-06T04:04:31Z |
 | [2026.05.2](https://hub.docker.com/r/vibepod/claude/tags?name=2026.05.2) | v2.1.128 | 2026-05-05T03:49:52Z |
 | [2026.05.1](https://hub.docker.com/r/vibepod/claude/tags?name=2026.05.1) | v2.1.126 | 2026-05-01T04:16:46Z |
