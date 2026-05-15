@@ -1,13 +1,13 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-05-15T04:17:11Z
+Generated at: 2026-05-15T19:53:15Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.27.1 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-05-15T04:17:11Z |
+| [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.27.2 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-05-15T19:53:15Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.142 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-05-15T04:17:11Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.130.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-05-09T03:54:48Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.48 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-05-14T14:39:34Z |
@@ -21,6 +21,7 @@ Generated at: 2026-05-15T04:17:11Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.05.6](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.05.6) | 0.27.2 | 2026-05-15T19:53:15Z |
 | [2026.05.5](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.05.5) | 0.27.1 | 2026-05-15T04:17:11Z |
 | [2026.05.4](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.05.4) | 0.27.0 | 2026-05-14T04:11:55Z |
 | [2026.05.3](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.05.3) | 0.26.0 | 2026-05-06T14:45:53Z |
