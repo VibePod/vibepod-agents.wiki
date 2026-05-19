@@ -868,11 +868,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.9.6",
-        "image_tag": "2026.05.3",
-        "last_updated": "2026-05-11T09:59:08Z"
+        "agent_version": "v2.10.0",
+        "image_tag": "2026.05.4",
+        "last_updated": "2026-05-19T10:07:04Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-19T10:07:04Z",
+          "image_tag": "2026.05.4",
+          "agent_version": "v2.10.0",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-05-11T09:59:08Z",
           "image_tag": "2026.05.3",
@@ -1134,11 +1140,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.49",
-        "image_tag": "2026.05.10",
-        "last_updated": "2026-05-19T04:33:08Z"
+        "agent_version": "1.0.50",
+        "image_tag": "2026.05.11",
+        "last_updated": "2026-05-19T10:07:04Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-19T10:07:04Z",
+          "image_tag": "2026.05.11",
+          "agent_version": "1.0.50",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-05-19T04:33:08Z",
           "image_tag": "2026.05.10",
