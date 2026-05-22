@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-05-22T04:34:59Z
+Generated at: 2026-05-22T20:09:49Z
 
 ## Latest Versions
 
@@ -13,7 +13,7 @@ Generated at: 2026-05-22T04:34:59Z
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.51 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-05-21T04:43:19Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.10.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-05-20T09:53:43Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.43.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-05-22T04:34:59Z |
-| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.15.7 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-05-21T15:50:54Z |
+| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.15.8 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-05-22T20:09:49Z |
 
 ## Release History
 
@@ -219,6 +219,7 @@ Generated at: 2026-05-22T04:34:59Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.05.21](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.05.21) | 1.15.8 | 2026-05-22T20:09:49Z |
 | [2026.05.20](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.05.20) | 1.15.7 | 2026-05-21T15:50:54Z |
 | [2026.05.19](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.05.19) | 1.15.6 | 2026-05-21T04:43:19Z |
 | [2026.05.18](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.05.18) | 1.15.5 | 2026-05-19T04:33:08Z |
