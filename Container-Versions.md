@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-05-25T04:50:24Z
+Generated at: 2026-05-25T15:28:23Z
 
 ## Latest Versions
 
@@ -11,7 +11,7 @@ Generated at: 2026-05-25T04:50:24Z
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.150 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-05-23T04:07:06Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.133.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-05-21T20:09:41Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.54 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-05-25T04:50:24Z |
-| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.10.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-05-20T09:53:43Z |
+| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.11.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-05-25T15:28:23Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.43.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-05-22T04:34:59Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.15.10 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-05-23T04:07:06Z |
 
@@ -169,6 +169,7 @@ Generated at: 2026-05-25T04:50:24Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.05.6](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.05.6) | v2.11.0 | 2026-05-25T15:28:23Z |
 | [2026.05.5](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.05.5) | v2.10.1 | 2026-05-20T09:53:43Z |
 | [2026.05.4](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.05.4) | v2.10.0 | 2026-05-19T10:07:04Z |
 | [2026.05.3](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.05.3) | v2.9.6 | 2026-05-11T09:59:08Z |
