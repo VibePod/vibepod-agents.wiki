@@ -934,11 +934,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.11.0",
-        "image_tag": "2026.05.6",
-        "last_updated": "2026-05-25T15:28:23Z"
+        "agent_version": "v2.11.1",
+        "image_tag": "2026.05.7",
+        "last_updated": "2026-05-27T16:11:38Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-27T16:11:38Z",
+          "image_tag": "2026.05.7",
+          "agent_version": "v2.11.1",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-05-25T15:28:23Z",
           "image_tag": "2026.05.6",
