@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.152",
-        "image_tag": "2026.05.20",
-        "last_updated": "2026-05-27T04:47:21Z"
+        "agent_version": "v2.1.153",
+        "image_tag": "2026.05.21",
+        "last_updated": "2026-05-28T04:38:49Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-28T04:38:49Z",
+          "image_tag": "2026.05.21",
+          "agent_version": "v2.1.153",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-05-27T04:47:21Z",
           "image_tag": "2026.05.20",
@@ -369,11 +375,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.43.0",
-        "image_tag": "2026.05.4",
-        "last_updated": "2026-05-22T04:34:59Z"
+        "agent_version": "0.44.0",
+        "image_tag": "2026.05.5",
+        "last_updated": "2026-05-28T04:38:49Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-28T04:38:49Z",
+          "image_tag": "2026.05.5",
+          "agent_version": "0.44.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-05-22T04:34:59Z",
           "image_tag": "2026.05.4",
@@ -934,11 +946,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.11.1",
-        "image_tag": "2026.05.7",
-        "last_updated": "2026-05-27T16:11:38Z"
+        "agent_version": "v2.12.1",
+        "image_tag": "2026.05.8",
+        "last_updated": "2026-05-28T04:38:49Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-05-28T04:38:49Z",
+          "image_tag": "2026.05.8",
+          "agent_version": "v2.12.1",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-05-27T16:11:38Z",
           "image_tag": "2026.05.7",
