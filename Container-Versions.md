@@ -1,20 +1,20 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-05-29T04:05:26Z
+Generated at: 2026-05-30T09:08:55Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.28.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-05-23T04:07:06Z |
-| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.154 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-05-28T20:36:45Z |
+| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.158 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-05-30T09:08:55Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.135.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-05-28T20:36:45Z |
-| [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.55 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-05-28T20:36:45Z |
-| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.12.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-05-28T04:38:49Z |
+| [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.56 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-05-30T09:08:55Z |
+| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.13.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-05-30T09:08:55Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.44.1 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-05-28T20:36:45Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.15.12 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-05-28T20:36:45Z |
-| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) |  | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) |  |
+| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.78.0 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-05-30T09:08:55Z |
 
 ## Release History
 
@@ -42,6 +42,7 @@ Generated at: 2026-05-29T04:05:26Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.05.23](https://hub.docker.com/r/vibepod/claude/tags?name=2026.05.23) | v2.1.158 | 2026-05-30T09:08:55Z |
 | [2026.05.22](https://hub.docker.com/r/vibepod/claude/tags?name=2026.05.22) | v2.1.154 | 2026-05-28T20:36:45Z |
 | [2026.05.21](https://hub.docker.com/r/vibepod/claude/tags?name=2026.05.21) | v2.1.153 | 2026-05-28T04:38:49Z |
 | [2026.05.20](https://hub.docker.com/r/vibepod/claude/tags?name=2026.05.20) | v2.1.152 | 2026-05-27T04:47:21Z |
@@ -129,6 +130,7 @@ Generated at: 2026-05-29T04:05:26Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.05.16](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.05.16) | 1.0.56 | 2026-05-30T09:08:55Z |
 | [2026.05.15](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.05.15) | 1.0.55 | 2026-05-28T20:36:45Z |
 | [2026.05.14](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.05.14) | 1.0.54 | 2026-05-25T04:50:24Z |
 | [2026.05.13](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.05.13) | 1.0.52 | 2026-05-24T04:38:09Z |
@@ -176,6 +178,7 @@ Generated at: 2026-05-29T04:05:26Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.05.9](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.05.9) | v2.13.0 | 2026-05-30T09:08:55Z |
 | [2026.05.8](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.05.8) | v2.12.1 | 2026-05-28T04:38:49Z |
 | [2026.05.7](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.05.7) | v2.11.1 | 2026-05-27T16:11:38Z |
 | [2026.05.6](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.05.6) | v2.11.0 | 2026-05-25T15:28:23Z |
@@ -301,7 +304,9 @@ Generated at: 2026-05-29T04:05:26Z
 
 ### pi
 
-No releases recorded.
+| Image Tag | Agent Version | Released At (UTC) |
+| --- | --- | --- |
+| [2026.05.1](https://hub.docker.com/r/vibepod/pi/tags?name=2026.05.1) | 0.78.0 | 2026-05-30T09:08:55Z |
 
 
 ## Next Images
