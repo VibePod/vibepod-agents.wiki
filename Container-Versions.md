@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-06-05T10:15:32Z
+Generated at: 2026-06-05T15:27:07Z
 
 ## Latest Versions
 
@@ -13,7 +13,7 @@ Generated at: 2026-06-05T10:15:32Z
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.59 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-06-02T21:23:22Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.14.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-06-04T20:23:54Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.45.1 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-06-05T04:45:44Z |
-| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.16.0 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-06-05T04:45:44Z |
+| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.16.1 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-06-05T15:27:07Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.78.1 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-06-04T20:23:54Z |
 
 ## Release History
@@ -253,6 +253,7 @@ Generated at: 2026-06-05T10:15:32Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.06.2](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.06.2) | 1.16.1 | 2026-06-05T15:27:07Z |
 | [2026.06.1](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.06.1) | 1.16.0 | 2026-06-05T04:45:44Z |
 | [2026.05.25](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.05.25) | 1.15.13 | 2026-05-31T04:50:42Z |
 | [2026.05.24](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.05.24) | 1.15.12 | 2026-05-28T20:36:45Z |
