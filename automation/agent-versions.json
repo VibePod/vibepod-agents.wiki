@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.162",
-        "image_tag": "2026.06.4",
-        "last_updated": "2026-06-04T05:03:44Z"
+        "agent_version": "v2.1.163",
+        "image_tag": "2026.06.5",
+        "last_updated": "2026-06-05T04:45:44Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-05T04:45:44Z",
+          "image_tag": "2026.06.5",
+          "agent_version": "v2.1.163",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-06-04T05:03:44Z",
           "image_tag": "2026.06.4",
@@ -411,11 +417,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.45.0",
-        "image_tag": "2026.06.1",
-        "last_updated": "2026-06-03T05:15:25Z"
+        "agent_version": "0.45.1",
+        "image_tag": "2026.06.2",
+        "last_updated": "2026-06-05T04:45:44Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-05T04:45:44Z",
+          "image_tag": "2026.06.2",
+          "agent_version": "0.45.1",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-06-03T05:15:25Z",
           "image_tag": "2026.06.1",
@@ -592,11 +604,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.15.13",
-        "image_tag": "2026.05.25",
-        "last_updated": "2026-05-31T04:50:42Z"
+        "agent_version": "1.16.0",
+        "image_tag": "2026.06.1",
+        "last_updated": "2026-06-05T04:45:44Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-05T04:45:44Z",
+          "image_tag": "2026.06.1",
+          "agent_version": "1.16.0",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-05-31T04:50:42Z",
           "image_tag": "2026.05.25",
@@ -1199,11 +1217,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.28.0",
-        "image_tag": "2026.05.7",
-        "last_updated": "2026-05-23T04:07:06Z"
+        "agent_version": "0.29.0",
+        "image_tag": "2026.06.1",
+        "last_updated": "2026-06-05T04:45:44Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-05T04:45:44Z",
+          "image_tag": "2026.06.1",
+          "agent_version": "0.29.0",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-05-23T04:07:06Z",
           "image_tag": "2026.05.7",
