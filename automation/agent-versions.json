@@ -610,11 +610,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.16.1",
-        "image_tag": "2026.06.2",
-        "last_updated": "2026-06-05T15:27:07Z"
+        "agent_version": "1.16.2",
+        "image_tag": "2026.06.3",
+        "last_updated": "2026-06-05T20:12:05Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-05T20:12:05Z",
+          "image_tag": "2026.06.3",
+          "agent_version": "1.16.2",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-06-05T15:27:07Z",
           "image_tag": "2026.06.2",
@@ -1356,11 +1362,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.59",
-        "image_tag": "2026.06.3",
-        "last_updated": "2026-06-02T21:23:22Z"
+        "agent_version": "1.0.60",
+        "image_tag": "2026.06.4",
+        "last_updated": "2026-06-05T20:12:05Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-05T20:12:05Z",
+          "image_tag": "2026.06.4",
+          "agent_version": "1.0.60",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-06-02T21:23:22Z",
           "image_tag": "2026.06.3",
