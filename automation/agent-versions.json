@@ -447,11 +447,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.45.2",
-        "image_tag": "2026.06.3",
-        "last_updated": "2026-06-06T04:19:18Z"
+        "agent_version": "0.46.0",
+        "image_tag": "2026.06.4",
+        "last_updated": "2026-06-10T04:47:41Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-10T04:47:41Z",
+          "image_tag": "2026.06.4",
+          "agent_version": "0.46.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-06-06T04:19:18Z",
           "image_tag": "2026.06.3",
@@ -640,11 +646,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.16.2",
-        "image_tag": "2026.06.3",
-        "last_updated": "2026-06-05T20:12:05Z"
+        "agent_version": "1.17.0",
+        "image_tag": "2026.06.4",
+        "last_updated": "2026-06-10T04:47:41Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-10T04:47:41Z",
+          "image_tag": "2026.06.4",
+          "agent_version": "1.17.0",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-06-05T20:12:05Z",
           "image_tag": "2026.06.3",
@@ -1398,11 +1410,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.60",
-        "image_tag": "2026.06.4",
-        "last_updated": "2026-06-05T20:12:05Z"
+        "agent_version": "1.0.61",
+        "image_tag": "2026.06.5",
+        "last_updated": "2026-06-10T04:47:41Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-10T04:47:41Z",
+          "image_tag": "2026.06.5",
+          "agent_version": "1.0.61",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-06-05T20:12:05Z",
           "image_tag": "2026.06.4",
@@ -1886,11 +1904,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.79.0",
-        "image_tag": "2026.06.2",
-        "last_updated": "2026-06-08T16:17:55Z"
+        "agent_version": "0.79.1",
+        "image_tag": "2026.06.3",
+        "last_updated": "2026-06-10T04:47:41Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-10T04:47:41Z",
+          "image_tag": "2026.06.3",
+          "agent_version": "0.79.1",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-06-08T16:17:55Z",
           "image_tag": "2026.06.2",
