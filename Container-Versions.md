@@ -7,6 +7,7 @@ Generated at: 2026-06-15T12:41:36Z
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) |  | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) |  |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.29.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-06-05T04:45:44Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.177 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-06-13T04:50:15Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.139.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-06-09T20:19:54Z |
@@ -17,6 +18,10 @@ Generated at: 2026-06-15T12:41:36Z
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.79.4 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-06-15T12:41:36Z |
 
 ## Release History
+
+### agy
+
+No releases recorded.
 
 ### auggie
 
@@ -363,6 +368,7 @@ Generated at: 2026-06-15T12:41:36Z
 
 | Container | Docker Hub | Next Tag | Purpose |
 | --- | --- | --- | --- |
+| agy | [vibepod/agy](https://hub.docker.com/r/vibepod/agy) | [next](https://hub.docker.com/r/vibepod/agy/tags?name=next) | Testing only |
 | auggie | [vibepod/auggie](https://hub.docker.com/r/vibepod/auggie) | [next](https://hub.docker.com/r/vibepod/auggie/tags?name=next) | Testing only |
 | claude | [vibepod/claude](https://hub.docker.com/r/vibepod/claude) | [next](https://hub.docker.com/r/vibepod/claude/tags?name=next) | Testing only |
 | codex | [vibepod/codex](https://hub.docker.com/r/vibepod/codex) | [next](https://hub.docker.com/r/vibepod/codex/tags?name=next) | Testing only |

@@ -2018,6 +2018,29 @@
           "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
         }
       ]
+    },
+    {
+      "target": "agy",
+      "image_name": "agy",
+      "docker_context": "docker/agy",
+      "dockerfile": "docker/agy/Dockerfile",
+      "version_command": "agy --version",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "github_release",
+          "repo": "google-antigravity/antigravity-cli"
+        }
+      },
+      "tracked": {
+        "agent_version": "",
+        "image_tag": "",
+        "last_updated": ""
+      },
+      "release_history": []
     }
   ]
 }
