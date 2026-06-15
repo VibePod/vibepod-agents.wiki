@@ -1138,11 +1138,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.15.0",
-        "image_tag": "2026.06.3",
-        "last_updated": "2026-06-12T15:38:57Z"
+        "agent_version": "v2.16.0",
+        "image_tag": "2026.06.4",
+        "last_updated": "2026-06-15T21:20:50Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-15T21:20:50Z",
+          "image_tag": "2026.06.4",
+          "agent_version": "v2.16.0",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-06-12T15:38:57Z",
           "image_tag": "2026.06.3",
@@ -1795,11 +1801,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.139.0",
-        "image_tag": "2026.06.4",
-        "last_updated": "2026-06-09T20:19:54Z"
+        "agent_version": "0.140.0",
+        "image_tag": "2026.06.5",
+        "last_updated": "2026-06-15T21:20:50Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-15T21:20:50Z",
+          "image_tag": "2026.06.5",
+          "agent_version": "0.140.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-06-09T20:19:54Z",
           "image_tag": "2026.06.4",
@@ -2036,11 +2048,18 @@
         }
       },
       "tracked": {
-        "agent_version": "",
-        "image_tag": "",
-        "last_updated": ""
+        "agent_version": "1.0.8",
+        "image_tag": "2026.06.1",
+        "last_updated": "2026-06-15T21:20:50Z"
       },
-      "release_history": []
+      "release_history": [
+        {
+          "released_at": "2026-06-15T21:20:50Z",
+          "image_tag": "2026.06.1",
+          "agent_version": "1.0.8",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        }
+      ]
     }
   ]
 }
