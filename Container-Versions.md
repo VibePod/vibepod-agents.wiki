@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-06-16T05:31:57Z
+Generated at: 2026-06-16T11:33:10Z
 
 ## Latest Versions
 
@@ -12,7 +12,7 @@ Generated at: 2026-06-16T05:31:57Z
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.178 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-06-16T05:31:57Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.140.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-06-15T21:20:50Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.63 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-06-16T05:31:57Z |
-| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.16.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-06-15T21:20:50Z |
+| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.16.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-06-16T11:33:10Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.46.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-06-10T04:47:41Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.17.7 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-06-14T19:57:13Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.79.4 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-06-15T12:41:36Z |
@@ -213,6 +213,7 @@ Generated at: 2026-06-16T05:31:57Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.06.5](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.06.5) | v2.16.1 | 2026-06-16T11:33:10Z |
 | [2026.06.4](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.06.4) | v2.16.0 | 2026-06-15T21:20:50Z |
 | [2026.06.3](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.06.3) | v2.15.0 | 2026-06-12T15:38:57Z |
 | [2026.06.2](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.06.2) | v2.14.1 | 2026-06-08T16:17:55Z |
