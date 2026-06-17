@@ -2006,11 +2006,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.79.5",
-        "image_tag": "2026.06.7",
-        "last_updated": "2026-06-16T21:18:10Z"
+        "agent_version": "0.79.6",
+        "image_tag": "2026.06.8",
+        "last_updated": "2026-06-17T05:15:33Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-17T05:15:33Z",
+          "image_tag": "2026.06.8",
+          "agent_version": "0.79.6",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-06-16T21:18:10Z",
           "image_tag": "2026.06.7",
@@ -2078,11 +2084,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.8",
-        "image_tag": "2026.06.1",
-        "last_updated": "2026-06-15T21:20:50Z"
+        "agent_version": "1.0.9",
+        "image_tag": "2026.06.2",
+        "last_updated": "2026-06-17T05:15:33Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-17T05:15:33Z",
+          "image_tag": "2026.06.2",
+          "agent_version": "1.0.9",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-06-15T21:20:50Z",
           "image_tag": "2026.06.1",
