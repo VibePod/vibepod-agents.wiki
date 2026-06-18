@@ -2030,11 +2030,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.79.6",
-        "image_tag": "2026.06.8",
-        "last_updated": "2026-06-17T05:15:33Z"
+        "agent_version": "0.79.7",
+        "image_tag": "2026.06.9",
+        "last_updated": "2026-06-18T20:37:55Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-06-18T20:37:55Z",
+          "image_tag": "2026.06.9",
+          "agent_version": "0.79.7",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-06-17T05:15:33Z",
           "image_tag": "2026.06.8",
