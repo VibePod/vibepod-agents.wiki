@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-06-21T05:17:33Z
+Generated at: 2026-06-22T12:24:49Z
 
 ## Latest Versions
 
@@ -15,7 +15,7 @@ Generated at: 2026-06-21T05:17:33Z
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.17.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-06-19T15:42:20Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.47.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-06-18T05:01:11Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.17.9 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-06-21T05:17:33Z |
-| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.79.9 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-06-21T05:17:33Z |
+| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.79.10 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-06-22T12:24:49Z |
 
 ## Release History
 
@@ -373,6 +373,7 @@ Generated at: 2026-06-21T05:17:33Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.06.12](https://hub.docker.com/r/vibepod/pi/tags?name=2026.06.12) | 0.79.10 | 2026-06-22T12:24:49Z |
 | [2026.06.11](https://hub.docker.com/r/vibepod/pi/tags?name=2026.06.11) | 0.79.9 | 2026-06-21T05:17:33Z |
 | [2026.06.10](https://hub.docker.com/r/vibepod/pi/tags?name=2026.06.10) | 0.79.8 | 2026-06-19T10:56:16Z |
 | [2026.06.9](https://hub.docker.com/r/vibepod/pi/tags?name=2026.06.9) | 0.79.7 | 2026-06-18T20:37:55Z |
