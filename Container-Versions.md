@@ -1,13 +1,13 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-06-24T04:34:47Z
+Generated at: 2026-06-24T09:50:01Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.0.10 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-06-19T05:23:34Z |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.0.11 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-06-24T09:50:01Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.30.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-06-19T05:23:34Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.187 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-06-24T04:34:47Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.142.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-06-23T04:19:37Z |
@@ -23,6 +23,7 @@ Generated at: 2026-06-24T04:34:47Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.06.4](https://hub.docker.com/r/vibepod/agy/tags?name=2026.06.4) | 1.0.11 | 2026-06-24T09:50:01Z |
 | [2026.06.3](https://hub.docker.com/r/vibepod/agy/tags?name=2026.06.3) | 1.0.10 | 2026-06-19T05:23:34Z |
 | [2026.06.2](https://hub.docker.com/r/vibepod/agy/tags?name=2026.06.2) | 1.0.9 | 2026-06-17T05:15:33Z |
 | [2026.06.1](https://hub.docker.com/r/vibepod/agy/tags?name=2026.06.1) | 1.0.8 | 2026-06-15T21:20:50Z |
