@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-06-25T15:11:20Z
+Generated at: 2026-06-25T20:21:26Z
 
 ## Latest Versions
 
@@ -13,7 +13,7 @@ Generated at: 2026-06-25T15:11:20Z
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.142.2 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-06-25T09:43:01Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.65 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-06-25T04:33:29Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.18.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-06-25T15:11:20Z |
-| [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.47.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-06-18T05:01:11Z |
+| [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.49.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-06-25T20:21:26Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.17.11 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-06-25T15:11:20Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.80.2 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-06-24T04:34:47Z |
 
@@ -271,6 +271,7 @@ Generated at: 2026-06-25T15:11:20Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.06.6](https://hub.docker.com/r/vibepod/gemini/tags?name=2026.06.6) | 0.49.0 | 2026-06-25T20:21:26Z |
 | [2026.06.5](https://hub.docker.com/r/vibepod/gemini/tags?name=2026.06.5) | 0.47.0 | 2026-06-18T05:01:11Z |
 | [2026.06.4](https://hub.docker.com/r/vibepod/gemini/tags?name=2026.06.4) | 0.46.0 | 2026-06-10T04:47:41Z |
 | [2026.06.3](https://hub.docker.com/r/vibepod/gemini/tags?name=2026.06.3) | 0.45.2 | 2026-06-06T04:19:18Z |
