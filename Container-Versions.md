@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-06-30T14:42:24Z
+Generated at: 2026-06-30T20:18:06Z
 
 ## Latest Versions
 
@@ -9,12 +9,12 @@ Generated at: 2026-06-30T14:42:24Z
 | --- | --- | --- | --- | --- |
 | [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.0.14 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-06-30T04:33:08Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.31.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-06-26T04:38:35Z |
-| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.196 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-06-30T04:33:08Z |
+| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.197 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-06-30T20:18:06Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.142.4 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-06-29T11:22:59Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.66 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-06-30T14:42:24Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.18.3 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-06-30T14:42:24Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.49.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-06-25T20:21:26Z |
-| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.17.11 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-06-25T15:11:20Z |
+| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.17.12 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-06-30T20:18:06Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.80.2 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-06-24T04:34:47Z |
 
 ## Release History
@@ -58,6 +58,7 @@ Generated at: 2026-06-30T14:42:24Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.06.27](https://hub.docker.com/r/vibepod/claude/tags?name=2026.06.27) | v2.1.197 | 2026-06-30T20:18:06Z |
 | [2026.06.26](https://hub.docker.com/r/vibepod/claude/tags?name=2026.06.26) | v2.1.196 | 2026-06-30T04:33:08Z |
 | [2026.06.25](https://hub.docker.com/r/vibepod/claude/tags?name=2026.06.25) | v2.1.195 | 2026-06-27T04:15:16Z |
 | [2026.06.24](https://hub.docker.com/r/vibepod/claude/tags?name=2026.06.24) | v2.1.193 | 2026-06-26T04:38:35Z |
@@ -317,6 +318,7 @@ Generated at: 2026-06-30T14:42:24Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.06.14](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.06.14) | 1.17.12 | 2026-06-30T20:18:06Z |
 | [2026.06.13](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.06.13) | 1.17.11 | 2026-06-25T15:11:20Z |
 | [2026.06.12](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.06.12) | 1.17.10 | 2026-06-25T04:33:29Z |
 | [2026.06.11](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.06.11) | 1.17.9 | 2026-06-21T05:17:33Z |
