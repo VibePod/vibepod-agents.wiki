@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.202",
-        "image_tag": "2026.07.5",
-        "last_updated": "2026-07-07T04:15:50Z"
+        "agent_version": "v2.1.204",
+        "image_tag": "2026.07.6",
+        "last_updated": "2026-07-08T03:43:03Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-08T03:43:03Z",
+          "image_tag": "2026.07.6",
+          "agent_version": "v2.1.204",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-07-07T04:15:50Z",
           "image_tag": "2026.07.5",
@@ -1710,11 +1716,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.68",
-        "image_tag": "2026.07.2",
-        "last_updated": "2026-07-02T04:20:25Z"
+        "agent_version": "1.0.69",
+        "image_tag": "2026.07.3",
+        "last_updated": "2026-07-08T03:43:03Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-08T03:43:03Z",
+          "image_tag": "2026.07.3",
+          "agent_version": "1.0.69",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-07-02T04:20:25Z",
           "image_tag": "2026.07.2",
@@ -2071,11 +2083,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.142.5",
-        "image_tag": "2026.07.1",
-        "last_updated": "2026-07-01T04:53:09Z"
+        "agent_version": "0.143.0",
+        "image_tag": "2026.07.2",
+        "last_updated": "2026-07-08T03:43:03Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-08T03:43:03Z",
+          "image_tag": "2026.07.2",
+          "agent_version": "0.143.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-07-01T04:53:09Z",
           "image_tag": "2026.07.1",
@@ -2414,11 +2432,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.16",
-        "image_tag": "2026.07.2",
-        "last_updated": "2026-07-02T19:50:38Z"
+        "agent_version": "1.1.0",
+        "image_tag": "2026.07.3",
+        "last_updated": "2026-07-08T03:43:03Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-08T03:43:03Z",
+          "image_tag": "2026.07.3",
+          "agent_version": "1.1.0",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-07-02T19:50:38Z",
           "image_tag": "2026.07.2",
