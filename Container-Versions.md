@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-07-09T15:32:31Z
+Generated at: 2026-07-09T20:03:02Z
 
 ## Latest Versions
 
@@ -10,12 +10,12 @@ Generated at: 2026-07-09T15:32:31Z
 | [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.1.0 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-07-08T03:43:03Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.32.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-07-03T04:07:11Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.205 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-07-09T04:12:31Z |
-| [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.143.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-07-08T03:43:03Z |
+| [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.144.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-07-09T20:03:02Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.69 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-07-08T03:43:03Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.19.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-07-09T15:32:31Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.50.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-07-08T19:54:42Z |
-| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.17.17 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-07-09T15:32:31Z |
-| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.80.3 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-07-01T04:53:09Z |
+| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.17.18 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-07-09T20:03:02Z |
+| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.80.5 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-07-09T20:03:02Z |
 
 ## Release History
 
@@ -158,6 +158,7 @@ Generated at: 2026-07-09T15:32:31Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.07.3](https://hub.docker.com/r/vibepod/codex/tags?name=2026.07.3) | 0.144.0 | 2026-07-09T20:03:02Z |
 | [2026.07.2](https://hub.docker.com/r/vibepod/codex/tags?name=2026.07.2) | 0.143.0 | 2026-07-08T03:43:03Z |
 | [2026.07.1](https://hub.docker.com/r/vibepod/codex/tags?name=2026.07.1) | 0.142.5 | 2026-07-01T04:53:09Z |
 | [2026.06.11](https://hub.docker.com/r/vibepod/codex/tags?name=2026.06.11) | 0.142.4 | 2026-06-29T11:22:59Z |
@@ -338,6 +339,7 @@ Generated at: 2026-07-09T15:32:31Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.07.6](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.07.6) | 1.17.18 | 2026-07-09T20:03:02Z |
 | [2026.07.5](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.07.5) | 1.17.17 | 2026-07-09T15:32:31Z |
 | [2026.07.4](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.07.4) | 1.17.16 | 2026-07-09T09:56:24Z |
 | [2026.07.3](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.07.3) | 1.17.15 | 2026-07-07T20:13:01Z |
@@ -426,6 +428,7 @@ Generated at: 2026-07-09T15:32:31Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.07.2](https://hub.docker.com/r/vibepod/pi/tags?name=2026.07.2) | 0.80.5 | 2026-07-09T20:03:02Z |
 | [2026.07.1](https://hub.docker.com/r/vibepod/pi/tags?name=2026.07.1) | 0.80.3 | 2026-07-01T04:53:09Z |
 | [2026.06.14](https://hub.docker.com/r/vibepod/pi/tags?name=2026.06.14) | 0.80.2 | 2026-06-24T04:34:47Z |
 | [2026.06.13](https://hub.docker.com/r/vibepod/pi/tags?name=2026.06.13) | 0.80.1 | 2026-06-23T20:21:17Z |

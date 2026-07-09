@@ -808,11 +808,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.17.17",
-        "image_tag": "2026.07.5",
-        "last_updated": "2026-07-09T15:32:31Z"
+        "agent_version": "1.17.18",
+        "image_tag": "2026.07.6",
+        "last_updated": "2026-07-09T20:03:02Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-09T20:03:02Z",
+          "image_tag": "2026.07.6",
+          "agent_version": "1.17.18",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-07-09T15:32:31Z",
           "image_tag": "2026.07.5",
@@ -2113,11 +2119,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.143.0",
-        "image_tag": "2026.07.2",
-        "last_updated": "2026-07-08T03:43:03Z"
+        "agent_version": "0.144.0",
+        "image_tag": "2026.07.3",
+        "last_updated": "2026-07-09T20:03:02Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-09T20:03:02Z",
+          "image_tag": "2026.07.3",
+          "agent_version": "0.144.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-07-08T03:43:03Z",
           "image_tag": "2026.07.2",
@@ -2342,11 +2354,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.80.3",
-        "image_tag": "2026.07.1",
-        "last_updated": "2026-07-01T04:53:09Z"
+        "agent_version": "0.80.5",
+        "image_tag": "2026.07.2",
+        "last_updated": "2026-07-09T20:03:02Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-09T20:03:02Z",
+          "image_tag": "2026.07.2",
+          "agent_version": "0.80.5",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-07-01T04:53:09Z",
           "image_tag": "2026.07.1",
