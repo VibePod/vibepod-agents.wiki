@@ -808,11 +808,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.17.16",
-        "image_tag": "2026.07.4",
-        "last_updated": "2026-07-09T09:56:24Z"
+        "agent_version": "1.17.17",
+        "image_tag": "2026.07.5",
+        "last_updated": "2026-07-09T15:32:31Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-09T15:32:31Z",
+          "image_tag": "2026.07.5",
+          "agent_version": "1.17.17",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-07-09T09:56:24Z",
           "image_tag": "2026.07.4",
@@ -1330,11 +1336,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.19.0",
-        "image_tag": "2026.07.2",
-        "last_updated": "2026-07-03T14:31:16Z"
+        "agent_version": "v2.19.1",
+        "image_tag": "2026.07.3",
+        "last_updated": "2026-07-09T15:32:31Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-09T15:32:31Z",
+          "image_tag": "2026.07.3",
+          "agent_version": "v2.19.1",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-07-03T14:31:16Z",
           "image_tag": "2026.07.2",
