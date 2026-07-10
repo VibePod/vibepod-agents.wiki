@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.205",
-        "image_tag": "2026.07.7",
-        "last_updated": "2026-07-09T04:12:31Z"
+        "agent_version": "v2.1.206",
+        "image_tag": "2026.07.8",
+        "last_updated": "2026-07-10T04:13:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-10T04:13:10Z",
+          "image_tag": "2026.07.8",
+          "agent_version": "v2.1.206",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-07-09T04:12:31Z",
           "image_tag": "2026.07.7",
@@ -1752,11 +1758,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.69",
-        "image_tag": "2026.07.3",
-        "last_updated": "2026-07-08T03:43:03Z"
+        "agent_version": "1.0.70",
+        "image_tag": "2026.07.4",
+        "last_updated": "2026-07-10T04:13:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-10T04:13:10Z",
+          "image_tag": "2026.07.4",
+          "agent_version": "1.0.70",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-07-08T03:43:03Z",
           "image_tag": "2026.07.3",
@@ -2119,11 +2131,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.144.0",
-        "image_tag": "2026.07.3",
-        "last_updated": "2026-07-09T20:03:02Z"
+        "agent_version": "0.144.1",
+        "image_tag": "2026.07.4",
+        "last_updated": "2026-07-10T04:13:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-10T04:13:10Z",
+          "image_tag": "2026.07.4",
+          "agent_version": "0.144.1",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-07-09T20:03:02Z",
           "image_tag": "2026.07.3",
@@ -2354,11 +2372,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.80.5",
-        "image_tag": "2026.07.2",
-        "last_updated": "2026-07-09T20:03:02Z"
+        "agent_version": "0.80.6",
+        "image_tag": "2026.07.3",
+        "last_updated": "2026-07-10T04:13:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-10T04:13:10Z",
+          "image_tag": "2026.07.3",
+          "agent_version": "0.80.6",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-07-09T20:03:02Z",
           "image_tag": "2026.07.2",
@@ -2480,11 +2504,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.1.0",
-        "image_tag": "2026.07.3",
-        "last_updated": "2026-07-08T03:43:03Z"
+        "agent_version": "1.1.1",
+        "image_tag": "2026.07.4",
+        "last_updated": "2026-07-10T04:13:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-10T04:13:10Z",
+          "image_tag": "2026.07.4",
+          "agent_version": "1.1.1",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-07-08T03:43:03Z",
           "image_tag": "2026.07.3",
