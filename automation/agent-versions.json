@@ -627,11 +627,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.50.0",
-        "image_tag": "2026.07.1",
-        "last_updated": "2026-07-08T19:54:42Z"
+        "agent_version": "0.51.0",
+        "image_tag": "2026.07.2",
+        "last_updated": "2026-07-16T19:33:26Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-16T19:33:26Z",
+          "image_tag": "2026.07.2",
+          "agent_version": "0.51.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-07-08T19:54:42Z",
           "image_tag": "2026.07.1",
@@ -844,11 +850,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.18.2",
-        "image_tag": "2026.07.9",
-        "last_updated": "2026-07-15T19:35:24Z"
+        "agent_version": "1.18.3",
+        "image_tag": "2026.07.10",
+        "last_updated": "2026-07-16T19:33:26Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-16T19:33:26Z",
+          "image_tag": "2026.07.10",
+          "agent_version": "1.18.3",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-07-15T19:35:24Z",
           "image_tag": "2026.07.9",
@@ -2450,11 +2462,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.80.7",
-        "image_tag": "2026.07.4",
-        "last_updated": "2026-07-14T19:41:33Z"
+        "agent_version": "0.80.9",
+        "image_tag": "2026.07.5",
+        "last_updated": "2026-07-16T19:33:26Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-16T19:33:26Z",
+          "image_tag": "2026.07.5",
+          "agent_version": "0.80.9",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-07-14T19:41:33Z",
           "image_tag": "2026.07.4",
