@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.211",
-        "image_tag": "2026.07.13",
-        "last_updated": "2026-07-16T03:35:23Z"
+        "agent_version": "v2.1.212",
+        "image_tag": "2026.07.14",
+        "last_updated": "2026-07-17T03:35:46Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-17T03:35:46Z",
+          "image_tag": "2026.07.14",
+          "agent_version": "v2.1.212",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-07-16T03:35:23Z",
           "image_tag": "2026.07.13",
@@ -2462,11 +2468,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.80.9",
-        "image_tag": "2026.07.5",
-        "last_updated": "2026-07-16T19:33:26Z"
+        "agent_version": "0.80.10",
+        "image_tag": "2026.07.6",
+        "last_updated": "2026-07-17T03:35:46Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-17T03:35:46Z",
+          "image_tag": "2026.07.6",
+          "agent_version": "0.80.10",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-07-16T19:33:26Z",
           "image_tag": "2026.07.5",

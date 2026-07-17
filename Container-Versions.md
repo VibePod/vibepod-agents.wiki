@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-07-16T19:33:26Z
+Generated at: 2026-07-17T03:35:46Z
 
 ## Latest Versions
 
@@ -9,13 +9,13 @@ Generated at: 2026-07-16T19:33:26Z
 | --- | --- | --- | --- | --- |
 | [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.1.3 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-07-16T03:35:23Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.32.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-07-03T04:07:11Z |
-| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.211 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-07-16T03:35:23Z |
+| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.212 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-07-17T03:35:46Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.144.5 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-07-16T03:35:23Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.71 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-07-16T03:35:23Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.20.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-07-15T14:07:58Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.51.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-07-16T19:33:26Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.3 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-07-16T19:33:26Z |
-| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.80.9 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-07-16T19:33:26Z |
+| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.80.10 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-07-17T03:35:46Z |
 
 ## Release History
 
@@ -65,6 +65,7 @@ Generated at: 2026-07-16T19:33:26Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.07.14](https://hub.docker.com/r/vibepod/claude/tags?name=2026.07.14) | v2.1.212 | 2026-07-17T03:35:46Z |
 | [2026.07.13](https://hub.docker.com/r/vibepod/claude/tags?name=2026.07.13) | v2.1.211 | 2026-07-16T03:35:23Z |
 | [2026.07.12](https://hub.docker.com/r/vibepod/claude/tags?name=2026.07.12) | v2.1.210 | 2026-07-15T03:32:45Z |
 | [2026.07.11](https://hub.docker.com/r/vibepod/claude/tags?name=2026.07.11) | v2.1.209 | 2026-07-14T08:26:50Z |
@@ -449,6 +450,7 @@ Generated at: 2026-07-16T19:33:26Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.07.6](https://hub.docker.com/r/vibepod/pi/tags?name=2026.07.6) | 0.80.10 | 2026-07-17T03:35:46Z |
 | [2026.07.5](https://hub.docker.com/r/vibepod/pi/tags?name=2026.07.5) | 0.80.9 | 2026-07-16T19:33:26Z |
 | [2026.07.4](https://hub.docker.com/r/vibepod/pi/tags?name=2026.07.4) | 0.80.7 | 2026-07-14T19:41:33Z |
 | [2026.07.3](https://hub.docker.com/r/vibepod/pi/tags?name=2026.07.3) | 0.80.6 | 2026-07-10T04:13:10Z |
