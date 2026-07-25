@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-07-25T14:00:40Z
+Generated at: 2026-07-25T20:42:21Z
 
 ## Latest Versions
 
@@ -16,6 +16,7 @@ Generated at: 2026-07-25T14:00:40Z
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.52.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-07-23T03:43:25Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.5 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-07-25T03:35:19Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.82.1 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-07-25T14:00:40Z |
+| [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) |  | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) |  |
 
 ## Release History
 
@@ -497,6 +498,10 @@ Generated at: 2026-07-25T14:00:40Z
 | [2026.06.2](https://hub.docker.com/r/vibepod/pi/tags?name=2026.06.2) | 0.79.0 | 2026-06-08T16:17:55Z |
 | [2026.06.1](https://hub.docker.com/r/vibepod/pi/tags?name=2026.06.1) | 0.78.1 | 2026-06-04T20:23:54Z |
 | [2026.05.1](https://hub.docker.com/r/vibepod/pi/tags?name=2026.05.1) | 0.78.0 | 2026-05-30T09:08:55Z |
+
+### tau
+
+No releases recorded.
 
 
 ## Next Images
