@@ -520,3 +520,5 @@ Generated at: 2026-07-26T03:54:11Z
 | devstral | [vibepod/devstral](https://hub.docker.com/r/vibepod/devstral) | [next](https://hub.docker.com/r/vibepod/devstral/tags?name=next) | Testing only |
 | gemini | [vibepod/gemini](https://hub.docker.com/r/vibepod/gemini) | [next](https://hub.docker.com/r/vibepod/gemini/tags?name=next) | Testing only |
 | opencode | [vibepod/opencode](https://hub.docker.com/r/vibepod/opencode) | [next](https://hub.docker.com/r/vibepod/opencode/tags?name=next) | Testing only |
+| pi | [vibepod/pi](https://hub.docker.com/r/vibepod/pi) | [next](https://hub.docker.com/r/vibepod/pi/tags?name=next) | Testing only |
+| tau | [vibepod/tau](https://hub.docker.com/r/vibepod/tau) | [next](https://hub.docker.com/r/vibepod/tau/tags?name=next) | Testing only |
