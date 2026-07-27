@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-07-26T03:54:11Z
+Generated at: 2026-07-27T04:02:04Z
 
 ## Latest Versions
 
@@ -14,7 +14,7 @@ Generated at: 2026-07-26T03:54:11Z
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.75 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-07-25T03:35:19Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.22.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-07-21T19:50:04Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.52.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-07-23T03:43:25Z |
-| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.5 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-07-25T03:35:19Z |
+| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.6 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-07-27T04:02:04Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.82.1 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-07-25T14:00:40Z |
 | [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.3.3 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-07-25T20:45:24Z |
 
@@ -379,6 +379,7 @@ Generated at: 2026-07-26T03:54:11Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.07.13](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.07.13) | 1.18.6 | 2026-07-27T04:02:04Z |
 | [2026.07.12](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.07.12) | 1.18.5 | 2026-07-25T03:35:19Z |
 | [2026.07.11](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.07.11) | 1.18.4 | 2026-07-20T19:55:17Z |
 | [2026.07.10](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.07.10) | 1.18.3 | 2026-07-16T19:33:26Z |
@@ -520,5 +521,3 @@ Generated at: 2026-07-26T03:54:11Z
 | devstral | [vibepod/devstral](https://hub.docker.com/r/vibepod/devstral) | [next](https://hub.docker.com/r/vibepod/devstral/tags?name=next) | Testing only |
 | gemini | [vibepod/gemini](https://hub.docker.com/r/vibepod/gemini) | [next](https://hub.docker.com/r/vibepod/gemini/tags?name=next) | Testing only |
 | opencode | [vibepod/opencode](https://hub.docker.com/r/vibepod/opencode) | [next](https://hub.docker.com/r/vibepod/opencode/tags?name=next) | Testing only |
-| pi | [vibepod/pi](https://hub.docker.com/r/vibepod/pi) | [next](https://hub.docker.com/r/vibepod/pi/tags?name=next) | Testing only |
-| tau | [vibepod/tau](https://hub.docker.com/r/vibepod/tau) | [next](https://hub.docker.com/r/vibepod/tau/tags?name=next) | Testing only |
