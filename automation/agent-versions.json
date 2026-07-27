@@ -904,11 +904,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.18.6",
-        "image_tag": "2026.07.13",
-        "last_updated": "2026-07-27T04:02:04Z"
+        "agent_version": "1.18.7",
+        "image_tag": "2026.07.14",
+        "last_updated": "2026-07-27T10:07:36Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-27T10:07:36Z",
+          "image_tag": "2026.07.14",
+          "agent_version": "1.18.7",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-07-27T04:02:04Z",
           "image_tag": "2026.07.13",
@@ -2890,11 +2896,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.3.3",
-        "image_tag": "2026.07.1",
-        "last_updated": "2026-07-25T20:45:24Z"
+        "agent_version": "0.3.4",
+        "image_tag": "2026.07.2",
+        "last_updated": "2026-07-27T10:07:36Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-27T10:07:36Z",
+          "image_tag": "2026.07.2",
+          "agent_version": "0.3.4",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-07-25T20:45:24Z",
           "image_tag": "2026.07.1",
