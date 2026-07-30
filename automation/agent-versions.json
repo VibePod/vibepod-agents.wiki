@@ -1944,11 +1944,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.75",
-        "image_tag": "2026.07.9",
-        "last_updated": "2026-07-25T03:35:19Z"
+        "agent_version": "1.0.76",
+        "image_tag": "2026.07.10",
+        "last_updated": "2026-07-30T03:26:56Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-30T03:26:56Z",
+          "image_tag": "2026.07.10",
+          "agent_version": "1.0.76",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-07-25T03:35:19Z",
           "image_tag": "2026.07.9",
@@ -2624,11 +2630,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.82.1",
-        "image_tag": "2026.07.10",
-        "last_updated": "2026-07-25T14:00:40Z"
+        "agent_version": "0.83.0",
+        "image_tag": "2026.07.11",
+        "last_updated": "2026-07-30T03:26:56Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-30T03:26:56Z",
+          "image_tag": "2026.07.11",
+          "agent_version": "0.83.0",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-07-25T14:00:40Z",
           "image_tag": "2026.07.10",
