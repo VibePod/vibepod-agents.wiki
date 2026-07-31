@@ -2974,11 +2974,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.3.4",
-        "image_tag": "2026.07.2",
-        "last_updated": "2026-07-27T10:07:36Z"
+        "agent_version": "0.3.5",
+        "image_tag": "2026.07.3",
+        "last_updated": "2026-07-31T14:33:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-31T14:33:20Z",
+          "image_tag": "2026.07.3",
+          "agent_version": "0.3.5",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-07-27T10:07:36Z",
           "image_tag": "2026.07.2",
