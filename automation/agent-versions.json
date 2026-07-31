@@ -675,11 +675,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.53.0",
-        "image_tag": "2026.07.4",
-        "last_updated": "2026-07-29T03:37:16Z"
+        "agent_version": "0.53.1",
+        "image_tag": "2026.07.5",
+        "last_updated": "2026-07-31T22:23:41Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-31T22:23:41Z",
+          "image_tag": "2026.07.5",
+          "agent_version": "0.53.1",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-07-29T03:37:16Z",
           "image_tag": "2026.07.4",
@@ -3017,11 +3023,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.61.1",
-        "image_tag": "2026.07.1",
-        "last_updated": "2026-07-29T22:14:30Z"
+        "agent_version": "v0.64.2",
+        "image_tag": "2026.07.2",
+        "last_updated": "2026-07-31T22:23:41Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-07-31T22:23:41Z",
+          "image_tag": "2026.07.2",
+          "agent_version": "v0.64.2",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-07-29T22:14:30Z",
           "image_tag": "2026.07.1",
