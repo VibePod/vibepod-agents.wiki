@@ -916,11 +916,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.18.10",
-        "image_tag": "2026.07.17",
-        "last_updated": "2026-07-30T19:50:28Z"
+        "agent_version": "1.18.11",
+        "image_tag": "2026.08.1",
+        "last_updated": "2026-08-01T13:54:08Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-01T13:54:08Z",
+          "image_tag": "2026.08.1",
+          "agent_version": "1.18.11",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-07-30T19:50:28Z",
           "image_tag": "2026.07.17",
