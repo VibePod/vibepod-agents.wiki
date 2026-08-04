@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.220",
-        "image_tag": "2026.07.21",
-        "last_updated": "2026-07-25T03:35:19Z"
+        "agent_version": "v2.1.221",
+        "image_tag": "2026.08.1",
+        "last_updated": "2026-08-04T03:35:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-04T03:35:20Z",
+          "image_tag": "2026.08.1",
+          "agent_version": "v2.1.221",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-07-25T03:35:19Z",
           "image_tag": "2026.07.21",
@@ -916,11 +922,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.18.11",
-        "image_tag": "2026.08.1",
-        "last_updated": "2026-08-01T13:54:08Z"
+        "agent_version": "1.18.12",
+        "image_tag": "2026.08.2",
+        "last_updated": "2026-08-04T03:35:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-04T03:35:20Z",
+          "image_tag": "2026.08.2",
+          "agent_version": "1.18.12",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-08-01T13:54:08Z",
           "image_tag": "2026.08.1",
@@ -1980,11 +1992,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.77",
-        "image_tag": "2026.07.11",
-        "last_updated": "2026-07-31T09:15:09Z"
+        "agent_version": "1.0.78",
+        "image_tag": "2026.08.1",
+        "last_updated": "2026-08-04T03:35:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-04T03:35:20Z",
+          "image_tag": "2026.08.1",
+          "agent_version": "1.0.78",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-07-31T09:15:09Z",
           "image_tag": "2026.07.11",
@@ -2998,11 +3016,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.3.5",
-        "image_tag": "2026.07.3",
-        "last_updated": "2026-07-31T14:33:20Z"
+        "agent_version": "0.3.6",
+        "image_tag": "2026.08.1",
+        "last_updated": "2026-08-04T03:35:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-04T03:35:20Z",
+          "image_tag": "2026.08.1",
+          "agent_version": "0.3.6",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-07-31T14:33:20Z",
           "image_tag": "2026.07.3",
@@ -3041,11 +3065,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.66.0",
-        "image_tag": "2026.08.2",
-        "last_updated": "2026-08-03T10:04:18Z"
+        "agent_version": "v0.67.1",
+        "image_tag": "2026.08.3",
+        "last_updated": "2026-08-04T03:35:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-04T03:35:20Z",
+          "image_tag": "2026.08.3",
+          "agent_version": "v0.67.1",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-08-03T10:04:18Z",
           "image_tag": "2026.08.2",
