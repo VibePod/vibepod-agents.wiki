@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-08-04T03:35:20Z
+Generated at: 2026-08-04T14:38:14Z
 
 ## Latest Versions
 
@@ -15,7 +15,7 @@ Generated at: 2026-08-04T03:35:20Z
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.23.3 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-08-03T15:14:44Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.53.1 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-07-31T22:23:41Z |
 | [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.67.1 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-08-04T03:35:20Z |
-| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.12 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-08-04T03:35:20Z |
+| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.13 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-08-04T14:38:14Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.83.0 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-07-30T03:26:56Z |
 | [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.3.6 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-08-04T03:35:20Z |
 
@@ -404,6 +404,7 @@ Generated at: 2026-08-04T03:35:20Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.08.3](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.08.3) | 1.18.13 | 2026-08-04T14:38:14Z |
 | [2026.08.2](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.08.2) | 1.18.12 | 2026-08-04T03:35:20Z |
 | [2026.08.1](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.08.1) | 1.18.11 | 2026-08-01T13:54:08Z |
 | [2026.07.17](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.07.17) | 1.18.10 | 2026-07-30T19:50:28Z |
