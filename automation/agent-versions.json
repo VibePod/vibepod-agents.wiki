@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.222",
-        "image_tag": "2026.08.2",
-        "last_updated": "2026-08-05T03:31:11Z"
+        "agent_version": "v2.1.223",
+        "image_tag": "2026.08.3",
+        "last_updated": "2026-08-06T03:35:02Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-06T03:35:02Z",
+          "image_tag": "2026.08.3",
+          "agent_version": "v2.1.223",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-08-05T03:31:11Z",
           "image_tag": "2026.08.2",
@@ -687,11 +693,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.53.1",
-        "image_tag": "2026.07.5",
-        "last_updated": "2026-07-31T22:23:41Z"
+        "agent_version": "0.54.0",
+        "image_tag": "2026.08.1",
+        "last_updated": "2026-08-06T03:35:02Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-06T03:35:02Z",
+          "image_tag": "2026.08.1",
+          "agent_version": "0.54.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-07-31T22:23:41Z",
           "image_tag": "2026.07.5",
@@ -928,11 +940,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.18.13",
-        "image_tag": "2026.08.3",
-        "last_updated": "2026-08-04T14:38:14Z"
+        "agent_version": "1.18.14",
+        "image_tag": "2026.08.4",
+        "last_updated": "2026-08-06T03:35:02Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-06T03:35:02Z",
+          "image_tag": "2026.08.4",
+          "agent_version": "1.18.14",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-08-04T14:38:14Z",
           "image_tag": "2026.08.3",
