@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-08-06T03:35:02Z
+Generated at: 2026-08-06T14:33:46Z
 
 ## Latest Versions
 
@@ -16,7 +16,7 @@ Generated at: 2026-08-06T03:35:02Z
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.54.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-08-06T03:35:02Z |
 | [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.68.0 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-08-05T09:03:37Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.14 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-08-06T03:35:02Z |
-| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.83.0 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-07-30T03:26:56Z |
+| [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.84.0 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-08-06T14:33:46Z |
 | [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.3.7 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-08-05T14:31:44Z |
 
 ## Release History
@@ -514,6 +514,7 @@ Generated at: 2026-08-06T03:35:02Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.08.1](https://hub.docker.com/r/vibepod/pi/tags?name=2026.08.1) | 0.84.0 | 2026-08-06T14:33:46Z |
 | [2026.07.11](https://hub.docker.com/r/vibepod/pi/tags?name=2026.07.11) | 0.83.0 | 2026-07-30T03:26:56Z |
 | [2026.07.10](https://hub.docker.com/r/vibepod/pi/tags?name=2026.07.10) | 0.82.1 | 2026-07-25T14:00:40Z |
 | [2026.07.9](https://hub.docker.com/r/vibepod/pi/tags?name=2026.07.9) | 0.82.0 | 2026-07-24T08:41:01Z |
