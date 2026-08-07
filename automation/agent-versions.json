@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.223",
-        "image_tag": "2026.08.3",
-        "last_updated": "2026-08-06T03:35:02Z"
+        "agent_version": "v2.1.224",
+        "image_tag": "2026.08.4",
+        "last_updated": "2026-08-07T07:39:42Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-07T07:39:42Z",
+          "image_tag": "2026.08.4",
+          "agent_version": "v2.1.224",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-08-06T03:35:02Z",
           "image_tag": "2026.08.3",
@@ -693,11 +699,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.54.0",
-        "image_tag": "2026.08.1",
-        "last_updated": "2026-08-06T03:35:02Z"
+        "agent_version": "0.54.4",
+        "image_tag": "2026.08.2",
+        "last_updated": "2026-08-07T07:39:42Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-07T07:39:42Z",
+          "image_tag": "2026.08.2",
+          "agent_version": "0.54.4",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-08-06T03:35:02Z",
           "image_tag": "2026.08.1",
@@ -940,11 +952,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.18.14",
-        "image_tag": "2026.08.4",
-        "last_updated": "2026-08-06T03:35:02Z"
+        "agent_version": "1.18.15",
+        "image_tag": "2026.08.5",
+        "last_updated": "2026-08-07T07:39:42Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-07T07:39:42Z",
+          "image_tag": "2026.08.5",
+          "agent_version": "1.18.15",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-08-06T03:35:02Z",
           "image_tag": "2026.08.4",
@@ -2738,11 +2756,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.84.0",
-        "image_tag": "2026.08.1",
-        "last_updated": "2026-08-06T14:33:46Z"
+        "agent_version": "0.84.1",
+        "image_tag": "2026.08.2",
+        "last_updated": "2026-08-07T07:39:42Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-07T07:39:42Z",
+          "image_tag": "2026.08.2",
+          "agent_version": "0.84.1",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-08-06T14:33:46Z",
           "image_tag": "2026.08.1",
