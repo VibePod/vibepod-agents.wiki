@@ -1,14 +1,14 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-08-07T07:39:42Z
+Generated at: 2026-08-07T19:13:58Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
 | [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.1.11 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-08-07T03:15:37Z |
-| [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.34.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-07-30T19:50:28Z |
+| [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.35.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-08-07T19:13:58Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.224 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-08-07T07:39:42Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.147.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-08-07T03:15:37Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.78 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-08-04T03:35:20Z |
@@ -51,6 +51,7 @@ Generated at: 2026-08-07T07:39:42Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.08.1](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.08.1) | 0.35.0 | 2026-08-07T19:13:58Z |
 | [2026.07.3](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.07.3) | 0.34.0 | 2026-07-30T19:50:28Z |
 | [2026.07.2](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.07.2) | 0.33.0 | 2026-07-18T03:29:51Z |
 | [2026.07.1](https://hub.docker.com/r/vibepod/auggie/tags?name=2026.07.1) | 0.32.0 | 2026-07-03T04:07:11Z |
