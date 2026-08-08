@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.224",
-        "image_tag": "2026.08.4",
-        "last_updated": "2026-08-07T07:39:42Z"
+        "agent_version": "v2.1.225",
+        "image_tag": "2026.08.5",
+        "last_updated": "2026-08-08T02:29:56Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-08T02:29:56Z",
+          "image_tag": "2026.08.5",
+          "agent_version": "v2.1.225",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-08-07T07:39:42Z",
           "image_tag": "2026.08.4",
@@ -3161,11 +3167,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.68.0",
-        "image_tag": "2026.08.4",
-        "last_updated": "2026-08-05T09:03:37Z"
+        "agent_version": "v0.71.1",
+        "image_tag": "2026.08.5",
+        "last_updated": "2026-08-08T02:29:56Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-08T02:29:56Z",
+          "image_tag": "2026.08.5",
+          "agent_version": "v0.71.1",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-08-05T09:03:37Z",
           "image_tag": "2026.08.4",
