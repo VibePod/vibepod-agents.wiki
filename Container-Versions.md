@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-08-12T02:42:49Z
+Generated at: 2026-08-12T19:19:01Z
 
 ## Latest Versions
 
@@ -14,7 +14,7 @@ Generated at: 2026-08-12T02:42:49Z
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.79 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-08-10T19:15:35Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.24.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-08-11T13:41:04Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.55.1 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-08-12T02:42:49Z |
-| [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.75.3 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-08-11T13:41:04Z |
+| [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.75.5 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-08-12T19:19:01Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.16 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-08-10T08:02:55Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.84.1 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-08-07T07:39:42Z |
 | [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.3.9 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-08-11T13:41:04Z |
@@ -412,6 +412,7 @@ Generated at: 2026-08-12T02:42:49Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.08.11](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.08.11) | v0.75.5 | 2026-08-12T19:19:01Z |
 | [2026.08.10](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.08.10) | v0.75.3 | 2026-08-11T13:41:04Z |
 | [2026.08.9](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.08.9) | v0.75.0 | 2026-08-10T08:02:55Z |
 | [2026.08.8](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.08.8) | v0.74.0 | 2026-08-10T02:33:20Z |
