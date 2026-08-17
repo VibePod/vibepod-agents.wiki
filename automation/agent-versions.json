@@ -3377,6 +3377,48 @@
           "reason": "imported-from-dockerhub"
         }
       ]
+    },
+    {
+      "target": "qwen",
+      "image_name": "qwen",
+      "docker_context": "docker/qwen",
+      "dockerfile": "docker/qwen/Dockerfile",
+      "version_command": "qwen --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "version_build_arg": "QWEN_VERSION",
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "npm",
+          "package": "@qwen-code/qwen-code"
+        }
+      },
+      "tracked": {},
+      "release_history": []
+    },
+    {
+      "target": "freebuff",
+      "image_name": "freebuff",
+      "docker_context": "docker/freebuff",
+      "dockerfile": "docker/freebuff/Dockerfile",
+      "version_command": "freebuff --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "version_build_arg": "FREEBUFF_VERSION",
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "npm",
+          "package": "freebuff"
+        }
+      },
+      "tracked": {},
+      "release_history": []
     }
   ]
 }
