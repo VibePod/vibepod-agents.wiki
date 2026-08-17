@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-08-17T07:14:55Z
+Generated at: 2026-08-17T13:04:22Z
 
 ## Latest Versions
 
@@ -17,7 +17,7 @@ Generated at: 2026-08-17T07:14:55Z
 | [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.77.1 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-08-17T07:14:55Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.18 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-08-13T02:45:41Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.84.2 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-08-14T13:41:25Z |
-| [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.3.10 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-08-15T12:57:46Z |
+| [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.3.11 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-08-17T13:04:22Z |
 
 ## Release History
 
@@ -579,6 +579,7 @@ Generated at: 2026-08-17T07:14:55Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.08.5](https://hub.docker.com/r/vibepod/tau/tags?name=2026.08.5) | 0.3.11 | 2026-08-17T13:04:22Z |
 | [2026.08.4](https://hub.docker.com/r/vibepod/tau/tags?name=2026.08.4) | 0.3.10 | 2026-08-15T12:57:46Z |
 | [2026.08.3](https://hub.docker.com/r/vibepod/tau/tags?name=2026.08.3) | 0.3.9 | 2026-08-11T13:41:04Z |
 | [2026.08.2](https://hub.docker.com/r/vibepod/tau/tags?name=2026.08.2) | 0.3.7 | 2026-08-05T14:31:44Z |
