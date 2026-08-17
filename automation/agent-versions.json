@@ -3396,8 +3396,19 @@
           "package": "@qwen-code/qwen-code"
         }
       },
-      "tracked": {},
-      "release_history": []
+      "tracked": {
+        "agent_version": "0.21.13",
+        "image_tag": "2026.08.1",
+        "last_updated": "2026-08-17T18:10:15Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-08-17T18:10:15Z",
+          "image_tag": "2026.08.1",
+          "agent_version": "0.21.13",
+          "reason": "No latest tag on Docker Hub"
+        }
+      ]
     },
     {
       "target": "freebuff",
@@ -3417,8 +3428,19 @@
           "package": "freebuff"
         }
       },
-      "tracked": {},
-      "release_history": []
+      "tracked": {
+        "agent_version": "0.0.149",
+        "image_tag": "2026.08.1",
+        "last_updated": "2026-08-17T18:10:15Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-08-17T18:10:15Z",
+          "image_tag": "2026.08.1",
+          "agent_version": "0.0.149",
+          "reason": "No latest tag on Docker Hub"
+        }
+      ]
     }
   ]
 }
