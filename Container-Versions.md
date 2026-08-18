@@ -1,13 +1,13 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-08-18T01:49:25Z
+Generated at: 2026-08-18T07:03:19Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.1.13 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-08-14T02:44:34Z |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.1.14 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-08-18T07:03:19Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.35.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-08-07T19:13:58Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.234 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-08-18T01:49:25Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.147.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-08-07T03:15:37Z |
@@ -27,6 +27,7 @@ Generated at: 2026-08-18T01:49:25Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.08.5](https://hub.docker.com/r/vibepod/agy/tags?name=2026.08.5) | 1.1.14 | 2026-08-18T07:03:19Z |
 | [2026.08.4](https://hub.docker.com/r/vibepod/agy/tags?name=2026.08.4) | 1.1.13 | 2026-08-14T02:44:34Z |
 | [2026.08.3](https://hub.docker.com/r/vibepod/agy/tags?name=2026.08.3) | 1.1.12 | 2026-08-11T02:26:12Z |
 | [2026.08.2](https://hub.docker.com/r/vibepod/agy/tags?name=2026.08.2) | 1.1.11 | 2026-08-07T03:15:37Z |
