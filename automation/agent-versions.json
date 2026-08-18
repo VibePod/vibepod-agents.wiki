@@ -3299,11 +3299,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.77.1",
-        "image_tag": "2026.08.13",
-        "last_updated": "2026-08-17T07:14:55Z"
+        "agent_version": "v0.78.0",
+        "image_tag": "2026.08.14",
+        "last_updated": "2026-08-18T13:06:37Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-18T13:06:37Z",
+          "image_tag": "2026.08.14",
+          "agent_version": "v0.78.0",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-08-17T07:14:55Z",
           "image_tag": "2026.08.13",
@@ -3447,11 +3453,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.149",
-        "image_tag": "2026.08.1",
-        "last_updated": "2026-08-17T18:10:15Z"
+        "agent_version": "0.0.150",
+        "image_tag": "2026.08.2",
+        "last_updated": "2026-08-18T13:06:37Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-18T13:06:37Z",
+          "image_tag": "2026.08.2",
+          "agent_version": "0.0.150",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-08-17T18:10:15Z",
           "image_tag": "2026.08.1",
