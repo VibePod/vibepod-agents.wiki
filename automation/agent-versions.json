@@ -3068,11 +3068,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.1.14",
-        "image_tag": "2026.08.5",
-        "last_updated": "2026-08-18T07:03:19Z"
+        "agent_version": "1.1.15",
+        "image_tag": "2026.08.6",
+        "last_updated": "2026-08-19T07:04:04Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-19T07:04:04Z",
+          "image_tag": "2026.08.6",
+          "agent_version": "1.1.15",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-08-18T07:03:19Z",
           "image_tag": "2026.08.5",
@@ -3439,11 +3445,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.21.13",
-        "image_tag": "2026.08.1",
-        "last_updated": "2026-08-17T18:10:15Z"
+        "agent_version": "0.21.14",
+        "image_tag": "2026.08.2",
+        "last_updated": "2026-08-19T07:04:04Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-19T07:04:04Z",
+          "image_tag": "2026.08.2",
+          "agent_version": "0.21.14",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-08-17T18:10:15Z",
           "image_tag": "2026.08.1",
