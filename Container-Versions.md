@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-08-21T13:09:41Z
+Generated at: 2026-08-21T15:17:57Z
 
 ## Latest Versions
 
@@ -13,6 +13,7 @@ Generated at: 2026-08-21T13:09:41Z
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.149.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-08-21T01:56:23Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.80 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-08-14T02:44:34Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.24.3 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-08-20T18:58:02Z |
+| [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) |  | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) |  |
 | [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.0.153 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-08-21T13:09:41Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.56.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-08-20T01:50:36Z |
 | [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.79.1 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-08-21T07:06:08Z |
@@ -384,6 +385,10 @@ Generated at: 2026-08-21T13:09:41Z
 | [2026.03.3](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.03.3) | v2.6.2 | 2026-03-24T03:13:12Z |
 | [2026.03.2](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.03.2) | v2.6.1 | 2026-03-23T19:13:11Z |
 | [2026.03.1](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.03.1) | v2.5.0 | 2026-03-22T00:18:40Z |
+
+### dsh
+
+No releases recorded.
 
 ### freebuff
 
