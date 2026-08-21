@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-08-21T01:56:23Z
+Generated at: 2026-08-21T07:06:08Z
 
 ## Latest Versions
 
@@ -15,7 +15,7 @@ Generated at: 2026-08-21T01:56:23Z
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.24.3 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-08-20T18:58:02Z |
 | [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.0.152 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-08-21T01:56:23Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.56.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-08-20T01:50:36Z |
-| [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.78.1 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-08-19T13:07:07Z |
+| [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.79.1 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-08-21T07:06:08Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.19 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-08-20T07:04:42Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.84.2 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-08-14T13:41:25Z |
 | [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.21.15 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-08-20T18:58:02Z |
@@ -441,6 +441,7 @@ Generated at: 2026-08-21T01:56:23Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.08.16](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.08.16) | v0.79.1 | 2026-08-21T07:06:08Z |
 | [2026.08.15](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.08.15) | v0.78.1 | 2026-08-19T13:07:07Z |
 | [2026.08.14](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.08.14) | v0.78.0 | 2026-08-18T13:06:37Z |
 | [2026.08.13](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.08.13) | v0.77.1 | 2026-08-17T07:14:55Z |
