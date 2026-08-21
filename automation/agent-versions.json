@@ -1036,11 +1036,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.18.20",
-        "image_tag": "2026.08.9",
-        "last_updated": "2026-08-21T13:09:41Z"
+        "agent_version": "1.18.21",
+        "image_tag": "2026.08.10",
+        "last_updated": "2026-08-21T15:19:14Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-21T15:19:14Z",
+          "image_tag": "2026.08.10",
+          "agent_version": "1.18.21",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-08-21T13:09:41Z",
           "image_tag": "2026.08.9",
@@ -3609,7 +3615,20 @@
           "type": "npm",
           "package": "@deepseek-ai/dsh"
         }
-      }
+      },
+      "tracked": {
+        "agent_version": "0.1.1-rc.2",
+        "image_tag": "2026.08.1",
+        "last_updated": "2026-08-21T15:19:14Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-08-21T15:19:14Z",
+          "image_tag": "2026.08.1",
+          "agent_version": "0.1.1-rc.2",
+          "reason": "No latest tag on Docker Hub"
+        }
+      ]
     }
   ]
 }
