@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.239",
-        "image_tag": "2026.08.17",
-        "last_updated": "2026-08-22T01:49:12Z"
+        "agent_version": "v2.1.240",
+        "image_tag": "2026.08.18",
+        "last_updated": "2026-08-22T18:47:50Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-22T18:47:50Z",
+          "image_tag": "2026.08.18",
+          "agent_version": "v2.1.240",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-08-22T01:49:12Z",
           "image_tag": "2026.08.17",
@@ -3541,11 +3547,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.21.15",
-        "image_tag": "2026.08.3",
-        "last_updated": "2026-08-20T18:58:02Z"
+        "agent_version": "0.22.0",
+        "image_tag": "2026.08.4",
+        "last_updated": "2026-08-22T18:47:50Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-22T18:47:50Z",
+          "image_tag": "2026.08.4",
+          "agent_version": "0.22.0",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-08-20T18:58:02Z",
           "image_tag": "2026.08.3",
