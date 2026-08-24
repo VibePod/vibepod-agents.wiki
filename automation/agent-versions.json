@@ -2948,11 +2948,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.84.2",
-        "image_tag": "2026.08.3",
-        "last_updated": "2026-08-14T13:41:25Z"
+        "agent_version": "0.84.3",
+        "image_tag": "2026.08.4",
+        "last_updated": "2026-08-24T13:11:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-24T13:11:29Z",
+          "image_tag": "2026.08.4",
+          "agent_version": "0.84.3",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-08-14T13:41:25Z",
           "image_tag": "2026.08.3",
@@ -3431,11 +3437,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.79.1",
-        "image_tag": "2026.08.16",
-        "last_updated": "2026-08-21T07:06:08Z"
+        "agent_version": "v0.80.0",
+        "image_tag": "2026.08.17",
+        "last_updated": "2026-08-24T13:11:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-24T13:11:29Z",
+          "image_tag": "2026.08.17",
+          "agent_version": "v0.80.0",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-08-21T07:06:08Z",
           "image_tag": "2026.08.16",
