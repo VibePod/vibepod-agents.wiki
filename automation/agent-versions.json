@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.247",
-        "image_tag": "2026.08.23",
-        "last_updated": "2026-08-27T09:47:00Z"
+        "agent_version": "v2.1.248",
+        "image_tag": "2026.08.24",
+        "last_updated": "2026-08-27T22:15:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-27T22:15:10Z",
+          "image_tag": "2026.08.24",
+          "agent_version": "v2.1.248",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-08-27T09:47:00Z",
           "image_tag": "2026.08.23",
@@ -1756,11 +1762,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.24.4",
-        "image_tag": "2026.08.6",
-        "last_updated": "2026-08-26T20:02:18Z"
+        "agent_version": "v2.24.5",
+        "image_tag": "2026.08.7",
+        "last_updated": "2026-08-27T22:15:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-27T22:15:10Z",
+          "image_tag": "2026.08.7",
+          "agent_version": "v2.24.5",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-08-26T20:02:18Z",
           "image_tag": "2026.08.6",
@@ -2256,11 +2268,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.80",
-        "image_tag": "2026.08.3",
-        "last_updated": "2026-08-14T02:44:34Z"
+        "agent_version": "1.0.81",
+        "image_tag": "2026.08.4",
+        "last_updated": "2026-08-27T22:15:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-27T22:15:10Z",
+          "image_tag": "2026.08.4",
+          "agent_version": "1.0.81",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-08-14T02:44:34Z",
           "image_tag": "2026.08.3",
