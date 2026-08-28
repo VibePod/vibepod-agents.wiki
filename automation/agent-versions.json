@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.250",
-        "image_tag": "2026.08.25",
-        "last_updated": "2026-08-28T11:22:20Z"
+        "agent_version": "v2.1.251",
+        "image_tag": "2026.08.26",
+        "last_updated": "2026-08-28T22:18:34Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-28T22:18:34Z",
+          "image_tag": "2026.08.26",
+          "agent_version": "v2.1.251",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-08-28T11:22:20Z",
           "image_tag": "2026.08.25",
@@ -3038,11 +3044,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.84.3",
-        "image_tag": "2026.08.4",
-        "last_updated": "2026-08-24T13:11:29Z"
+        "agent_version": "0.84.4",
+        "image_tag": "2026.08.5",
+        "last_updated": "2026-08-28T22:18:34Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-28T22:18:34Z",
+          "image_tag": "2026.08.5",
+          "agent_version": "0.84.4",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-08-24T13:11:29Z",
           "image_tag": "2026.08.4",
@@ -3460,11 +3472,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.4.0",
-        "image_tag": "2026.08.8",
-        "last_updated": "2026-08-25T01:51:16Z"
+        "agent_version": "0.4.1",
+        "image_tag": "2026.08.9",
+        "last_updated": "2026-08-28T22:18:34Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-28T22:18:34Z",
+          "image_tag": "2026.08.9",
+          "agent_version": "0.4.1",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-08-25T01:51:16Z",
           "image_tag": "2026.08.8",
@@ -3703,11 +3721,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.22.2",
-        "image_tag": "2026.08.6",
-        "last_updated": "2026-08-26T13:15:15Z"
+        "agent_version": "0.22.3",
+        "image_tag": "2026.08.7",
+        "last_updated": "2026-08-28T22:18:34Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-28T22:18:34Z",
+          "image_tag": "2026.08.7",
+          "agent_version": "0.22.3",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-08-26T13:15:15Z",
           "image_tag": "2026.08.6",
@@ -3765,11 +3789,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.157",
-        "image_tag": "2026.08.8",
-        "last_updated": "2026-08-27T09:47:00Z"
+        "agent_version": "0.0.160",
+        "image_tag": "2026.08.9",
+        "last_updated": "2026-08-28T22:18:34Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-28T22:18:34Z",
+          "image_tag": "2026.08.9",
+          "agent_version": "0.0.160",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-08-27T09:47:00Z",
           "image_tag": "2026.08.8",
