@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-08-29T07:03:29Z
+Generated at: 2026-08-29T16:42:30Z
 
 ## Latest Versions
 
@@ -10,7 +10,7 @@ Generated at: 2026-08-29T07:03:29Z
 | [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.1.22 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-08-27T09:47:00Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.36.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-08-22T01:49:12Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.251 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-08-28T22:18:34Z |
-| [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.150.1 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-08-27T09:47:00Z |
+| [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.151.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-08-29T16:42:30Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.81 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-08-27T22:15:10Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.24.5 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-08-27T22:15:10Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.1.1-rc.2 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-08-21T15:19:14Z |
@@ -229,6 +229,7 @@ Generated at: 2026-08-29T07:03:29Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.08.8](https://hub.docker.com/r/vibepod/codex/tags?name=2026.08.8) | 0.151.0 | 2026-08-29T16:42:30Z |
 | [2026.08.7](https://hub.docker.com/r/vibepod/codex/tags?name=2026.08.7) | 0.150.1 | 2026-08-27T09:47:00Z |
 | [2026.08.6](https://hub.docker.com/r/vibepod/codex/tags?name=2026.08.6) | 0.150.0 | 2026-08-26T20:02:18Z |
 | [2026.08.5](https://hub.docker.com/r/vibepod/codex/tags?name=2026.08.5) | 0.149.1 | 2026-08-24T01:56:38Z |

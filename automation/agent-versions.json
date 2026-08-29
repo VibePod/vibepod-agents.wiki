@@ -2725,11 +2725,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.150.1",
-        "image_tag": "2026.08.7",
-        "last_updated": "2026-08-27T09:47:00Z"
+        "agent_version": "0.151.0",
+        "image_tag": "2026.08.8",
+        "last_updated": "2026-08-29T16:42:30Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-29T16:42:30Z",
+          "image_tag": "2026.08.8",
+          "agent_version": "0.151.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-08-27T09:47:00Z",
           "image_tag": "2026.08.7",
