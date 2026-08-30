@@ -2286,11 +2286,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.81",
-        "image_tag": "2026.08.4",
-        "last_updated": "2026-08-27T22:15:10Z"
+        "agent_version": "1.0.82",
+        "image_tag": "2026.08.5",
+        "last_updated": "2026-08-30T05:23:06Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-30T05:23:06Z",
+          "image_tag": "2026.08.5",
+          "agent_version": "1.0.82",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-08-27T22:15:10Z",
           "image_tag": "2026.08.4",
@@ -3801,11 +3807,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.160",
-        "image_tag": "2026.08.9",
-        "last_updated": "2026-08-28T22:18:34Z"
+        "agent_version": "0.0.161",
+        "image_tag": "2026.08.10",
+        "last_updated": "2026-08-30T05:23:06Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-30T05:23:06Z",
+          "image_tag": "2026.08.10",
+          "agent_version": "0.0.161",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-08-28T22:18:34Z",
           "image_tag": "2026.08.9",
