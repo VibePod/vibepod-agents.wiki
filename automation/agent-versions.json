@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.251",
-        "image_tag": "2026.08.26",
-        "last_updated": "2026-08-28T22:18:34Z"
+        "agent_version": "v2.1.252",
+        "image_tag": "2026.08.27",
+        "last_updated": "2026-08-31T22:49:41Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-31T22:49:41Z",
+          "image_tag": "2026.08.27",
+          "agent_version": "v2.1.252",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-08-28T22:18:34Z",
           "image_tag": "2026.08.26",
@@ -3819,11 +3825,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.162",
-        "image_tag": "2026.08.11",
-        "last_updated": "2026-08-30T21:04:30Z"
+        "agent_version": "0.0.163",
+        "image_tag": "2026.08.12",
+        "last_updated": "2026-08-31T22:49:41Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-08-31T22:49:41Z",
+          "image_tag": "2026.08.12",
+          "agent_version": "0.0.163",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-08-30T21:04:30Z",
           "image_tag": "2026.08.11",
