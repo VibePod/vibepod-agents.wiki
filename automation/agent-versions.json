@@ -843,11 +843,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.57.0",
-        "image_tag": "2026.08.5",
-        "last_updated": "2026-08-25T18:55:35Z"
+        "agent_version": "0.58.0",
+        "image_tag": "2026.09.1",
+        "last_updated": "2026-09-01T21:01:28Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-01T21:01:28Z",
+          "image_tag": "2026.09.1",
+          "agent_version": "0.58.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-08-25T18:55:35Z",
           "image_tag": "2026.08.5",
@@ -3843,11 +3849,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.163",
-        "image_tag": "2026.08.12",
-        "last_updated": "2026-08-31T22:49:41Z"
+        "agent_version": "0.0.164",
+        "image_tag": "2026.09.1",
+        "last_updated": "2026-09-01T21:01:28Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-01T21:01:28Z",
+          "image_tag": "2026.09.1",
+          "agent_version": "0.0.164",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-08-31T22:49:41Z",
           "image_tag": "2026.08.12",
