@@ -2737,11 +2737,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.151.0",
-        "image_tag": "2026.08.8",
-        "last_updated": "2026-08-29T16:42:30Z"
+        "agent_version": "0.152.0",
+        "image_tag": "2026.09.1",
+        "last_updated": "2026-09-01T05:06:38Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-01T05:06:38Z",
+          "image_tag": "2026.09.1",
+          "agent_version": "0.152.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-08-29T16:42:30Z",
           "image_tag": "2026.08.8",
@@ -3272,11 +3278,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.1.22",
-        "image_tag": "2026.08.13",
-        "last_updated": "2026-08-27T09:47:00Z"
+        "agent_version": "1.1.23",
+        "image_tag": "2026.09.1",
+        "last_updated": "2026-09-01T05:06:38Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-01T05:06:38Z",
+          "image_tag": "2026.09.1",
+          "agent_version": "1.1.23",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-08-27T09:47:00Z",
           "image_tag": "2026.08.13",
