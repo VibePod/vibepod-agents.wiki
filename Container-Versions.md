@@ -1,23 +1,23 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-09-01T21:01:28Z
+Generated at: 2026-09-02T04:32:27Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.1.23 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-09-01T05:06:38Z |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.1.24 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-09-02T04:32:27Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.36.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-08-22T01:49:12Z |
-| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.257 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-09-01T18:11:47Z |
-| [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.152.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-09-01T05:06:38Z |
+| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.258 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-09-02T04:32:27Z |
+| [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.152.1 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-09-02T04:32:27Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.82 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-08-30T05:23:06Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.24.5 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-08-27T22:15:10Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.1.1-rc.2 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-08-21T15:19:14Z |
-| [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.0.164 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-09-01T21:01:28Z |
+| [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.0.166 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-09-02T04:32:27Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.58.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-09-01T21:01:28Z |
 | [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.81.4 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-08-31T05:32:57Z |
-| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.25 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-08-28T11:22:20Z |
+| [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.26 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-09-02T04:32:27Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.84.4 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-08-28T22:18:34Z |
 | [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.22.3 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-08-28T22:18:34Z |
 | [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.4.1 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-08-28T22:18:34Z |
@@ -28,6 +28,7 @@ Generated at: 2026-09-01T21:01:28Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.2](https://hub.docker.com/r/vibepod/agy/tags?name=2026.09.2) | 1.1.24 | 2026-09-02T04:32:27Z |
 | [2026.09.1](https://hub.docker.com/r/vibepod/agy/tags?name=2026.09.1) | 1.1.23 | 2026-09-01T05:06:38Z |
 | [2026.08.13](https://hub.docker.com/r/vibepod/agy/tags?name=2026.08.13) | 1.1.22 | 2026-08-27T09:47:00Z |
 | [2026.08.12](https://hub.docker.com/r/vibepod/agy/tags?name=2026.08.12) | 1.1.21 | 2026-08-26T07:07:31Z |
@@ -94,6 +95,7 @@ Generated at: 2026-09-01T21:01:28Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.2](https://hub.docker.com/r/vibepod/claude/tags?name=2026.09.2) | v2.1.258 | 2026-09-02T04:32:27Z |
 | [2026.09.1](https://hub.docker.com/r/vibepod/claude/tags?name=2026.09.1) | v2.1.257 | 2026-09-01T18:11:47Z |
 | [2026.08.27](https://hub.docker.com/r/vibepod/claude/tags?name=2026.08.27) | v2.1.252 | 2026-08-31T22:49:41Z |
 | [2026.08.26](https://hub.docker.com/r/vibepod/claude/tags?name=2026.08.26) | v2.1.251 | 2026-08-28T22:18:34Z |
@@ -232,6 +234,7 @@ Generated at: 2026-09-01T21:01:28Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.2](https://hub.docker.com/r/vibepod/codex/tags?name=2026.09.2) | 0.152.1 | 2026-09-02T04:32:27Z |
 | [2026.09.1](https://hub.docker.com/r/vibepod/codex/tags?name=2026.09.1) | 0.152.0 | 2026-09-01T05:06:38Z |
 | [2026.08.8](https://hub.docker.com/r/vibepod/codex/tags?name=2026.08.8) | 0.151.0 | 2026-08-29T16:42:30Z |
 | [2026.08.7](https://hub.docker.com/r/vibepod/codex/tags?name=2026.08.7) | 0.150.1 | 2026-08-27T09:47:00Z |
@@ -424,6 +427,7 @@ Generated at: 2026-09-01T21:01:28Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.2](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.2) | 0.0.166 | 2026-09-02T04:32:27Z |
 | [2026.09.1](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.1) | 0.0.164 | 2026-09-01T21:01:28Z |
 | [2026.08.12](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.08.12) | 0.0.163 | 2026-08-31T22:49:41Z |
 | [2026.08.11](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.08.11) | 0.0.162 | 2026-08-30T21:04:30Z |
@@ -517,6 +521,7 @@ Generated at: 2026-09-01T21:01:28Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.1](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.09.1) | 1.18.26 | 2026-09-02T04:32:27Z |
 | [2026.08.13](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.08.13) | 1.18.25 | 2026-08-28T11:22:20Z |
 | [2026.08.12](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.08.12) | 1.18.23 | 2026-08-25T07:07:16Z |
 | [2026.08.11](https://hub.docker.com/r/vibepod/opencode/tags?name=2026.08.11) | 1.18.22 | 2026-08-24T18:57:58Z |
