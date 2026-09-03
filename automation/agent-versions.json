@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.258",
-        "image_tag": "2026.09.2",
-        "last_updated": "2026-09-02T04:32:27Z"
+        "agent_version": "v2.1.259",
+        "image_tag": "2026.09.3",
+        "last_updated": "2026-09-03T04:32:19Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-03T04:32:19Z",
+          "image_tag": "2026.09.3",
+          "agent_version": "v2.1.259",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-09-02T04:32:27Z",
           "image_tag": "2026.09.2",
@@ -1126,11 +1132,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.18.26",
-        "image_tag": "2026.09.1",
-        "last_updated": "2026-09-02T04:32:27Z"
+        "agent_version": "1.18.27",
+        "image_tag": "2026.09.2",
+        "last_updated": "2026-09-03T04:32:19Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-03T04:32:19Z",
+          "image_tag": "2026.09.2",
+          "agent_version": "1.18.27",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-09-02T04:32:27Z",
           "image_tag": "2026.09.1",
@@ -2761,11 +2773,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.152.1",
-        "image_tag": "2026.09.2",
-        "last_updated": "2026-09-02T04:32:27Z"
+        "agent_version": "0.153.0",
+        "image_tag": "2026.09.3",
+        "last_updated": "2026-09-03T04:32:19Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-03T04:32:19Z",
+          "image_tag": "2026.09.3",
+          "agent_version": "0.153.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-09-02T04:32:27Z",
           "image_tag": "2026.09.2",
@@ -3308,11 +3326,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.1.24",
-        "image_tag": "2026.09.2",
-        "last_updated": "2026-09-02T04:32:27Z"
+        "agent_version": "1.1.25",
+        "image_tag": "2026.09.3",
+        "last_updated": "2026-09-03T04:32:19Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-03T04:32:19Z",
+          "image_tag": "2026.09.3",
+          "agent_version": "1.1.25",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-09-02T04:32:27Z",
           "image_tag": "2026.09.2",
@@ -3873,11 +3897,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.166",
-        "image_tag": "2026.09.2",
-        "last_updated": "2026-09-02T04:32:27Z"
+        "agent_version": "0.0.167",
+        "image_tag": "2026.09.3",
+        "last_updated": "2026-09-03T04:32:19Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-03T04:32:19Z",
+          "image_tag": "2026.09.3",
+          "agent_version": "0.0.167",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-09-02T04:32:27Z",
           "image_tag": "2026.09.2",
