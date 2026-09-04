@@ -1828,11 +1828,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.24.5",
-        "image_tag": "2026.08.7",
-        "last_updated": "2026-08-27T22:15:10Z"
+        "agent_version": "v2.25.0",
+        "image_tag": "2026.09.1",
+        "last_updated": "2026-09-04T11:16:31Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-04T11:16:31Z",
+          "image_tag": "2026.09.1",
+          "agent_version": "v2.25.0",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-08-27T22:15:10Z",
           "image_tag": "2026.08.7",
@@ -3128,11 +3134,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.84.4",
-        "image_tag": "2026.08.5",
-        "last_updated": "2026-08-28T22:18:34Z"
+        "agent_version": "0.85.0",
+        "image_tag": "2026.09.1",
+        "last_updated": "2026-09-04T11:16:31Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-04T11:16:31Z",
+          "image_tag": "2026.09.1",
+          "agent_version": "0.85.0",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-08-28T22:18:34Z",
           "image_tag": "2026.08.5",
@@ -3933,11 +3945,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.167",
-        "image_tag": "2026.09.3",
-        "last_updated": "2026-09-03T04:32:19Z"
+        "agent_version": "0.0.168",
+        "image_tag": "2026.09.4",
+        "last_updated": "2026-09-04T11:16:31Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-04T11:16:31Z",
+          "image_tag": "2026.09.4",
+          "agent_version": "0.0.168",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-09-03T04:32:19Z",
           "image_tag": "2026.09.3",
