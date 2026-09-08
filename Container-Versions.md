@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-09-07T04:39:36Z
+Generated at: 2026-09-08T16:37:14Z
 
 ## Latest Versions
 
@@ -14,12 +14,12 @@ Generated at: 2026-09-07T04:39:36Z
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.83 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-09-04T16:20:22Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.25.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-09-04T11:16:31Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.1.2-rc.1 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-09-04T04:31:26Z |
-| [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.0.171 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-09-05T20:19:16Z |
+| [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.0.172 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-09-08T16:37:14Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.58.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-09-01T21:01:28Z |
 | [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.84.0 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-09-07T04:39:36Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.29 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-09-05T04:27:03Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.85.1 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-09-05T15:12:34Z |
-| [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.23.0 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-09-03T16:24:34Z |
+| [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.23.1 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-09-08T16:37:14Z |
 | [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.4.1 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-08-28T22:18:34Z |
 
 ## Release History
@@ -441,6 +441,7 @@ Generated at: 2026-09-07T04:39:36Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.7](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.7) | 0.0.172 | 2026-09-08T16:37:14Z |
 | [2026.09.6](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.6) | 0.0.171 | 2026-09-05T20:19:16Z |
 | [2026.09.5](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.5) | 0.0.170 | 2026-09-05T10:34:13Z |
 | [2026.09.4](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.4) | 0.0.168 | 2026-09-04T11:16:31Z |
@@ -700,6 +701,7 @@ Generated at: 2026-09-07T04:39:36Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.2](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.09.2) | 0.23.1 | 2026-09-08T16:37:14Z |
 | [2026.09.1](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.09.1) | 0.23.0 | 2026-09-03T16:24:34Z |
 | [2026.08.7](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.08.7) | 0.22.3 | 2026-08-28T22:18:34Z |
 | [2026.08.6](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.08.6) | 0.22.2 | 2026-08-26T13:15:15Z |

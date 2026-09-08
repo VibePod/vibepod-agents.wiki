@@ -3949,11 +3949,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.23.0",
-        "image_tag": "2026.09.1",
-        "last_updated": "2026-09-03T16:24:34Z"
+        "agent_version": "0.23.1",
+        "image_tag": "2026.09.2",
+        "last_updated": "2026-09-08T16:37:14Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-08T16:37:14Z",
+          "image_tag": "2026.09.2",
+          "agent_version": "0.23.1",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-09-03T16:24:34Z",
           "image_tag": "2026.09.1",
@@ -4023,11 +4029,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.171",
-        "image_tag": "2026.09.6",
-        "last_updated": "2026-09-05T20:19:16Z"
+        "agent_version": "0.0.172",
+        "image_tag": "2026.09.7",
+        "last_updated": "2026-09-08T16:37:14Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-08T16:37:14Z",
+          "image_tag": "2026.09.7",
+          "agent_version": "0.0.172",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-09-05T20:19:16Z",
           "image_tag": "2026.09.6",
