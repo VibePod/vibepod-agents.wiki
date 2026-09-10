@@ -1882,11 +1882,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.25.1",
-        "image_tag": "2026.09.2",
-        "last_updated": "2026-09-09T16:37:28Z"
+        "agent_version": "v2.25.2",
+        "image_tag": "2026.09.3",
+        "last_updated": "2026-09-10T16:23:28Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-10T16:23:28Z",
+          "image_tag": "2026.09.3",
+          "agent_version": "v2.25.2",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-09-09T16:37:28Z",
           "image_tag": "2026.09.2",
@@ -4009,11 +4015,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.23.2",
-        "image_tag": "2026.09.3",
-        "last_updated": "2026-09-09T11:21:41Z"
+        "agent_version": "0.23.3",
+        "image_tag": "2026.09.4",
+        "last_updated": "2026-09-10T16:23:28Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-10T16:23:28Z",
+          "image_tag": "2026.09.4",
+          "agent_version": "0.23.3",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-09-09T11:21:41Z",
           "image_tag": "2026.09.3",

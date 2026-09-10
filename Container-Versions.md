@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-09-10T11:18:13Z
+Generated at: 2026-09-10T16:23:28Z
 
 ## Latest Versions
 
@@ -12,7 +12,7 @@ Generated at: 2026-09-10T11:18:13Z
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.267 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-09-09T21:00:45Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.154.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-09-10T04:41:19Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.83 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-09-04T16:20:22Z |
-| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.25.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-09-09T16:37:28Z |
+| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.25.2 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-09-10T16:23:28Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.1.5-rc.1 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-09-10T04:41:19Z |
 | [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.0.172 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-09-08T16:37:14Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.59.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-09-09T04:40:25Z |
@@ -20,7 +20,7 @@ Generated at: 2026-09-10T11:18:13Z
 | [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.84.0 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-09-07T04:39:36Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.18.30 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-09-09T04:40:25Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 0.85.1 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-09-05T15:12:34Z |
-| [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.23.2 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-09-09T11:21:41Z |
+| [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.23.3 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-09-10T16:23:28Z |
 | [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.4.2 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-09-10T11:18:13Z |
 
 ## Release History
@@ -384,6 +384,7 @@ Generated at: 2026-09-10T11:18:13Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.3](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.09.3) | v2.25.2 | 2026-09-10T16:23:28Z |
 | [2026.09.2](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.09.2) | v2.25.1 | 2026-09-09T16:37:28Z |
 | [2026.09.1](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.09.1) | v2.25.0 | 2026-09-04T11:16:31Z |
 | [2026.08.7](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.08.7) | v2.24.5 | 2026-08-27T22:15:10Z |
@@ -719,6 +720,7 @@ Generated at: 2026-09-10T11:18:13Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.4](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.09.4) | 0.23.3 | 2026-09-10T16:23:28Z |
 | [2026.09.3](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.09.3) | 0.23.2 | 2026-09-09T11:21:41Z |
 | [2026.09.2](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.09.2) | 0.23.1 | 2026-09-08T16:37:14Z |
 | [2026.09.1](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.09.1) | 0.23.0 | 2026-09-03T16:24:34Z |
