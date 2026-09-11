@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.268",
-        "image_tag": "2026.09.10",
-        "last_updated": "2026-09-10T20:51:12Z"
+        "agent_version": "v2.1.269",
+        "image_tag": "2026.09.11",
+        "last_updated": "2026-09-11T20:57:21Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-11T20:57:21Z",
+          "image_tag": "2026.09.11",
+          "agent_version": "v2.1.269",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-09-10T20:51:12Z",
           "image_tag": "2026.09.10",
@@ -4315,11 +4321,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2026.9.7",
-        "image_tag": "2026.09.2",
-        "last_updated": "2026-09-09T16:42:22Z"
+        "agent_version": "v2026.9.11",
+        "image_tag": "2026.09.3",
+        "last_updated": "2026-09-11T20:57:21Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-11T20:57:21Z",
+          "image_tag": "2026.09.3",
+          "agent_version": "v2026.9.11",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-09-09T16:42:22Z",
           "image_tag": "2026.09.2",
