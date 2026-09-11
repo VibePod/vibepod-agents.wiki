@@ -4113,11 +4113,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.172",
-        "image_tag": "2026.09.7",
-        "last_updated": "2026-09-08T16:37:14Z"
+        "agent_version": "0.0.173",
+        "image_tag": "2026.09.8",
+        "last_updated": "2026-09-11T04:38:36Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-11T04:38:36Z",
+          "image_tag": "2026.09.8",
+          "agent_version": "0.0.173",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-09-08T16:37:14Z",
           "image_tag": "2026.09.7",
