@@ -1192,11 +1192,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.18.30",
-        "image_tag": "2026.09.5",
-        "last_updated": "2026-09-09T04:40:25Z"
+        "agent_version": "1.18.31",
+        "image_tag": "2026.09.6",
+        "last_updated": "2026-09-14T21:48:27Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-14T21:48:27Z",
+          "image_tag": "2026.09.6",
+          "agent_version": "1.18.31",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-09-09T04:40:25Z",
           "image_tag": "2026.09.5",
@@ -4069,11 +4075,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.23.3",
-        "image_tag": "2026.09.4",
-        "last_updated": "2026-09-10T16:23:28Z"
+        "agent_version": "0.23.4",
+        "image_tag": "2026.09.5",
+        "last_updated": "2026-09-14T21:48:27Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-14T21:48:27Z",
+          "image_tag": "2026.09.5",
+          "agent_version": "0.23.4",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-09-10T16:23:28Z",
           "image_tag": "2026.09.4",
@@ -4357,11 +4369,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2026.9.11",
-        "image_tag": "2026.09.3",
-        "last_updated": "2026-09-11T20:57:21Z"
+        "agent_version": "v2026.9.14",
+        "image_tag": "2026.09.4",
+        "last_updated": "2026-09-14T21:48:27Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-14T21:48:27Z",
+          "image_tag": "2026.09.4",
+          "agent_version": "v2026.9.14",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-09-11T20:57:21Z",
           "image_tag": "2026.09.3",
