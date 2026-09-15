@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.270",
-        "image_tag": "2026.09.12",
-        "last_updated": "2026-09-12T20:32:22Z"
+        "agent_version": "v2.1.272",
+        "image_tag": "2026.09.13",
+        "last_updated": "2026-09-15T04:53:09Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-15T04:53:09Z",
+          "image_tag": "2026.09.13",
+          "agent_version": "v2.1.272",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-09-12T20:32:22Z",
           "image_tag": "2026.09.12",
@@ -3482,11 +3488,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.2.2",
-        "image_tag": "2026.09.9",
-        "last_updated": "2026-09-12T04:33:13Z"
+        "agent_version": "1.2.3",
+        "image_tag": "2026.09.10",
+        "last_updated": "2026-09-15T04:53:09Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-15T04:53:09Z",
+          "image_tag": "2026.09.10",
+          "agent_version": "1.2.3",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-09-12T04:33:13Z",
           "image_tag": "2026.09.9",
