@@ -2460,11 +2460,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.83",
-        "image_tag": "2026.09.1",
-        "last_updated": "2026-09-04T16:20:22Z"
+        "agent_version": "1.0.85",
+        "image_tag": "2026.09.2",
+        "last_updated": "2026-09-16T04:48:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-16T04:48:01Z",
+          "image_tag": "2026.09.2",
+          "agent_version": "1.0.85",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-09-04T16:20:22Z",
           "image_tag": "2026.09.1",
@@ -3500,11 +3506,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.2.3",
-        "image_tag": "2026.09.10",
-        "last_updated": "2026-09-15T04:53:09Z"
+        "agent_version": "1.2.4",
+        "image_tag": "2026.09.11",
+        "last_updated": "2026-09-16T04:48:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-16T04:48:01Z",
+          "image_tag": "2026.09.11",
+          "agent_version": "1.2.4",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-09-15T04:53:09Z",
           "image_tag": "2026.09.10",
