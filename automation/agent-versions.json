@@ -4385,11 +4385,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.1.5-rc.1",
-        "image_tag": "2026.09.2",
-        "last_updated": "2026-09-10T04:41:19Z"
+        "agent_version": "0.1.5-rc.2",
+        "image_tag": "2026.09.3",
+        "last_updated": "2026-09-17T16:58:50Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-17T16:58:50Z",
+          "image_tag": "2026.09.3",
+          "agent_version": "0.1.5-rc.2",
+          "reason": "Upstream npm:@deepseek-ai/dsh updated"
+        },
         {
           "released_at": "2026-09-10T04:41:19Z",
           "image_tag": "2026.09.2",
