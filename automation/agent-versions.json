@@ -3332,11 +3332,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.85.1",
-        "image_tag": "2026.09.2",
-        "last_updated": "2026-09-05T15:12:34Z"
+        "agent_version": "0.86.0",
+        "image_tag": "2026.09.3",
+        "last_updated": "2026-09-20T04:52:52Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-20T04:52:52Z",
+          "image_tag": "2026.09.3",
+          "agent_version": "0.86.0",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-09-05T15:12:34Z",
           "image_tag": "2026.09.2",
