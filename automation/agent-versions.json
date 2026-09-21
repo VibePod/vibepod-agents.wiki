@@ -2490,11 +2490,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.86",
-        "image_tag": "2026.09.3",
-        "last_updated": "2026-09-18T04:42:07Z"
+        "agent_version": "1.0.87",
+        "image_tag": "2026.09.4",
+        "last_updated": "2026-09-21T21:58:08Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-21T21:58:08Z",
+          "image_tag": "2026.09.4",
+          "agent_version": "1.0.87",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-09-18T04:42:07Z",
           "image_tag": "2026.09.3",
@@ -3332,11 +3338,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.86.1",
-        "image_tag": "2026.09.4",
-        "last_updated": "2026-09-20T11:21:57Z"
+        "agent_version": "0.87.0",
+        "image_tag": "2026.09.5",
+        "last_updated": "2026-09-21T21:58:08Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-21T21:58:08Z",
+          "image_tag": "2026.09.5",
+          "agent_version": "0.87.0",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-09-20T11:21:57Z",
           "image_tag": "2026.09.4",
@@ -4201,11 +4213,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.24.2",
-        "image_tag": "2026.09.8",
-        "last_updated": "2026-09-20T16:04:36Z"
+        "agent_version": "0.24.3",
+        "image_tag": "2026.09.9",
+        "last_updated": "2026-09-21T21:58:08Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-21T21:58:08Z",
+          "image_tag": "2026.09.9",
+          "agent_version": "0.24.3",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-09-20T16:04:36Z",
           "image_tag": "2026.09.8",
@@ -4549,11 +4567,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2026.9.14",
-        "image_tag": "2026.09.4",
-        "last_updated": "2026-09-14T21:48:27Z"
+        "agent_version": "v2026.9.21",
+        "image_tag": "2026.09.5",
+        "last_updated": "2026-09-21T21:58:08Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-21T21:58:08Z",
+          "image_tag": "2026.09.5",
+          "agent_version": "v2026.9.21",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-09-14T21:48:27Z",
           "image_tag": "2026.09.4",
