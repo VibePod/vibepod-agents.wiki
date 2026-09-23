@@ -1960,11 +1960,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.25.7",
-        "image_tag": "2026.09.7",
-        "last_updated": "2026-09-22T11:36:38Z"
+        "agent_version": "v2.25.8",
+        "image_tag": "2026.09.8",
+        "last_updated": "2026-09-23T16:56:56Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-23T16:56:56Z",
+          "image_tag": "2026.09.8",
+          "agent_version": "v2.25.8",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-09-22T11:36:38Z",
           "image_tag": "2026.09.7",
@@ -3934,11 +3940,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.4.4",
-        "image_tag": "2026.09.3",
-        "last_updated": "2026-09-13T16:15:37Z"
+        "agent_version": "0.4.5",
+        "image_tag": "2026.09.4",
+        "last_updated": "2026-09-23T16:56:56Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-23T16:56:56Z",
+          "image_tag": "2026.09.4",
+          "agent_version": "0.4.5",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-09-13T16:15:37Z",
           "image_tag": "2026.09.3",
@@ -4049,11 +4061,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.87.1",
-        "image_tag": "2026.09.10",
-        "last_updated": "2026-09-23T11:34:29Z"
+        "agent_version": "v0.88.0",
+        "image_tag": "2026.09.11",
+        "last_updated": "2026-09-23T16:56:56Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-23T16:56:56Z",
+          "image_tag": "2026.09.11",
+          "agent_version": "v0.88.0",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-09-23T11:34:29Z",
           "image_tag": "2026.09.10",
