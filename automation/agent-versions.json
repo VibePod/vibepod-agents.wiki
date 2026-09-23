@@ -4049,11 +4049,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.87.0",
-        "image_tag": "2026.09.9",
-        "last_updated": "2026-09-23T04:43:51Z"
+        "agent_version": "v0.87.1",
+        "image_tag": "2026.09.10",
+        "last_updated": "2026-09-23T11:34:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-23T11:34:29Z",
+          "image_tag": "2026.09.10",
+          "agent_version": "v0.87.1",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-09-23T04:43:51Z",
           "image_tag": "2026.09.9",
@@ -4401,11 +4407,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.185",
-        "image_tag": "2026.09.17",
-        "last_updated": "2026-09-23T04:43:51Z"
+        "agent_version": "0.0.186",
+        "image_tag": "2026.09.18",
+        "last_updated": "2026-09-23T11:34:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-23T11:34:29Z",
+          "image_tag": "2026.09.18",
+          "agent_version": "0.0.186",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-09-23T04:43:51Z",
           "image_tag": "2026.09.17",
@@ -4601,11 +4613,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.1.5-rc.2",
-        "image_tag": "2026.09.3",
-        "last_updated": "2026-09-17T16:58:50Z"
+        "agent_version": "0.1.5-rc.3",
+        "image_tag": "2026.09.4",
+        "last_updated": "2026-09-23T11:34:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-23T11:34:29Z",
+          "image_tag": "2026.09.4",
+          "agent_version": "0.1.5-rc.3",
+          "reason": "Upstream npm:@deepseek-ai/dsh updated"
+        },
         {
           "released_at": "2026-09-17T16:58:50Z",
           "image_tag": "2026.09.3",
