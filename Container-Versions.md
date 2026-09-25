@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-09-25T11:49:30Z
+Generated at: 2026-09-25T17:09:51Z
 
 ## Latest Versions
 
@@ -14,7 +14,7 @@ Generated at: 2026-09-25T11:49:30Z
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.88 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-09-24T20:39:20Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v2.25.8 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-09-24T20:39:20Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.1.5-rc.3 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-09-24T20:39:20Z |
-| [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.0.196 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-09-25T11:49:30Z |
+| [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.0.197 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-09-25T17:09:51Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.61.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-09-24T20:39:20Z |
 | [hermes](https://hub.docker.com/r/vibepod/hermes) | [pypi:hermes-agent](https://pypi.org/project/hermes-agent/) | v2026.9.24 | [latest](https://hub.docker.com/r/vibepod/hermes/tags?name=latest) | 2026-09-24T20:39:20Z |
 | [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.88.0 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-09-24T20:39:20Z |
@@ -496,6 +496,7 @@ Generated at: 2026-09-25T11:49:30Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.09.24](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.24) | 0.0.197 | 2026-09-25T17:09:51Z |
 | [2026.09.23](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.23) | 0.0.196 | 2026-09-25T11:49:30Z |
 | [2026.09.22](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.22) | 0.0.195 | 2026-09-24T20:39:20Z |
 | [2026.09.21](https://hub.docker.com/r/vibepod/freebuff/tags?name=2026.09.21) | 0.0.194 | 2026-09-24T17:09:36Z |
