@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.282",
-        "image_tag": "2026.09.21",
-        "last_updated": "2026-09-24T20:39:20Z"
+        "agent_version": "v2.1.283",
+        "image_tag": "2026.09.22",
+        "last_updated": "2026-09-26T04:56:55Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-26T04:56:55Z",
+          "image_tag": "2026.09.22",
+          "agent_version": "v2.1.283",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-09-24T20:39:20Z",
           "image_tag": "2026.09.21",
@@ -3037,11 +3043,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.157.0",
-        "image_tag": "2026.09.13",
-        "last_updated": "2026-09-25T04:56:22Z"
+        "agent_version": "0.157.1",
+        "image_tag": "2026.09.14",
+        "last_updated": "2026-09-26T04:56:55Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-26T04:56:55Z",
+          "image_tag": "2026.09.14",
+          "agent_version": "0.157.1",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-09-25T04:56:22Z",
           "image_tag": "2026.09.13",
@@ -4393,11 +4405,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.24.5",
-        "image_tag": "2026.09.11",
-        "last_updated": "2026-09-24T20:39:20Z"
+        "agent_version": "0.24.6",
+        "image_tag": "2026.09.12",
+        "last_updated": "2026-09-26T04:56:55Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-26T04:56:55Z",
+          "image_tag": "2026.09.12",
+          "agent_version": "0.24.6",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-09-24T20:39:20Z",
           "image_tag": "2026.09.11",
@@ -4527,11 +4545,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.0.198",
-        "image_tag": "2026.09.25",
-        "last_updated": "2026-09-25T21:33:50Z"
+        "agent_version": "0.0.200",
+        "image_tag": "2026.09.26",
+        "last_updated": "2026-09-26T04:56:55Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-26T04:56:55Z",
+          "image_tag": "2026.09.26",
+          "agent_version": "0.0.200",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-09-25T21:33:50Z",
           "image_tag": "2026.09.25",
