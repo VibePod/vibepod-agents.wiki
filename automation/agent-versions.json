@@ -3728,11 +3728,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.2.12",
-        "image_tag": "2026.09.20",
-        "last_updated": "2026-09-27T05:17:19Z"
+        "agent_version": "1.2.13",
+        "image_tag": "2026.09.21",
+        "last_updated": "2026-09-29T05:42:38Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-09-29T05:42:38Z",
+          "image_tag": "2026.09.21",
+          "agent_version": "1.2.13",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-09-27T05:17:19Z",
           "image_tag": "2026.09.20",
