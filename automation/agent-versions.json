@@ -4144,11 +4144,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.4.6",
-        "image_tag": "2026.09.6",
-        "last_updated": "2026-09-29T22:14:11Z"
+        "agent_version": "0.4.7",
+        "image_tag": "2026.10.1",
+        "last_updated": "2026-10-01T13:12:07Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-01T13:12:07Z",
+          "image_tag": "2026.10.1",
+          "agent_version": "0.4.7",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-09-29T22:14:11Z",
           "image_tag": "2026.09.6",
@@ -4683,11 +4689,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.2.6",
-        "image_tag": "2026.10.1",
-        "last_updated": "2026-10-01T05:51:24Z"
+        "agent_version": "0.2.11",
+        "image_tag": "2026.10.2",
+        "last_updated": "2026-10-01T13:12:07Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-01T13:12:07Z",
+          "image_tag": "2026.10.2",
+          "agent_version": "0.2.11",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-10-01T05:51:24Z",
           "image_tag": "2026.10.1",
