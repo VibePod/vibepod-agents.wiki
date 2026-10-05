@@ -4337,11 +4337,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.90.0",
-        "image_tag": "2026.10.1",
-        "last_updated": "2026-10-01T22:40:14Z"
+        "agent_version": "v0.90.1",
+        "image_tag": "2026.10.2",
+        "last_updated": "2026-10-05T05:38:08Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-05T05:38:08Z",
+          "image_tag": "2026.10.2",
+          "agent_version": "v0.90.1",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-10-01T22:40:14Z",
           "image_tag": "2026.10.1",
