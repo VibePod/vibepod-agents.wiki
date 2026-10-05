@@ -3560,11 +3560,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.2",
-        "image_tag": "2026.10.3",
-        "last_updated": "2026-10-04T05:51:05Z"
+        "agent_version": "1.0.3",
+        "image_tag": "2026.10.4",
+        "last_updated": "2026-10-05T14:35:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-05T14:35:45Z",
+          "image_tag": "2026.10.4",
+          "agent_version": "1.0.3",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-10-04T05:51:05Z",
           "image_tag": "2026.10.3",
@@ -3842,11 +3848,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.2.16",
-        "image_tag": "2026.10.1",
-        "last_updated": "2026-10-03T05:17:34Z"
+        "agent_version": "1.2.17",
+        "image_tag": "2026.10.2",
+        "last_updated": "2026-10-05T14:35:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-05T14:35:45Z",
+          "image_tag": "2026.10.2",
+          "agent_version": "1.2.17",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-10-03T05:17:34Z",
           "image_tag": "2026.10.1",
@@ -4609,11 +4621,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.24.7",
-        "image_tag": "2026.09.13",
-        "last_updated": "2026-09-29T22:14:11Z"
+        "agent_version": "0.25.0",
+        "image_tag": "2026.10.1",
+        "last_updated": "2026-10-05T14:35:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-05T14:35:45Z",
+          "image_tag": "2026.10.1",
+          "agent_version": "0.25.0",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-09-29T22:14:11Z",
           "image_tag": "2026.09.13",
@@ -4755,11 +4773,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.2.13",
-        "image_tag": "2026.10.4",
-        "last_updated": "2026-10-04T05:51:05Z"
+        "agent_version": "0.2.15",
+        "image_tag": "2026.10.5",
+        "last_updated": "2026-10-05T14:35:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-05T14:35:45Z",
+          "image_tag": "2026.10.5",
+          "agent_version": "0.2.15",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-10-04T05:51:05Z",
           "image_tag": "2026.10.4",
