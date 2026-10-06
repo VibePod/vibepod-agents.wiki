@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.289",
-        "image_tag": "2026.10.3",
-        "last_updated": "2026-10-04T05:51:05Z"
+        "agent_version": "v2.1.290",
+        "image_tag": "2026.10.4",
+        "last_updated": "2026-10-06T00:02:11Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-06T00:02:11Z",
+          "image_tag": "2026.10.4",
+          "agent_version": "v2.1.290",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-10-04T05:51:05Z",
           "image_tag": "2026.10.3",
@@ -2616,11 +2622,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.91",
-        "image_tag": "2026.10.1",
-        "last_updated": "2026-10-01T22:40:14Z"
+        "agent_version": "1.0.92",
+        "image_tag": "2026.10.2",
+        "last_updated": "2026-10-06T00:02:11Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-06T00:02:11Z",
+          "image_tag": "2026.10.2",
+          "agent_version": "1.0.92",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-10-01T22:40:14Z",
           "image_tag": "2026.10.1",
@@ -3115,11 +3127,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.160.0",
-        "image_tag": "2026.10.2",
-        "last_updated": "2026-10-01T22:40:14Z"
+        "agent_version": "0.160.1",
+        "image_tag": "2026.10.3",
+        "last_updated": "2026-10-06T00:02:11Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-06T00:02:11Z",
+          "image_tag": "2026.10.3",
+          "agent_version": "0.160.1",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-10-01T22:40:14Z",
           "image_tag": "2026.10.2",
@@ -3560,11 +3578,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.3",
-        "image_tag": "2026.10.4",
-        "last_updated": "2026-10-05T14:35:45Z"
+        "agent_version": "1.0.4",
+        "image_tag": "2026.10.5",
+        "last_updated": "2026-10-06T00:02:11Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-06T00:02:11Z",
+          "image_tag": "2026.10.5",
+          "agent_version": "1.0.4",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-10-05T14:35:45Z",
           "image_tag": "2026.10.4",
@@ -4773,11 +4797,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.2.15",
-        "image_tag": "2026.10.5",
-        "last_updated": "2026-10-05T14:35:45Z"
+        "agent_version": "0.2.16",
+        "image_tag": "2026.10.6",
+        "last_updated": "2026-10-06T00:02:11Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-06T00:02:11Z",
+          "image_tag": "2026.10.6",
+          "agent_version": "0.2.16",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-10-05T14:35:45Z",
           "image_tag": "2026.10.5",
