@@ -1,13 +1,13 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-10-09T22:37:04Z
+Generated at: 2026-10-10T05:51:25Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.3.2 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-10-09T22:37:04Z |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.3.3 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-10-10T05:51:25Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.36.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-09-24T20:39:20Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.296 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-10-09T22:37:04Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.162.1 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-10-09T22:37:04Z |
@@ -29,6 +29,7 @@ Generated at: 2026-10-09T22:37:04Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.10.5](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.5) | 1.3.3 | 2026-10-10T05:51:25Z |
 | [2026.10.4](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.4) | 1.3.2 | 2026-10-09T22:37:04Z |
 | [2026.10.3](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.3) | 1.3.0 | 2026-10-06T06:19:00Z |
 | [2026.10.2](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.2) | 1.2.17 | 2026-10-05T14:35:45Z |
