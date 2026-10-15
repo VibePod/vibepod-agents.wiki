@@ -4493,11 +4493,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.97.0",
-        "image_tag": "2026.10.8",
-        "last_updated": "2026-10-14T17:08:52Z"
+        "agent_version": "v0.98.1",
+        "image_tag": "2026.10.9",
+        "last_updated": "2026-10-15T04:36:51Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-15T04:36:51Z",
+          "image_tag": "2026.10.9",
+          "agent_version": "v0.98.1",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-10-14T17:08:52Z",
           "image_tag": "2026.10.8",
@@ -5395,11 +5401,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.22.0",
-        "image_tag": "2026.10.2",
-        "last_updated": "2026-10-14T04:51:33Z"
+        "agent_version": "v0.22.1",
+        "image_tag": "2026.10.3",
+        "last_updated": "2026-10-15T04:36:51Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-15T04:36:51Z",
+          "image_tag": "2026.10.3",
+          "agent_version": "v0.22.1",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-10-14T04:51:33Z",
           "image_tag": "2026.10.2",
