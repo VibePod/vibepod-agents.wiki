@@ -1360,11 +1360,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.19.1",
-        "image_tag": "2026.10.4",
-        "last_updated": "2026-10-15T21:21:26Z"
+        "agent_version": "1.19.2",
+        "image_tag": "2026.10.5",
+        "last_updated": "2026-10-16T04:30:13Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-16T04:30:13Z",
+          "image_tag": "2026.10.5",
+          "agent_version": "1.19.2",
+          "reason": "Upstream npm:opencode-ai updated"
+        },
         {
           "released_at": "2026-10-15T21:21:26Z",
           "image_tag": "2026.10.4",
@@ -3211,11 +3217,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.162.1",
-        "image_tag": "2026.10.4",
-        "last_updated": "2026-10-09T22:37:04Z"
+        "agent_version": "0.163.0",
+        "image_tag": "2026.10.5",
+        "last_updated": "2026-10-16T04:30:13Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-16T04:30:13Z",
+          "image_tag": "2026.10.5",
+          "agent_version": "0.163.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-10-09T22:37:04Z",
           "image_tag": "2026.10.4",
