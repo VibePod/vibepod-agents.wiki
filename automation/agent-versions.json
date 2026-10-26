@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.310",
-        "image_tag": "2026.10.11",
-        "last_updated": "2026-10-24T04:34:46Z"
+        "agent_version": "v2.1.311",
+        "image_tag": "2026.10.12",
+        "last_updated": "2026-10-26T22:38:56Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-26T22:38:56Z",
+          "image_tag": "2026.10.12",
+          "agent_version": "v2.1.311",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-10-24T04:34:46Z",
           "image_tag": "2026.10.11",
@@ -2146,11 +2152,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v3.0.2",
-        "image_tag": "2026.10.2",
-        "last_updated": "2026-10-23T19:53:37Z"
+        "agent_version": "v3.0.3",
+        "image_tag": "2026.10.3",
+        "last_updated": "2026-10-26T22:38:56Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-26T22:38:56Z",
+          "image_tag": "2026.10.3",
+          "agent_version": "v3.0.3",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-10-23T19:53:37Z",
           "image_tag": "2026.10.2",
