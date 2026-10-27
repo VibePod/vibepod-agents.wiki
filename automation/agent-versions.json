@@ -2736,11 +2736,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.103",
-        "image_tag": "2026.10.6",
-        "last_updated": "2026-10-23T19:53:37Z"
+        "agent_version": "1.0.104",
+        "image_tag": "2026.10.7",
+        "last_updated": "2026-10-27T05:02:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-27T05:02:20Z",
+          "image_tag": "2026.10.7",
+          "agent_version": "1.0.104",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-10-23T19:53:37Z",
           "image_tag": "2026.10.6",
