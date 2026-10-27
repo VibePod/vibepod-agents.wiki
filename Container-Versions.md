@@ -1,13 +1,13 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-10-27T05:02:20Z
+Generated at: 2026-10-27T12:09:29Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.4.7 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-10-24T04:34:46Z |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.4.8 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-10-27T12:09:29Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.36.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-09-24T20:39:20Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.311 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-10-26T22:38:56Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.164.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-10-23T19:53:37Z |
@@ -29,6 +29,7 @@ Generated at: 2026-10-27T05:02:20Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.10.10](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.10) | 1.4.8 | 2026-10-27T12:09:29Z |
 | [2026.10.9](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.9) | 1.4.7 | 2026-10-24T04:34:46Z |
 | [2026.10.8](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.8) | 1.4.6 | 2026-10-23T19:53:37Z |
 | [2026.10.7](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.7) | 1.3.6 | 2026-10-15T21:21:26Z |
