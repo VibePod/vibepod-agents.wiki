@@ -3295,11 +3295,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.165.0",
-        "image_tag": "2026.10.7",
-        "last_updated": "2026-10-27T22:12:24Z"
+        "agent_version": "0.166.0",
+        "image_tag": "2026.10.8",
+        "last_updated": "2026-10-29T22:43:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-29T22:43:58Z",
+          "image_tag": "2026.10.8",
+          "agent_version": "0.166.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-10-27T22:12:24Z",
           "image_tag": "2026.10.7",
@@ -4975,11 +4981,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.26.3",
-        "image_tag": "2026.10.7",
-        "last_updated": "2026-10-28T22:33:44Z"
+        "agent_version": "0.26.4",
+        "image_tag": "2026.10.8",
+        "last_updated": "2026-10-29T22:43:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-29T22:43:58Z",
+          "image_tag": "2026.10.8",
+          "agent_version": "0.26.4",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-10-28T22:33:44Z",
           "image_tag": "2026.10.7",
@@ -5163,11 +5175,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.2.34",
-        "image_tag": "2026.10.11",
-        "last_updated": "2026-10-23T19:53:37Z"
+        "agent_version": "0.2.35",
+        "image_tag": "2026.10.12",
+        "last_updated": "2026-10-29T22:43:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-29T22:43:58Z",
+          "image_tag": "2026.10.12",
+          "agent_version": "0.2.35",
+          "reason": "Upstream npm:freebuff updated"
+        },
         {
           "released_at": "2026-10-23T19:53:37Z",
           "image_tag": "2026.10.11",
@@ -5537,11 +5555,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.2.1-rc.2",
-        "image_tag": "2026.10.1",
-        "last_updated": "2026-10-23T19:53:37Z"
+        "agent_version": "0.2.1-rc.5",
+        "image_tag": "2026.10.2",
+        "last_updated": "2026-10-29T22:43:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-10-29T22:43:58Z",
+          "image_tag": "2026.10.2",
+          "agent_version": "0.2.1-rc.5",
+          "reason": "Upstream npm:@deepseek-ai/dsh updated"
+        },
         {
           "released_at": "2026-10-23T19:53:37Z",
           "image_tag": "2026.10.1",
