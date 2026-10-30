@@ -1,13 +1,13 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-10-30T12:53:31Z
+Generated at: 2026-10-30T22:17:47Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.4.11 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-10-30T05:46:26Z |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.4.12 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-10-30T22:17:47Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.36.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-09-24T20:39:20Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.314 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-10-30T05:46:26Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.166.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-10-29T22:43:58Z |
@@ -29,6 +29,7 @@ Generated at: 2026-10-30T12:53:31Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.10.14](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.14) | 1.4.12 | 2026-10-30T22:17:47Z |
 | [2026.10.13](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.13) | 1.4.11 | 2026-10-30T05:46:26Z |
 | [2026.10.12](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.12) | 1.4.10 | 2026-10-29T05:46:04Z |
 | [2026.10.11](https://hub.docker.com/r/vibepod/agy/tags?name=2026.10.11) | 1.4.9 | 2026-10-28T12:52:26Z |
