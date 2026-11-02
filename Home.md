@@ -9,8 +9,10 @@ Container images for AI coding agents, published on [Docker Hub](https://hub.doc
 | agy | [vibepod/agy](https://hub.docker.com/r/vibepod/agy) | [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | amd64 | [releases](Container-Versions#agy) |
 | auggie | [vibepod/auggie](https://hub.docker.com/r/vibepod/auggie) | [@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | amd64, arm64 | [releases](Container-Versions#auggie) |
 | claude | [vibepod/claude](https://hub.docker.com/r/vibepod/claude) | [anthropics/claude-code](https://github.com/anthropics/claude-code) | amd64, arm64 | [releases](Container-Versions#claude) |
+| cline | [vibepod/cline](https://hub.docker.com/r/vibepod/cline) | [cline](https://www.npmjs.com/package/cline) | amd64, arm64 | [releases](Container-Versions#cline) |
 | codex | [vibepod/codex](https://hub.docker.com/r/vibepod/codex) | [@openai/codex](https://www.npmjs.com/package/@openai/codex) | amd64, arm64 | [releases](Container-Versions#codex) |
 | copilot | [vibepod/copilot](https://hub.docker.com/r/vibepod/copilot) | [@github/copilot](https://www.npmjs.com/package/@github/copilot) | amd64, arm64 | [releases](Container-Versions#copilot) |
+| cursor | [vibepod/cursor](https://hub.docker.com/r/vibepod/cursor) | [Cursor CLI](https://cursor.com/cli) | amd64, arm64 | [releases](Container-Versions#cursor) |
 | devstral | [vibepod/devstral](https://hub.docker.com/r/vibepod/devstral) | [mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe) | amd64 | [releases](Container-Versions#devstral) |
 | dsh | [vibepod/dsh](https://hub.docker.com/r/vibepod/dsh) | [@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | amd64, arm64 | [releases](Container-Versions#dsh) |
 | freebuff | [vibepod/freebuff](https://hub.docker.com/r/vibepod/freebuff) | [freebuff](https://www.npmjs.com/package/freebuff) | amd64, arm64 | [releases](Container-Versions#freebuff) |
@@ -41,7 +43,7 @@ docker pull vibepod/claude:latest
 
 ## How updates work
 
-Every six hours a workflow in [vibepod-agents](https://github.com/VibePod/vibepod-agents) checks each upstream source (GitHub releases, npm, PyPI) for a new version. When one is found, the image is rebuilt and pushed to Docker Hub with a new release tag, and the [Container Versions](Container-Versions) page is regenerated.
+Every six hours a workflow in [vibepod-agents](https://github.com/VibePod/vibepod-agents) checks each upstream source (GitHub releases, npm, PyPI, vendor install scripts) for a new version. When one is found, the image is rebuilt and pushed to Docker Hub with a new release tag, and the [Container Versions](Container-Versions) page is regenerated.
 
 ## Contributing
 
