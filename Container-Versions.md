@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-11-03T14:11:02Z
+Generated at: 2026-11-03T23:21:45Z
 
 ## Latest Versions
 
@@ -18,7 +18,7 @@ Generated at: 2026-11-03T14:11:02Z
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.2.1-rc.5 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-10-29T22:43:58Z |
 | [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.2.36 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-11-03T14:11:02Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.66.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-10-27T22:12:24Z |
-| [hermes](https://hub.docker.com/r/vibepod/hermes) | [pypi:hermes-agent](https://pypi.org/project/hermes-agent/) | v0.22.6 | [latest](https://hub.docker.com/r/vibepod/hermes/tags?name=latest) | 2026-11-03T00:56:49Z |
+| [hermes](https://hub.docker.com/r/vibepod/hermes) | [pypi:hermes-agent](https://pypi.org/project/hermes-agent/) | v0.22.7 | [latest](https://hub.docker.com/r/vibepod/hermes/tags?name=latest) | 2026-11-03T23:21:45Z |
 | [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v0.99.1 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-10-23T19:53:37Z |
 | [junie](https://hub.docker.com/r/vibepod/junie) | [npm:@jetbrains/junie](https://www.npmjs.com/package/@jetbrains/junie) | 3110.7.0 | [latest](https://hub.docker.com/r/vibepod/junie/tags?name=latest) | 2026-11-03T06:32:58Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.19.5 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-10-28T12:52:26Z |
@@ -699,6 +699,7 @@ Generated at: 2026-11-03T14:11:02Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.11.2](https://hub.docker.com/r/vibepod/hermes/tags?name=2026.11.2) | v0.22.7 | 2026-11-03T23:21:45Z |
 | [2026.11.1](https://hub.docker.com/r/vibepod/hermes/tags?name=2026.11.1) | v0.22.6 | 2026-11-03T00:56:49Z |
 | [2026.10.5](https://hub.docker.com/r/vibepod/hermes/tags?name=2026.10.5) | v0.22.5 | 2026-10-23T19:53:37Z |
 | [2026.10.4](https://hub.docker.com/r/vibepod/hermes/tags?name=2026.10.4) | v0.22.2 | 2026-10-15T11:26:51Z |

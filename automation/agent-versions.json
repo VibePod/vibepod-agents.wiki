@@ -5707,11 +5707,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.22.6",
-        "image_tag": "2026.11.1",
-        "last_updated": "2026-11-03T00:56:49Z"
+        "agent_version": "v0.22.7",
+        "image_tag": "2026.11.2",
+        "last_updated": "2026-11-03T23:21:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-03T23:21:45Z",
+          "image_tag": "2026.11.2",
+          "agent_version": "v0.22.7",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-11-03T00:56:49Z",
           "image_tag": "2026.11.1",
