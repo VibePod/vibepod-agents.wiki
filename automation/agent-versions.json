@@ -5017,11 +5017,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.26.5",
-        "image_tag": "2026.11.1",
-        "last_updated": "2026-11-01T06:00:48Z"
+        "agent_version": "0.26.6",
+        "image_tag": "2026.11.2",
+        "last_updated": "2026-11-03T00:56:49Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-03T00:56:49Z",
+          "image_tag": "2026.11.2",
+          "agent_version": "0.26.6",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-11-01T06:00:48Z",
           "image_tag": "2026.11.1",
@@ -5683,11 +5689,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.22.5",
-        "image_tag": "2026.10.5",
-        "last_updated": "2026-10-23T19:53:37Z"
+        "agent_version": "v0.22.6",
+        "image_tag": "2026.11.1",
+        "last_updated": "2026-11-03T00:56:49Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-03T00:56:49Z",
+          "image_tag": "2026.11.1",
+          "agent_version": "v0.22.6",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-10-23T19:53:37Z",
           "image_tag": "2026.10.5",
@@ -5758,6 +5770,71 @@
           "released_at": "2026-09-08T19:04:31Z",
           "image_tag": "2026.09.1",
           "agent_version": "0.19.0",
+          "reason": "No latest tag on Docker Hub"
+        }
+      ]
+    },
+    {
+      "target": "cline",
+      "image_name": "cline",
+      "docker_context": "docker/cline",
+      "dockerfile": "docker/cline/Dockerfile",
+      "version_command": "cline --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "version_build_arg": "CLINE_VERSION",
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "npm",
+          "package": "cline"
+        }
+      },
+      "tracked": {
+        "agent_version": "3.0.74",
+        "image_tag": "2026.11.1",
+        "last_updated": "2026-11-03T00:56:49Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-11-03T00:56:49Z",
+          "image_tag": "2026.11.1",
+          "agent_version": "3.0.74",
+          "reason": "No latest tag on Docker Hub"
+        }
+      ]
+    },
+    {
+      "target": "cursor",
+      "image_name": "cursor",
+      "docker_context": "docker/cursor",
+      "dockerfile": "docker/cursor/Dockerfile",
+      "version_command": "cursor-agent --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "version_build_arg": "CURSOR_VERSION",
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "install_script",
+          "url": "https://cursor.com/install",
+          "pattern": "downloads\\.cursor\\.com/lab/(\\d{4}\\.\\d{2}\\.\\d{2}-[0-9a-f]+)/"
+        }
+      },
+      "tracked": {
+        "agent_version": "2026.10.22-27dcf5f",
+        "image_tag": "2026.11.1",
+        "last_updated": "2026-11-03T00:56:49Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-11-03T00:56:49Z",
+          "image_tag": "2026.11.1",
+          "agent_version": "2026.10.22-27dcf5f",
           "reason": "No latest tag on Docker Hub"
         }
       ]
