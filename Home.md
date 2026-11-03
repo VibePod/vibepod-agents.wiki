@@ -19,6 +19,7 @@ Container images for AI coding agents, published on [Docker Hub](https://hub.doc
 | gemini | [vibepod/gemini](https://hub.docker.com/r/vibepod/gemini) | [@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | amd64 | [releases](Container-Versions#gemini) |
 | hermes | [vibepod/hermes](https://hub.docker.com/r/vibepod/hermes) | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | amd64, arm64 | [releases](Container-Versions#hermes) |
 | jcode | [vibepod/jcode](https://hub.docker.com/r/vibepod/jcode) | [1jehuang/jcode](https://github.com/1jehuang/jcode) | amd64, arm64 | [releases](Container-Versions#jcode) |
+| junie | [vibepod/junie](https://hub.docker.com/r/vibepod/junie) | [@jetbrains/junie](https://www.npmjs.com/package/@jetbrains/junie) | amd64, arm64 | [releases](Container-Versions#junie) |
 | opencode | [vibepod/opencode](https://hub.docker.com/r/vibepod/opencode) | [opencode-ai](https://www.npmjs.com/package/opencode-ai) | amd64, arm64 | [releases](Container-Versions#opencode) |
 | pi | [vibepod/pi](https://hub.docker.com/r/vibepod/pi) | [@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | amd64, arm64 | [releases](Container-Versions#pi) |
 | qwen | [vibepod/qwen](https://hub.docker.com/r/vibepod/qwen) | [@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | amd64, arm64 | [releases](Container-Versions#qwen) |

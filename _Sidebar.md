@@ -17,6 +17,7 @@
 - [gemini](Container-Versions#gemini)
 - [hermes](Container-Versions#hermes)
 - [jcode](Container-Versions#jcode)
+- [junie](Container-Versions#junie)
 - [opencode](Container-Versions#opencode)
 - [pi](Container-Versions#pi)
 - [qwen](Container-Versions#qwen)
