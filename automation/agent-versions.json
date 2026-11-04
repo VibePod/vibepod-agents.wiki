@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.317",
-        "image_tag": "2026.11.1",
-        "last_updated": "2026-11-03T06:32:58Z"
+        "agent_version": "v2.1.318",
+        "image_tag": "2026.11.2",
+        "last_updated": "2026-11-04T06:18:49Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-04T06:18:49Z",
+          "image_tag": "2026.11.2",
+          "agent_version": "v2.1.318",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-11-03T06:32:58Z",
           "image_tag": "2026.11.1",
@@ -4124,11 +4130,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.4.12",
-        "image_tag": "2026.10.14",
-        "last_updated": "2026-10-30T22:17:47Z"
+        "agent_version": "1.5.0",
+        "image_tag": "2026.11.1",
+        "last_updated": "2026-11-04T06:18:49Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-04T06:18:49Z",
+          "image_tag": "2026.11.1",
+          "agent_version": "1.5.0",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-10-30T22:17:47Z",
           "image_tag": "2026.10.14",
@@ -5029,11 +5041,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.26.6",
-        "image_tag": "2026.11.2",
-        "last_updated": "2026-11-03T00:56:49Z"
+        "agent_version": "0.26.7",
+        "image_tag": "2026.11.3",
+        "last_updated": "2026-11-04T06:18:49Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-04T06:18:49Z",
+          "image_tag": "2026.11.3",
+          "agent_version": "0.26.7",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-11-03T00:56:49Z",
           "image_tag": "2026.11.2",
