@@ -1089,11 +1089,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.66.0",
-        "image_tag": "2026.10.4",
-        "last_updated": "2026-10-27T22:12:24Z"
+        "agent_version": "0.67.0",
+        "image_tag": "2026.11.1",
+        "last_updated": "2026-11-05T06:43:40Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-05T06:43:40Z",
+          "image_tag": "2026.11.1",
+          "agent_version": "0.67.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-10-27T22:12:24Z",
           "image_tag": "2026.10.4",
@@ -2615,11 +2621,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.36.0",
-        "image_tag": "2026.09.1",
-        "last_updated": "2026-09-24T20:39:20Z"
+        "agent_version": "0.37.0",
+        "image_tag": "2026.11.1",
+        "last_updated": "2026-11-05T06:43:40Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-05T06:43:40Z",
+          "image_tag": "2026.11.1",
+          "agent_version": "0.37.0",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-09-24T20:39:20Z",
           "image_tag": "2026.09.1",
@@ -5874,11 +5886,17 @@
         }
       },
       "tracked": {
-        "agent_version": "2026.10.22-27dcf5f",
-        "image_tag": "2026.11.1",
-        "last_updated": "2026-11-03T00:56:49Z"
+        "agent_version": "2026.11.05-86047df",
+        "image_tag": "2026.11.2",
+        "last_updated": "2026-11-05T06:43:40Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-05T06:43:40Z",
+          "image_tag": "2026.11.2",
+          "agent_version": "2026.11.05-86047df",
+          "reason": "Upstream script:https://cursor.com/install updated"
+        },
         {
           "released_at": "2026-11-03T00:56:49Z",
           "image_tag": "2026.11.1",
