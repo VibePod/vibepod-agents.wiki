@@ -1,13 +1,13 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-11-07T05:56:28Z
+Generated at: 2026-11-07T12:58:31Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.5.2 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-11-06T06:41:34Z |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.5.3 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-11-07T12:58:31Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 0.37.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-11-05T06:43:40Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.319 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-11-06T19:23:05Z |
 | [cline](https://hub.docker.com/r/vibepod/cline) | [npm:cline](https://www.npmjs.com/package/cline) | 3.0.74 | [latest](https://hub.docker.com/r/vibepod/cline/tags?name=latest) | 2026-11-03T00:56:49Z |
@@ -32,6 +32,7 @@ Generated at: 2026-11-07T05:56:28Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.11.4](https://hub.docker.com/r/vibepod/agy/tags?name=2026.11.4) | 1.5.3 | 2026-11-07T12:58:31Z |
 | [2026.11.3](https://hub.docker.com/r/vibepod/agy/tags?name=2026.11.3) | 1.5.2 | 2026-11-06T06:41:34Z |
 | [2026.11.2](https://hub.docker.com/r/vibepod/agy/tags?name=2026.11.2) | 1.5.1 | 2026-11-05T19:55:50Z |
 | [2026.11.1](https://hub.docker.com/r/vibepod/agy/tags?name=2026.11.1) | 1.5.0 | 2026-11-04T06:18:49Z |
