@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-11-06T19:23:05Z
+Generated at: 2026-11-07T05:56:28Z
 
 ## Latest Versions
 
@@ -12,7 +12,7 @@ Generated at: 2026-11-06T19:23:05Z
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.319 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-11-06T19:23:05Z |
 | [cline](https://hub.docker.com/r/vibepod/cline) | [npm:cline](https://www.npmjs.com/package/cline) | 3.0.74 | [latest](https://hub.docker.com/r/vibepod/cline/tags?name=latest) | 2026-11-03T00:56:49Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.167.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-11-06T06:41:34Z |
-| [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.106 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-11-06T06:41:34Z |
+| [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.107 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-11-07T05:56:28Z |
 | [cursor](https://hub.docker.com/r/vibepod/cursor) | [script:https://cursor.com/install](https://cursor.com/install) | 2026.11.05-86047df | [latest](https://hub.docker.com/r/vibepod/cursor/tags?name=latest) | 2026-11-05T06:43:40Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v3.1.0 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-11-04T19:43:52Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.2.2-rc.1 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-11-05T19:55:50Z |
@@ -406,6 +406,7 @@ Generated at: 2026-11-06T19:23:05Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.11.2](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.11.2) | 1.0.107 | 2026-11-07T05:56:28Z |
 | [2026.11.1](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.11.1) | 1.0.106 | 2026-11-06T06:41:34Z |
 | [2026.10.8](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.10.8) | 1.0.105 | 2026-10-28T05:40:22Z |
 | [2026.10.7](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.10.7) | 1.0.104 | 2026-10-27T05:02:20Z |
