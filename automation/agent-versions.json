@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.319",
-        "image_tag": "2026.11.3",
-        "last_updated": "2026-11-06T19:23:05Z"
+        "agent_version": "v2.1.321",
+        "image_tag": "2026.11.4",
+        "last_updated": "2026-11-09T22:19:37Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-09T22:19:37Z",
+          "image_tag": "2026.11.4",
+          "agent_version": "v2.1.321",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-11-06T19:23:05Z",
           "image_tag": "2026.11.3",
@@ -2206,11 +2212,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v3.1.0",
-        "image_tag": "2026.11.1",
-        "last_updated": "2026-11-04T19:43:52Z"
+        "agent_version": "v3.1.1",
+        "image_tag": "2026.11.2",
+        "last_updated": "2026-11-09T22:19:37Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-09T22:19:37Z",
+          "image_tag": "2026.11.2",
+          "agent_version": "v3.1.1",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-11-04T19:43:52Z",
           "image_tag": "2026.11.1",
@@ -2627,11 +2639,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.37.0",
-        "image_tag": "2026.11.1",
-        "last_updated": "2026-11-05T06:43:40Z"
+        "agent_version": "1.2.0",
+        "image_tag": "2026.11.2",
+        "last_updated": "2026-11-09T22:19:37Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-09T22:19:37Z",
+          "image_tag": "2026.11.2",
+          "agent_version": "1.2.0",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-11-05T06:43:40Z",
           "image_tag": "2026.11.1",
@@ -2808,11 +2826,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.107",
-        "image_tag": "2026.11.2",
-        "last_updated": "2026-11-07T05:56:28Z"
+        "agent_version": "1.0.108",
+        "image_tag": "2026.11.3",
+        "last_updated": "2026-11-09T22:19:37Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-09T22:19:37Z",
+          "image_tag": "2026.11.3",
+          "agent_version": "1.0.108",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-11-07T05:56:28Z",
           "image_tag": "2026.11.2",
@@ -4630,11 +4654,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.4.9",
-        "image_tag": "2026.11.1",
-        "last_updated": "2026-11-03T14:11:02Z"
+        "agent_version": "0.4.10",
+        "image_tag": "2026.11.2",
+        "last_updated": "2026-11-09T22:19:37Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-09T22:19:37Z",
+          "image_tag": "2026.11.2",
+          "agent_version": "0.4.10",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-11-03T14:11:02Z",
           "image_tag": "2026.11.1",
@@ -5101,11 +5131,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.27.0",
-        "image_tag": "2026.11.6",
-        "last_updated": "2026-11-07T21:48:30Z"
+        "agent_version": "0.27.1",
+        "image_tag": "2026.11.7",
+        "last_updated": "2026-11-09T22:19:37Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-09T22:19:37Z",
+          "image_tag": "2026.11.7",
+          "agent_version": "0.27.1",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-11-07T21:48:30Z",
           "image_tag": "2026.11.6",
