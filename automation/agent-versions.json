@@ -2218,11 +2218,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v3.1.1",
-        "image_tag": "2026.11.2",
-        "last_updated": "2026-11-09T22:19:37Z"
+        "agent_version": "v3.1.2",
+        "image_tag": "2026.11.3",
+        "last_updated": "2026-11-10T19:42:52Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T19:42:52Z",
+          "image_tag": "2026.11.3",
+          "agent_version": "v3.1.2",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-11-09T22:19:37Z",
           "image_tag": "2026.11.2",
@@ -2838,11 +2844,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.108",
-        "image_tag": "2026.11.3",
-        "last_updated": "2026-11-09T22:19:37Z"
+        "agent_version": "1.0.109",
+        "image_tag": "2026.11.4",
+        "last_updated": "2026-11-10T19:42:52Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T19:42:52Z",
+          "image_tag": "2026.11.4",
+          "agent_version": "1.0.109",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-11-09T22:19:37Z",
           "image_tag": "2026.11.3",
@@ -3884,11 +3896,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.1",
-        "image_tag": "2026.11.2",
-        "last_updated": "2026-11-10T07:15:20Z"
+        "agent_version": "1.5.2",
+        "image_tag": "2026.11.3",
+        "last_updated": "2026-11-10T19:42:52Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T19:42:52Z",
+          "image_tag": "2026.11.3",
+          "agent_version": "1.5.2",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-11-10T07:15:20Z",
           "image_tag": "2026.11.2",
@@ -4214,11 +4232,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.4",
-        "image_tag": "2026.11.5",
-        "last_updated": "2026-11-10T07:15:20Z"
+        "agent_version": "1.5.5",
+        "image_tag": "2026.11.6",
+        "last_updated": "2026-11-10T19:42:52Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T19:42:52Z",
+          "image_tag": "2026.11.6",
+          "agent_version": "1.5.5",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-11-10T07:15:20Z",
           "image_tag": "2026.11.5",
@@ -5155,11 +5179,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.27.1",
-        "image_tag": "2026.11.7",
-        "last_updated": "2026-11-09T22:19:37Z"
+        "agent_version": "0.27.2",
+        "image_tag": "2026.11.8",
+        "last_updated": "2026-11-10T19:42:52Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T19:42:52Z",
+          "image_tag": "2026.11.8",
+          "agent_version": "0.27.2",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-11-09T22:19:37Z",
           "image_tag": "2026.11.7",
