@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.321",
-        "image_tag": "2026.11.4",
-        "last_updated": "2026-11-09T22:19:37Z"
+        "agent_version": "v2.1.322",
+        "image_tag": "2026.11.5",
+        "last_updated": "2026-11-10T07:15:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T07:15:20Z",
+          "image_tag": "2026.11.5",
+          "agent_version": "v2.1.322",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-11-09T22:19:37Z",
           "image_tag": "2026.11.4",
@@ -2639,11 +2645,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.2.0",
-        "image_tag": "2026.11.2",
-        "last_updated": "2026-11-09T22:19:37Z"
+        "agent_version": "0.37.1",
+        "image_tag": "2026.11.3",
+        "last_updated": "2026-11-10T07:15:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T07:15:20Z",
+          "image_tag": "2026.11.3",
+          "agent_version": "0.37.1",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-11-09T22:19:37Z",
           "image_tag": "2026.11.2",
@@ -3872,11 +3884,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.0",
-        "image_tag": "2026.11.1",
-        "last_updated": "2026-11-02T15:48:18Z"
+        "agent_version": "1.5.1",
+        "image_tag": "2026.11.2",
+        "last_updated": "2026-11-10T07:15:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T07:15:20Z",
+          "image_tag": "2026.11.2",
+          "agent_version": "1.5.1",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-11-02T15:48:18Z",
           "image_tag": "2026.11.1",
@@ -4196,11 +4214,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.3",
-        "image_tag": "2026.11.4",
-        "last_updated": "2026-11-07T12:58:31Z"
+        "agent_version": "1.5.4",
+        "image_tag": "2026.11.5",
+        "last_updated": "2026-11-10T07:15:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T07:15:20Z",
+          "image_tag": "2026.11.5",
+          "agent_version": "1.5.4",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-11-07T12:58:31Z",
           "image_tag": "2026.11.4",
@@ -5845,11 +5869,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.23.0",
-        "image_tag": "2026.11.3",
-        "last_updated": "2026-11-06T06:41:34Z"
+        "agent_version": "v0.23.1",
+        "image_tag": "2026.11.4",
+        "last_updated": "2026-11-10T07:15:20Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-10T07:15:20Z",
+          "image_tag": "2026.11.4",
+          "agent_version": "v0.23.1",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-11-06T06:41:34Z",
           "image_tag": "2026.11.3",
