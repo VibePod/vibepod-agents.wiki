@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-11-11T06:15:44Z
+Generated at: 2026-11-11T14:28:19Z
 
 ## Latest Versions
 
@@ -13,7 +13,7 @@ Generated at: 2026-11-11T06:15:44Z
 | [cline](https://hub.docker.com/r/vibepod/cline) | [npm:cline](https://www.npmjs.com/package/cline) | 3.0.74 | [latest](https://hub.docker.com/r/vibepod/cline/tags?name=latest) | 2026-11-03T00:56:49Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.167.1 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-11-11T06:15:44Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.109 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-11-10T19:42:52Z |
-| [cursor](https://hub.docker.com/r/vibepod/cursor) | [script:https://cursor.com/install](https://cursor.com/install) | 2026.11.10-731fb78 | [latest](https://hub.docker.com/r/vibepod/cursor/tags?name=latest) | 2026-11-11T06:15:44Z |
+| [cursor](https://hub.docker.com/r/vibepod/cursor) | [script:https://cursor.com/install](https://cursor.com/install) | 2026.11.11-043ef28 | [latest](https://hub.docker.com/r/vibepod/cursor/tags?name=latest) | 2026-11-11T14:28:19Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v3.1.2 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-11-10T19:42:52Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.2.2-rc.1 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-11-05T19:55:50Z |
 | [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.2.36 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-11-03T14:11:02Z |
@@ -508,6 +508,7 @@ Generated at: 2026-11-11T06:15:44Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.11.4](https://hub.docker.com/r/vibepod/cursor/tags?name=2026.11.4) | 2026.11.11-043ef28 | 2026-11-11T14:28:19Z |
 | [2026.11.3](https://hub.docker.com/r/vibepod/cursor/tags?name=2026.11.3) | 2026.11.10-731fb78 | 2026-11-11T06:15:44Z |
 | [2026.11.2](https://hub.docker.com/r/vibepod/cursor/tags?name=2026.11.2) | 2026.11.05-86047df | 2026-11-05T06:43:40Z |
 | [2026.11.1](https://hub.docker.com/r/vibepod/cursor/tags?name=2026.11.1) | 2026.10.22-27dcf5f | 2026-11-03T00:56:49Z |
