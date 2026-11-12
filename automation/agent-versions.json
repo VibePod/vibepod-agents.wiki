@@ -3415,11 +3415,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.167.1",
-        "image_tag": "2026.11.2",
-        "last_updated": "2026-11-11T06:15:44Z"
+        "agent_version": "0.167.2",
+        "image_tag": "2026.11.3",
+        "last_updated": "2026-11-12T00:41:17Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-12T00:41:17Z",
+          "image_tag": "2026.11.3",
+          "agent_version": "0.167.2",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-11-11T06:15:44Z",
           "image_tag": "2026.11.2",
@@ -4244,11 +4250,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.5",
-        "image_tag": "2026.11.6",
-        "last_updated": "2026-11-10T19:42:52Z"
+        "agent_version": "1.5.6",
+        "image_tag": "2026.11.7",
+        "last_updated": "2026-11-12T00:41:17Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-12T00:41:17Z",
+          "image_tag": "2026.11.7",
+          "agent_version": "1.5.6",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-11-10T19:42:52Z",
           "image_tag": "2026.11.6",
@@ -6066,11 +6078,17 @@
         }
       },
       "tracked": {
-        "agent_version": "2026.11.11-043ef28",
-        "image_tag": "2026.11.4",
-        "last_updated": "2026-11-11T14:28:19Z"
+        "agent_version": "2026.11.11-b912975",
+        "image_tag": "2026.11.5",
+        "last_updated": "2026-11-12T00:41:17Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-12T00:41:17Z",
+          "image_tag": "2026.11.5",
+          "agent_version": "2026.11.11-b912975",
+          "reason": "Upstream script:https://cursor.com/install updated"
+        },
         {
           "released_at": "2026-11-11T14:28:19Z",
           "image_tag": "2026.11.4",
