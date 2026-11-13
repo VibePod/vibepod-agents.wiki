@@ -24,6 +24,7 @@ Container images for AI coding agents, published on [Docker Hub](https://hub.doc
 | pi | [vibepod/pi](https://hub.docker.com/r/vibepod/pi) | [@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | amd64, arm64 | [releases](Container-Versions#pi) |
 | qwen | [vibepod/qwen](https://hub.docker.com/r/vibepod/qwen) | [@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | amd64, arm64 | [releases](Container-Versions#qwen) |
 | tau | [vibepod/tau](https://hub.docker.com/r/vibepod/tau) | [tau-ai](https://pypi.org/project/tau-ai/) | amd64, arm64 | [releases](Container-Versions#tau) |
+| warp | [vibepod/warp](https://hub.docker.com/r/vibepod/warp) | [Warp Agent CLI](https://docs.warp.dev/agents/cli) | amd64, arm64 | [releases](Container-Versions#warp) |
 
 Current versions of every image are listed on [Container Versions](Container-Versions).
 
@@ -44,7 +45,7 @@ docker pull vibepod/claude:latest
 
 ## How updates work
 
-Every six hours a workflow in [vibepod-agents](https://github.com/VibePod/vibepod-agents) checks each upstream source (GitHub releases, npm, PyPI, vendor install scripts) for a new version. When one is found, the image is rebuilt and pushed to Docker Hub with a new release tag, and the [Container Versions](Container-Versions) page is regenerated.
+Every six hours a workflow in [vibepod-agents](https://github.com/VibePod/vibepod-agents) checks each upstream source (GitHub releases, npm, PyPI, vendor install scripts, vendor download redirects) for a new version. When one is found, the image is rebuilt and pushed to Docker Hub with a new release tag, and the [Container Versions](Container-Versions) page is regenerated.
 
 ## Contributing
 
