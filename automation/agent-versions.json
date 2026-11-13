@@ -2856,11 +2856,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.110",
-        "image_tag": "2026.11.5",
-        "last_updated": "2026-11-12T23:37:43Z"
+        "agent_version": "1.0.111",
+        "image_tag": "2026.11.6",
+        "last_updated": "2026-11-13T14:24:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-13T14:24:01Z",
+          "image_tag": "2026.11.6",
+          "agent_version": "1.0.111",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-11-12T23:37:43Z",
           "image_tag": "2026.11.5",
@@ -3427,11 +3433,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.168.0",
-        "image_tag": "2026.11.4",
-        "last_updated": "2026-11-13T06:42:14Z"
+        "agent_version": "0.169.0",
+        "image_tag": "2026.11.5",
+        "last_updated": "2026-11-13T14:24:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-13T14:24:01Z",
+          "image_tag": "2026.11.5",
+          "agent_version": "0.169.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-11-13T06:42:14Z",
           "image_tag": "2026.11.4",
@@ -4756,11 +4768,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.4.10",
-        "image_tag": "2026.11.2",
-        "last_updated": "2026-11-09T22:19:37Z"
+        "agent_version": "0.4.11",
+        "image_tag": "2026.11.3",
+        "last_updated": "2026-11-13T14:24:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-13T14:24:01Z",
+          "image_tag": "2026.11.3",
+          "agent_version": "0.4.11",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-11-09T22:19:37Z",
           "image_tag": "2026.11.2",
@@ -6179,6 +6197,39 @@
           "released_at": "2026-11-03T06:32:58Z",
           "image_tag": "2026.11.1",
           "agent_version": "3110.7.0",
+          "reason": "No latest tag on Docker Hub"
+        }
+      ]
+    },
+    {
+      "target": "warp",
+      "image_name": "warp",
+      "docker_context": "docker/warp",
+      "dockerfile": "docker/warp/Dockerfile",
+      "version_command": "warp --version",
+      "platforms": [
+        "linux/amd64",
+        "linux/arm64"
+      ],
+      "version_build_arg": "WARP_VERSION",
+      "automation": {
+        "enabled": true,
+        "source": {
+          "type": "redirect",
+          "url": "https://app.warp.dev/download/agent-cli/artifact?os=linux&arch=x86_64",
+          "pattern": "releases\\.warp\\.dev/stable/([A-Za-z0-9._-]+)/tui/"
+        }
+      },
+      "tracked": {
+        "agent_version": "v0.2026.11.11.08.17.stable_01",
+        "image_tag": "2026.11.1",
+        "last_updated": "2026-11-13T14:24:01Z"
+      },
+      "release_history": [
+        {
+          "released_at": "2026-11-13T14:24:01Z",
+          "image_tag": "2026.11.1",
+          "agent_version": "v0.2026.11.11.08.17.stable_01",
           "reason": "No latest tag on Docker Hub"
         }
       ]
