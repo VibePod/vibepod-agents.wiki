@@ -2880,11 +2880,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.112",
-        "image_tag": "2026.11.7",
-        "last_updated": "2026-11-14T06:19:30Z"
+        "agent_version": "1.0.113",
+        "image_tag": "2026.11.8",
+        "last_updated": "2026-11-17T20:53:34Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-17T20:53:34Z",
+          "image_tag": "2026.11.8",
+          "agent_version": "1.0.113",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-11-14T06:19:30Z",
           "image_tag": "2026.11.7",
@@ -5299,11 +5305,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.27.4",
-        "image_tag": "2026.11.10",
-        "last_updated": "2026-11-15T18:49:58Z"
+        "agent_version": "0.28.0",
+        "image_tag": "2026.11.11",
+        "last_updated": "2026-11-17T20:53:34Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-17T20:53:34Z",
+          "image_tag": "2026.11.11",
+          "agent_version": "0.28.0",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-11-15T18:49:58Z",
           "image_tag": "2026.11.10",
