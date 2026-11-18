@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.326",
-        "image_tag": "2026.11.8",
-        "last_updated": "2026-11-17T07:53:09Z"
+        "agent_version": "v2.1.327",
+        "image_tag": "2026.11.9",
+        "last_updated": "2026-11-18T07:25:51Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-18T07:25:51Z",
+          "image_tag": "2026.11.9",
+          "agent_version": "v2.1.327",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-11-17T07:53:09Z",
           "image_tag": "2026.11.8",
@@ -2681,11 +2687,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.2.1",
-        "image_tag": "2026.11.4",
-        "last_updated": "2026-11-17T07:53:09Z"
+        "agent_version": "1.2.2",
+        "image_tag": "2026.11.5",
+        "last_updated": "2026-11-18T07:25:51Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-18T07:25:51Z",
+          "image_tag": "2026.11.5",
+          "agent_version": "1.2.2",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-11-17T07:53:09Z",
           "image_tag": "2026.11.4",
@@ -2880,11 +2892,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.113",
-        "image_tag": "2026.11.8",
-        "last_updated": "2026-11-17T20:53:34Z"
+        "agent_version": "1.0.114",
+        "image_tag": "2026.11.9",
+        "last_updated": "2026-11-18T07:25:51Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-18T07:25:51Z",
+          "image_tag": "2026.11.9",
+          "agent_version": "1.0.114",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-11-17T20:53:34Z",
           "image_tag": "2026.11.8",
@@ -3469,11 +3487,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.169.0",
-        "image_tag": "2026.11.5",
-        "last_updated": "2026-11-13T14:24:01Z"
+        "agent_version": "0.170.0",
+        "image_tag": "2026.11.6",
+        "last_updated": "2026-11-18T07:25:51Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-18T07:25:51Z",
+          "image_tag": "2026.11.6",
+          "agent_version": "0.170.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-11-13T14:24:01Z",
           "image_tag": "2026.11.5",
@@ -4316,11 +4340,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.10",
-        "image_tag": "2026.11.11",
-        "last_updated": "2026-11-17T07:53:09Z"
+        "agent_version": "1.5.11",
+        "image_tag": "2026.11.12",
+        "last_updated": "2026-11-18T07:25:51Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-18T07:25:51Z",
+          "image_tag": "2026.11.12",
+          "agent_version": "1.5.11",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-11-17T07:53:09Z",
           "image_tag": "2026.11.11",
@@ -6204,11 +6234,17 @@
         }
       },
       "tracked": {
-        "agent_version": "2026.11.13-eacade1",
-        "image_tag": "2026.11.6",
-        "last_updated": "2026-11-14T06:19:30Z"
+        "agent_version": "2026.11.17-f532c45",
+        "image_tag": "2026.11.7",
+        "last_updated": "2026-11-18T07:25:51Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-18T07:25:51Z",
+          "image_tag": "2026.11.7",
+          "agent_version": "2026.11.17-f532c45",
+          "reason": "Upstream script:https://cursor.com/install updated"
+        },
         {
           "released_at": "2026-11-14T06:19:30Z",
           "image_tag": "2026.11.6",
