@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-11-18T07:25:51Z
+Generated at: 2026-11-18T20:29:18Z
 
 ## Latest Versions
 
@@ -14,12 +14,12 @@ Generated at: 2026-11-18T07:25:51Z
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.170.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-11-18T07:25:51Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.114 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-11-18T07:25:51Z |
 | [cursor](https://hub.docker.com/r/vibepod/cursor) | [script:https://cursor.com/install](https://cursor.com/install) | 2026.11.17-f532c45 | [latest](https://hub.docker.com/r/vibepod/cursor/tags?name=latest) | 2026-11-18T07:25:51Z |
-| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v3.1.2 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-11-10T19:42:52Z |
+| [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v3.1.3 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-11-18T20:29:18Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.2.2-rc.1 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-11-05T19:55:50Z |
 | [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.2.36 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-11-03T14:11:02Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.68.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-11-11T06:15:44Z |
 | [hermes](https://hub.docker.com/r/vibepod/hermes) | [pypi:hermes-agent](https://pypi.org/project/hermes-agent/) | v0.23.2 | [latest](https://hub.docker.com/r/vibepod/hermes/tags?name=latest) | 2026-11-17T07:53:09Z |
-| [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v1.0.0 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-11-17T07:53:09Z |
+| [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v1.0.1 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-11-18T20:29:18Z |
 | [junie](https://hub.docker.com/r/vibepod/junie) | [npm:@jetbrains/junie](https://www.npmjs.com/package/@jetbrains/junie) | 3110.7.0 | [latest](https://hub.docker.com/r/vibepod/junie/tags?name=latest) | 2026-11-03T06:32:58Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.19.6 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-11-17T07:53:09Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 1.5.2 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-11-10T19:42:52Z |
@@ -542,6 +542,7 @@ Generated at: 2026-11-18T07:25:51Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.11.4](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.11.4) | v3.1.3 | 2026-11-18T20:29:18Z |
 | [2026.11.3](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.11.3) | v3.1.2 | 2026-11-10T19:42:52Z |
 | [2026.11.2](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.11.2) | v3.1.1 | 2026-11-09T22:19:37Z |
 | [2026.11.1](https://hub.docker.com/r/vibepod/devstral/tags?name=2026.11.1) | v3.1.0 | 2026-11-04T19:43:52Z |
@@ -774,6 +775,7 @@ Generated at: 2026-11-18T07:25:51Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.11.2](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.11.2) | v1.0.1 | 2026-11-18T20:29:18Z |
 | [2026.11.1](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.11.1) | v1.0.0 | 2026-11-17T07:53:09Z |
 | [2026.10.10](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.10.10) | v0.99.1 | 2026-10-23T19:53:37Z |
 | [2026.10.9](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.10.9) | v0.98.1 | 2026-10-15T04:36:51Z |
