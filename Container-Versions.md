@@ -1,13 +1,13 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-11-21T07:04:37Z
+Generated at: 2026-11-21T19:13:51Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.5.13 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-11-20T07:13:17Z |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.5.14 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-11-21T19:13:51Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 1.2.2 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-11-18T07:25:51Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.330 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-11-21T07:04:37Z |
 | [cline](https://hub.docker.com/r/vibepod/cline) | [npm:cline](https://www.npmjs.com/package/cline) | 3.0.75 | [latest](https://hub.docker.com/r/vibepod/cline/tags?name=latest) | 2026-11-21T07:04:37Z |
@@ -24,7 +24,7 @@ Generated at: 2026-11-21T07:04:37Z
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.19.6 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-11-17T07:53:09Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 1.6.0 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-11-20T20:15:25Z |
 | [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.28.3 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-11-21T07:04:37Z |
-| [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.4.11 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-11-13T14:24:01Z |
+| [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.4.12 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-11-21T19:13:51Z |
 | [warp](https://hub.docker.com/r/vibepod/warp) | [redirect:https://app.warp.dev/download/agent-cli/artifact?os=linux&arch=x86_64](https://app.warp.dev/download/agent-cli/artifact?os=linux&arch=x86_64) | v0.2026.11.18.08.17.stable_04 | [latest](https://hub.docker.com/r/vibepod/warp/tags?name=latest) | 2026-11-20T20:15:25Z |
 
 ## Release History
@@ -33,6 +33,7 @@ Generated at: 2026-11-21T07:04:37Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.11.15](https://hub.docker.com/r/vibepod/agy/tags?name=2026.11.15) | 1.5.14 | 2026-11-21T19:13:51Z |
 | [2026.11.14](https://hub.docker.com/r/vibepod/agy/tags?name=2026.11.14) | 1.5.13 | 2026-11-20T07:13:17Z |
 | [2026.11.13](https://hub.docker.com/r/vibepod/agy/tags?name=2026.11.13) | 1.5.12 | 2026-11-19T07:23:02Z |
 | [2026.11.12](https://hub.docker.com/r/vibepod/agy/tags?name=2026.11.12) | 1.5.11 | 2026-11-18T07:25:51Z |
@@ -1083,6 +1084,7 @@ Generated at: 2026-11-21T07:04:37Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.11.4](https://hub.docker.com/r/vibepod/tau/tags?name=2026.11.4) | 0.4.12 | 2026-11-21T19:13:51Z |
 | [2026.11.3](https://hub.docker.com/r/vibepod/tau/tags?name=2026.11.3) | 0.4.11 | 2026-11-13T14:24:01Z |
 | [2026.11.2](https://hub.docker.com/r/vibepod/tau/tags?name=2026.11.2) | 0.4.10 | 2026-11-09T22:19:37Z |
 | [2026.11.1](https://hub.docker.com/r/vibepod/tau/tags?name=2026.11.1) | 0.4.9 | 2026-11-03T14:11:02Z |
