@@ -5087,11 +5087,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v1.0.1",
-        "image_tag": "2026.11.2",
-        "last_updated": "2026-11-18T20:29:18Z"
+        "agent_version": "v1.0.3",
+        "image_tag": "2026.11.3",
+        "last_updated": "2026-11-22T06:45:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-22T06:45:29Z",
+          "image_tag": "2026.11.3",
+          "agent_version": "v1.0.3",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-11-18T20:29:18Z",
           "image_tag": "2026.11.2",
@@ -6342,11 +6348,17 @@
         }
       },
       "tracked": {
-        "agent_version": "2026.11.19-f005e9d",
-        "image_tag": "2026.11.8",
-        "last_updated": "2026-11-19T07:23:02Z"
+        "agent_version": "2026.11.22-e9042b2",
+        "image_tag": "2026.11.9",
+        "last_updated": "2026-11-22T06:45:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-11-22T06:45:29Z",
+          "image_tag": "2026.11.9",
+          "agent_version": "2026.11.22-e9042b2",
+          "reason": "Upstream script:https://cursor.com/install updated"
+        },
         {
           "released_at": "2026-11-19T07:23:02Z",
           "image_tag": "2026.11.8",
