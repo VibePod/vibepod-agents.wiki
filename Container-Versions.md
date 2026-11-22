@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-11-22T06:45:29Z
+Generated at: 2026-11-22T19:37:32Z
 
 ## Latest Versions
 
@@ -23,7 +23,7 @@ Generated at: 2026-11-22T06:45:29Z
 | [junie](https://hub.docker.com/r/vibepod/junie) | [npm:@jetbrains/junie](https://www.npmjs.com/package/@jetbrains/junie) | 3110.7.0 | [latest](https://hub.docker.com/r/vibepod/junie/tags?name=latest) | 2026-11-03T06:32:58Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.19.6 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-11-17T07:53:09Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 1.6.0 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-11-20T20:15:25Z |
-| [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.28.3 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-11-21T07:04:37Z |
+| [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.28.4 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-11-22T19:37:32Z |
 | [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.4.12 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-11-21T19:13:51Z |
 | [warp](https://hub.docker.com/r/vibepod/warp) | [redirect:https://app.warp.dev/download/agent-cli/artifact?os=linux&arch=x86_64](https://app.warp.dev/download/agent-cli/artifact?os=linux&arch=x86_64) | v0.2026.11.18.08.17.stable_04 | [latest](https://hub.docker.com/r/vibepod/warp/tags?name=latest) | 2026-11-20T20:15:25Z |
 
@@ -1041,6 +1041,7 @@ Generated at: 2026-11-22T06:45:29Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.11.13](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.11.13) | 0.28.4 | 2026-11-22T19:37:32Z |
 | [2026.11.12](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.11.12) | 0.28.3 | 2026-11-21T07:04:37Z |
 | [2026.11.11](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.11.11) | 0.28.0 | 2026-11-17T20:53:34Z |
 | [2026.11.10](https://hub.docker.com/r/vibepod/qwen/tags?name=2026.11.10) | 0.27.4 | 2026-11-15T18:49:58Z |
