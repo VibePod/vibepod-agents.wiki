@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-12-04T07:54:37Z
+Generated at: 2026-12-04T20:48:43Z
 
 ## Latest Versions
 
@@ -9,10 +9,10 @@ Generated at: 2026-12-04T07:54:37Z
 | --- | --- | --- | --- | --- |
 | [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.5.24 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-12-04T07:54:37Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 1.2.3 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-12-02T02:23:45Z |
-| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.336 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-12-04T07:54:37Z |
+| [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.337 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-12-04T20:48:43Z |
 | [cline](https://hub.docker.com/r/vibepod/cline) | [npm:cline](https://www.npmjs.com/package/cline) | 3.0.76 | [latest](https://hub.docker.com/r/vibepod/cline/tags?name=latest) | 2026-12-02T02:23:45Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.174.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-12-04T07:54:37Z |
-| [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.120 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-12-04T07:54:37Z |
+| [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.121 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-12-04T20:48:43Z |
 | [cursor](https://hub.docker.com/r/vibepod/cursor) | [script:https://cursor.com/install](https://cursor.com/install) | 2026.12.02-8b70b6c | [latest](https://hub.docker.com/r/vibepod/cursor/tags?name=latest) | 2026-12-03T07:14:32Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v3.2.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-12-04T07:54:37Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.2.2-rc.5 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-11-19T07:23:02Z |
@@ -159,6 +159,7 @@ Generated at: 2026-12-04T07:54:37Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.12.4](https://hub.docker.com/r/vibepod/claude/tags?name=2026.12.4) | v2.1.337 | 2026-12-04T20:48:43Z |
 | [2026.12.3](https://hub.docker.com/r/vibepod/claude/tags?name=2026.12.3) | v2.1.336 | 2026-12-04T07:54:37Z |
 | [2026.12.2](https://hub.docker.com/r/vibepod/claude/tags?name=2026.12.2) | v2.1.335 | 2026-12-03T07:14:32Z |
 | [2026.12.1](https://hub.docker.com/r/vibepod/claude/tags?name=2026.12.1) | v2.1.334 | 2026-12-02T02:23:45Z |
@@ -449,6 +450,7 @@ Generated at: 2026-12-04T07:54:37Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.12.4](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.12.4) | 1.0.121 | 2026-12-04T20:48:43Z |
 | [2026.12.3](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.12.3) | 1.0.120 | 2026-12-04T07:54:37Z |
 | [2026.12.2](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.12.2) | 1.0.119 | 2026-12-03T07:14:32Z |
 | [2026.12.1](https://hub.docker.com/r/vibepod/copilot/tags?name=2026.12.1) | 1.0.118 | 2026-12-02T02:23:45Z |
