@@ -1,19 +1,19 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-12-04T20:48:43Z
+Generated at: 2026-12-05T07:43:09Z
 
 ## Latest Versions
 
 | Container | Version Source | Agent Version | Latest Tag | Last Updated (UTC) |
 | --- | --- | --- | --- | --- |
-| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.5.24 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-12-04T07:54:37Z |
+| [agy](https://hub.docker.com/r/vibepod/agy) | [github:google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli/releases/latest) | 1.5.25 | [latest](https://hub.docker.com/r/vibepod/agy/tags?name=latest) | 2026-12-05T07:43:09Z |
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 1.2.3 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-12-02T02:23:45Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.337 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-12-04T20:48:43Z |
 | [cline](https://hub.docker.com/r/vibepod/cline) | [npm:cline](https://www.npmjs.com/package/cline) | 3.0.76 | [latest](https://hub.docker.com/r/vibepod/cline/tags?name=latest) | 2026-12-02T02:23:45Z |
 | [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.174.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-12-04T07:54:37Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.121 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-12-04T20:48:43Z |
-| [cursor](https://hub.docker.com/r/vibepod/cursor) | [script:https://cursor.com/install](https://cursor.com/install) | 2026.12.02-8b70b6c | [latest](https://hub.docker.com/r/vibepod/cursor/tags?name=latest) | 2026-12-03T07:14:32Z |
+| [cursor](https://hub.docker.com/r/vibepod/cursor) | [script:https://cursor.com/install](https://cursor.com/install) | 2026.12.04-3564be9 | [latest](https://hub.docker.com/r/vibepod/cursor/tags?name=latest) | 2026-12-05T07:43:09Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v3.2.1 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-12-04T07:54:37Z |
 | [dsh](https://hub.docker.com/r/vibepod/dsh) | [npm:@deepseek-ai/dsh](https://www.npmjs.com/package/@deepseek-ai/dsh) | 0.2.2-rc.5 | [latest](https://hub.docker.com/r/vibepod/dsh/tags?name=latest) | 2026-11-19T07:23:02Z |
 | [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.2.38 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-12-02T02:23:45Z |
@@ -33,6 +33,7 @@ Generated at: 2026-12-04T20:48:43Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.12.4](https://hub.docker.com/r/vibepod/agy/tags?name=2026.12.4) | 1.5.25 | 2026-12-05T07:43:09Z |
 | [2026.12.3](https://hub.docker.com/r/vibepod/agy/tags?name=2026.12.3) | 1.5.24 | 2026-12-04T07:54:37Z |
 | [2026.12.2](https://hub.docker.com/r/vibepod/agy/tags?name=2026.12.2) | 1.5.22 | 2026-12-03T07:14:32Z |
 | [2026.12.1](https://hub.docker.com/r/vibepod/agy/tags?name=2026.12.1) | 1.5.21 | 2026-12-02T02:23:45Z |
@@ -553,6 +554,7 @@ Generated at: 2026-12-04T20:48:43Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.12.3](https://hub.docker.com/r/vibepod/cursor/tags?name=2026.12.3) | 2026.12.04-3564be9 | 2026-12-05T07:43:09Z |
 | [2026.12.2](https://hub.docker.com/r/vibepod/cursor/tags?name=2026.12.2) | 2026.12.02-8b70b6c | 2026-12-03T07:14:32Z |
 | [2026.12.1](https://hub.docker.com/r/vibepod/cursor/tags?name=2026.12.1) | 2026.12.01-2cce722 | 2026-12-02T02:23:45Z |
 | [2026.11.9](https://hub.docker.com/r/vibepod/cursor/tags?name=2026.11.9) | 2026.11.22-e9042b2 | 2026-11-22T06:45:29Z |

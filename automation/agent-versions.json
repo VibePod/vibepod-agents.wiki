@@ -4496,11 +4496,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.24",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-04T07:54:37Z"
+        "agent_version": "1.5.25",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-05T07:43:09Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-05T07:43:09Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "1.5.25",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-12-04T07:54:37Z",
           "image_tag": "2026.12.3",
@@ -6534,11 +6540,17 @@
         }
       },
       "tracked": {
-        "agent_version": "2026.12.02-8b70b6c",
-        "image_tag": "2026.12.2",
-        "last_updated": "2026-12-03T07:14:32Z"
+        "agent_version": "2026.12.04-3564be9",
+        "image_tag": "2026.12.3",
+        "last_updated": "2026-12-05T07:43:09Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-05T07:43:09Z",
+          "image_tag": "2026.12.3",
+          "agent_version": "2026.12.04-3564be9",
+          "reason": "Upstream script:https://cursor.com/install updated"
+        },
         {
           "released_at": "2026-12-03T07:14:32Z",
           "image_tag": "2026.12.2",
