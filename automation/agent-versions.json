@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.337",
-        "image_tag": "2026.12.4",
-        "last_updated": "2026-12-04T20:48:43Z"
+        "agent_version": "v2.1.339",
+        "image_tag": "2026.12.5",
+        "last_updated": "2026-12-08T01:58:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-08T01:58:01Z",
+          "image_tag": "2026.12.5",
+          "agent_version": "v2.1.339",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-12-04T20:48:43Z",
           "image_tag": "2026.12.4",
@@ -1173,11 +1179,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.72.0",
-        "image_tag": "2026.12.2",
-        "last_updated": "2026-12-03T07:14:32Z"
+        "agent_version": "0.72.1",
+        "image_tag": "2026.12.3",
+        "last_updated": "2026-12-08T01:58:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-08T01:58:01Z",
+          "image_tag": "2026.12.3",
+          "agent_version": "0.72.1",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-12-03T07:14:32Z",
           "image_tag": "2026.12.2",
@@ -2988,11 +3000,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.121",
-        "image_tag": "2026.12.4",
-        "last_updated": "2026-12-04T20:48:43Z"
+        "agent_version": "1.0.122",
+        "image_tag": "2026.12.5",
+        "last_updated": "2026-12-08T01:58:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-08T01:58:01Z",
+          "image_tag": "2026.12.5",
+          "agent_version": "1.0.122",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-12-04T20:48:43Z",
           "image_tag": "2026.12.4",
@@ -5569,11 +5587,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.29.5",
-        "image_tag": "2026.12.4",
-        "last_updated": "2026-12-06T20:29:05Z"
+        "agent_version": "0.29.6",
+        "image_tag": "2026.12.5",
+        "last_updated": "2026-12-08T01:58:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-08T01:58:01Z",
+          "image_tag": "2026.12.5",
+          "agent_version": "0.29.6",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-12-06T20:29:05Z",
           "image_tag": "2026.12.4",
