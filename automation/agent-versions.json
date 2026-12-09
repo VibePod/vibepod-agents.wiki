@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.339",
-        "image_tag": "2026.12.5",
-        "last_updated": "2026-12-08T01:58:01Z"
+        "agent_version": "v2.1.340",
+        "image_tag": "2026.12.6",
+        "last_updated": "2026-12-09T11:17:38Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-09T11:17:38Z",
+          "image_tag": "2026.12.6",
+          "agent_version": "v2.1.340",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-12-08T01:58:01Z",
           "image_tag": "2026.12.5",
@@ -1179,11 +1185,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.72.1",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-08T01:58:01Z"
+        "agent_version": "0.73.0",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-09T11:17:38Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-09T11:17:38Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "0.73.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-12-08T01:58:01Z",
           "image_tag": "2026.12.3",
@@ -3631,11 +3643,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.174.0",
-        "image_tag": "2026.12.2",
-        "last_updated": "2026-12-04T07:54:37Z"
+        "agent_version": "0.175.0",
+        "image_tag": "2026.12.3",
+        "last_updated": "2026-12-09T11:17:38Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-09T11:17:38Z",
+          "image_tag": "2026.12.3",
+          "agent_version": "0.175.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-12-04T07:54:37Z",
           "image_tag": "2026.12.2",
@@ -4520,11 +4538,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.26",
-        "image_tag": "2026.12.5",
-        "last_updated": "2026-12-08T18:21:33Z"
+        "agent_version": "1.5.27",
+        "image_tag": "2026.12.6",
+        "last_updated": "2026-12-09T11:17:38Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-09T11:17:38Z",
+          "image_tag": "2026.12.6",
+          "agent_version": "1.5.27",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-12-08T18:21:33Z",
           "image_tag": "2026.12.5",
