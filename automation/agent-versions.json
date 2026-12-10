@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.341",
-        "image_tag": "2026.12.7",
-        "last_updated": "2026-12-10T02:58:47Z"
+        "agent_version": "v2.1.345",
+        "image_tag": "2026.12.8",
+        "last_updated": "2026-12-10T22:38:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-10T22:38:58Z",
+          "image_tag": "2026.12.8",
+          "agent_version": "v2.1.345",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-12-10T02:58:47Z",
           "image_tag": "2026.12.7",
@@ -3661,11 +3667,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.175.0",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-09T11:17:38Z"
+        "agent_version": "0.176.0",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-10T22:38:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-10T22:38:58Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "0.176.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-12-09T11:17:38Z",
           "image_tag": "2026.12.3",
@@ -4202,11 +4214,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.9.0",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-10T02:58:47Z"
+        "agent_version": "1.9.1",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-10T22:38:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-10T22:38:58Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "1.9.1",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-12-10T02:58:47Z",
           "image_tag": "2026.12.3",
@@ -4562,11 +4580,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.27",
-        "image_tag": "2026.12.6",
-        "last_updated": "2026-12-09T11:17:38Z"
+        "agent_version": "1.5.28",
+        "image_tag": "2026.12.7",
+        "last_updated": "2026-12-10T22:38:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-10T22:38:58Z",
+          "image_tag": "2026.12.7",
+          "agent_version": "1.5.28",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-12-09T11:17:38Z",
           "image_tag": "2026.12.6",
@@ -5653,11 +5677,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.29.8",
-        "image_tag": "2026.12.7",
-        "last_updated": "2026-12-10T02:58:47Z"
+        "agent_version": "0.29.9",
+        "image_tag": "2026.12.8",
+        "last_updated": "2026-12-10T22:38:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-10T22:38:58Z",
+          "image_tag": "2026.12.8",
+          "agent_version": "0.29.9",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-12-10T02:58:47Z",
           "image_tag": "2026.12.7",
@@ -6654,11 +6684,17 @@
         }
       },
       "tracked": {
-        "agent_version": "2026.12.04-3564be9",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-05T07:43:09Z"
+        "agent_version": "2026.12.10-bbb5732",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-10T22:38:58Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-10T22:38:58Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "2026.12.10-bbb5732",
+          "reason": "Upstream script:https://cursor.com/install updated"
+        },
         {
           "released_at": "2026-12-05T07:43:09Z",
           "image_tag": "2026.12.3",
