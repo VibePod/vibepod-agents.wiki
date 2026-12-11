@@ -2356,11 +2356,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v3.2.2",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-10T02:58:47Z"
+        "agent_version": "v3.2.3",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-11T15:02:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-11T15:02:45Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "v3.2.3",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-12-10T02:58:47Z",
           "image_tag": "2026.12.3",
@@ -3667,11 +3673,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.176.0",
-        "image_tag": "2026.12.4",
-        "last_updated": "2026-12-10T22:38:58Z"
+        "agent_version": "0.177.1",
+        "image_tag": "2026.12.5",
+        "last_updated": "2026-12-11T15:02:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-11T15:02:45Z",
+          "image_tag": "2026.12.5",
+          "agent_version": "0.177.1",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-12-10T22:38:58Z",
           "image_tag": "2026.12.4",
@@ -4580,11 +4592,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.28",
-        "image_tag": "2026.12.7",
-        "last_updated": "2026-12-10T22:38:58Z"
+        "agent_version": "1.5.29",
+        "image_tag": "2026.12.8",
+        "last_updated": "2026-12-11T15:02:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-11T15:02:45Z",
+          "image_tag": "2026.12.8",
+          "agent_version": "1.5.29",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-12-10T22:38:58Z",
           "image_tag": "2026.12.7",
@@ -5321,11 +5339,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v1.5.0",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-08T18:21:33Z"
+        "agent_version": "v1.6.0",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-11T15:02:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-11T15:02:45Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "v1.6.0",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-12-08T18:21:33Z",
           "image_tag": "2026.12.3",
@@ -6487,11 +6511,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v1.0.0",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-08T18:21:33Z"
+        "agent_version": "v1.0.2",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-11T15:02:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-11T15:02:45Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "v1.0.2",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-12-08T18:21:33Z",
           "image_tag": "2026.12.3",
@@ -6821,11 +6851,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.2026.12.02.08.21.stable_02",
-        "image_tag": "2026.12.2",
-        "last_updated": "2026-12-04T07:54:37Z"
+        "agent_version": "v0.2026.12.09.08.19.stable_01",
+        "image_tag": "2026.12.3",
+        "last_updated": "2026-12-11T15:02:45Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-11T15:02:45Z",
+          "image_tag": "2026.12.3",
+          "agent_version": "v0.2026.12.09.08.19.stable_01",
+          "reason": "Upstream redirect:https://app.warp.dev/download/agent-cli/artifact?os=linux&arch=x86_64 updated"
+        },
         {
           "released_at": "2026-12-04T07:54:37Z",
           "image_tag": "2026.12.2",
