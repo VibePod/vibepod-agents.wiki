@@ -3685,11 +3685,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.177.3",
-        "image_tag": "2026.12.6",
-        "last_updated": "2026-12-12T09:32:04Z"
+        "agent_version": "0.177.4",
+        "image_tag": "2026.12.7",
+        "last_updated": "2026-12-13T04:23:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-13T04:23:10Z",
+          "image_tag": "2026.12.7",
+          "agent_version": "0.177.4",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-12-12T09:32:04Z",
           "image_tag": "2026.12.6",
@@ -5194,11 +5200,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.4.13",
-        "image_tag": "2026.12.1",
-        "last_updated": "2026-12-03T07:14:32Z"
+        "agent_version": "0.4.14",
+        "image_tag": "2026.12.2",
+        "last_updated": "2026-12-13T04:23:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-13T04:23:10Z",
+          "image_tag": "2026.12.2",
+          "agent_version": "0.4.14",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-12-03T07:14:32Z",
           "image_tag": "2026.12.1",
@@ -5369,11 +5381,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v1.6.1",
-        "image_tag": "2026.12.5",
-        "last_updated": "2026-12-12T09:32:04Z"
+        "agent_version": "v1.7.0",
+        "image_tag": "2026.12.6",
+        "last_updated": "2026-12-13T04:23:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-13T04:23:10Z",
+          "image_tag": "2026.12.6",
+          "agent_version": "v1.7.0",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-12-12T09:32:04Z",
           "image_tag": "2026.12.5",
@@ -6559,11 +6577,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v1.0.2",
-        "image_tag": "2026.12.4",
-        "last_updated": "2026-12-11T15:02:45Z"
+        "agent_version": "v1.0.3",
+        "image_tag": "2026.12.5",
+        "last_updated": "2026-12-13T04:23:10Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-13T04:23:10Z",
+          "image_tag": "2026.12.5",
+          "agent_version": "v1.0.3",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-12-11T15:02:45Z",
           "image_tag": "2026.12.4",
