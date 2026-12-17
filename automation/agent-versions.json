@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.347",
-        "image_tag": "2026.12.10",
-        "last_updated": "2026-12-15T13:54:18Z"
+        "agent_version": "v2.1.351",
+        "image_tag": "2026.12.11",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.11",
+          "agent_version": "v2.1.351",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-12-15T13:54:18Z",
           "image_tag": "2026.12.10",
@@ -1209,11 +1215,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.73.0",
-        "image_tag": "2026.12.4",
-        "last_updated": "2026-12-09T11:17:38Z"
+        "agent_version": "0.74.0",
+        "image_tag": "2026.12.5",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.5",
+          "agent_version": "0.74.0",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-12-09T11:17:38Z",
           "image_tag": "2026.12.4",
@@ -2368,11 +2380,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v3.2.3",
-        "image_tag": "2026.12.4",
-        "last_updated": "2026-12-11T15:02:45Z"
+        "agent_version": "v3.2.4",
+        "image_tag": "2026.12.5",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.5",
+          "agent_version": "v3.2.4",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-12-11T15:02:45Z",
           "image_tag": "2026.12.4",
@@ -2837,11 +2855,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.2.3",
-        "image_tag": "2026.12.1",
-        "last_updated": "2026-12-02T02:23:45Z"
+        "agent_version": "1.3.0",
+        "image_tag": "2026.12.2",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.2",
+          "agent_version": "1.3.0",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-12-02T02:23:45Z",
           "image_tag": "2026.12.1",
@@ -3048,11 +3072,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.0.127",
-        "image_tag": "2026.12.9",
-        "last_updated": "2026-12-15T13:54:18Z"
+        "agent_version": "1.0.128",
+        "image_tag": "2026.12.10",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.10",
+          "agent_version": "1.0.128",
+          "reason": "Upstream npm:@github/copilot updated"
+        },
         {
           "released_at": "2026-12-15T13:54:18Z",
           "image_tag": "2026.12.9",
@@ -3697,11 +3727,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.177.4",
-        "image_tag": "2026.12.7",
-        "last_updated": "2026-12-13T04:23:10Z"
+        "agent_version": "0.178.0",
+        "image_tag": "2026.12.8",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.8",
+          "agent_version": "0.178.0",
+          "reason": "Upstream npm:@openai/codex updated"
+        },
         {
           "released_at": "2026-12-13T04:23:10Z",
           "image_tag": "2026.12.7",
@@ -4634,11 +4670,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.31",
-        "image_tag": "2026.12.10",
-        "last_updated": "2026-12-15T13:54:18Z"
+        "agent_version": "1.5.32",
+        "image_tag": "2026.12.11",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.11",
+          "agent_version": "1.5.32",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-12-15T13:54:18Z",
           "image_tag": "2026.12.10",
@@ -5785,11 +5827,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.30.1",
-        "image_tag": "2026.12.11",
-        "last_updated": "2026-12-15T13:54:18Z"
+        "agent_version": "0.30.5",
+        "image_tag": "2026.12.12",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.12",
+          "agent_version": "0.30.5",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-12-15T13:54:18Z",
           "image_tag": "2026.12.11",
@@ -6521,11 +6569,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.3.0-rc.2",
-        "image_tag": "2026.12.1",
-        "last_updated": "2026-12-14T14:00:34Z"
+        "agent_version": "0.3.0-rc.3",
+        "image_tag": "2026.12.2",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.2",
+          "agent_version": "0.3.0-rc.3",
+          "reason": "Upstream npm:@deepseek-ai/dsh updated"
+        },
         {
           "released_at": "2026-12-14T14:00:34Z",
           "image_tag": "2026.12.1",
@@ -6625,11 +6679,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v1.0.4",
-        "image_tag": "2026.12.6",
-        "last_updated": "2026-12-15T13:54:18Z"
+        "agent_version": "v1.0.6",
+        "image_tag": "2026.12.7",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.7",
+          "agent_version": "v1.0.6",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-12-15T13:54:18Z",
           "image_tag": "2026.12.6",
@@ -6795,11 +6855,17 @@
         }
       },
       "tracked": {
-        "agent_version": "3.0.76",
-        "image_tag": "2026.12.1",
-        "last_updated": "2026-12-02T02:23:45Z"
+        "agent_version": "3.0.77",
+        "image_tag": "2026.12.2",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.2",
+          "agent_version": "3.0.77",
+          "reason": "Upstream npm:cline updated"
+        },
         {
           "released_at": "2026-12-02T02:23:45Z",
           "image_tag": "2026.12.1",
@@ -6840,11 +6906,17 @@
         }
       },
       "tracked": {
-        "agent_version": "2026.12.14-b001b4d",
-        "image_tag": "2026.12.5",
-        "last_updated": "2026-12-15T13:54:18Z"
+        "agent_version": "2026.12.15-99da7c2",
+        "image_tag": "2026.12.6",
+        "last_updated": "2026-12-17T05:50:01Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T05:50:01Z",
+          "image_tag": "2026.12.6",
+          "agent_version": "2026.12.15-99da7c2",
+          "reason": "Upstream script:https://cursor.com/install updated"
+        },
         {
           "released_at": "2026-12-15T13:54:18Z",
           "image_tag": "2026.12.5",
