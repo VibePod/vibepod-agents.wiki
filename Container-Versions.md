@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-12-17T05:50:01Z
+Generated at: 2026-12-17T13:00:12Z
 
 ## Latest Versions
 
@@ -19,12 +19,12 @@ Generated at: 2026-12-17T05:50:01Z
 | [freebuff](https://hub.docker.com/r/vibepod/freebuff) | [npm:freebuff](https://www.npmjs.com/package/freebuff) | 0.2.39 | [latest](https://hub.docker.com/r/vibepod/freebuff/tags?name=latest) | 2026-12-12T09:32:04Z |
 | [gemini](https://hub.docker.com/r/vibepod/gemini) | [npm:@google/gemini-cli](https://www.npmjs.com/package/@google/gemini-cli) | 0.74.0 | [latest](https://hub.docker.com/r/vibepod/gemini/tags?name=latest) | 2026-12-17T05:50:01Z |
 | [hermes](https://hub.docker.com/r/vibepod/hermes) | [pypi:hermes-agent](https://pypi.org/project/hermes-agent/) | v1.0.6 | [latest](https://hub.docker.com/r/vibepod/hermes/tags?name=latest) | 2026-12-17T05:50:01Z |
-| [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v1.9.0 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-12-15T13:54:18Z |
+| [jcode](https://hub.docker.com/r/vibepod/jcode) | [github:1jehuang/jcode](https://github.com/1jehuang/jcode/releases/latest) | v1.10.0 | [latest](https://hub.docker.com/r/vibepod/jcode/tags?name=latest) | 2026-12-17T13:00:12Z |
 | [junie](https://hub.docker.com/r/vibepod/junie) | [npm:@jetbrains/junie](https://www.npmjs.com/package/@jetbrains/junie) | 3110.7.0 | [latest](https://hub.docker.com/r/vibepod/junie/tags?name=latest) | 2026-11-03T06:32:58Z |
 | [opencode](https://hub.docker.com/r/vibepod/opencode) | [npm:opencode-ai](https://www.npmjs.com/package/opencode-ai) | 1.19.6 | [latest](https://hub.docker.com/r/vibepod/opencode/tags?name=latest) | 2026-11-17T07:53:09Z |
 | [pi](https://hub.docker.com/r/vibepod/pi) | [npm:@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | 1.10.0 | [latest](https://hub.docker.com/r/vibepod/pi/tags?name=latest) | 2026-12-12T09:32:04Z |
 | [qwen](https://hub.docker.com/r/vibepod/qwen) | [npm:@qwen-code/qwen-code](https://www.npmjs.com/package/@qwen-code/qwen-code) | 0.30.5 | [latest](https://hub.docker.com/r/vibepod/qwen/tags?name=latest) | 2026-12-17T05:50:01Z |
-| [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.4.14 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-12-13T04:23:10Z |
+| [tau](https://hub.docker.com/r/vibepod/tau) | [pypi:tau-ai](https://pypi.org/project/tau-ai/) | 0.4.15 | [latest](https://hub.docker.com/r/vibepod/tau/tags?name=latest) | 2026-12-17T13:00:12Z |
 | [warp](https://hub.docker.com/r/vibepod/warp) | [redirect:https://app.warp.dev/download/agent-cli/artifact?os=linux&arch=x86_64](https://app.warp.dev/download/agent-cli/artifact?os=linux&arch=x86_64) | v0.2026.12.09.08.19.stable_01 | [latest](https://hub.docker.com/r/vibepod/warp/tags?name=latest) | 2026-12-11T15:02:45Z |
 
 ## Release History
@@ -861,6 +861,7 @@ Generated at: 2026-12-17T05:50:01Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.12.9](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.12.9) | v1.10.0 | 2026-12-17T13:00:12Z |
 | [2026.12.8](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.12.8) | v1.9.0 | 2026-12-15T13:54:18Z |
 | [2026.12.7](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.12.7) | v1.8.0 | 2026-12-14T14:00:34Z |
 | [2026.12.6](https://hub.docker.com/r/vibepod/jcode/tags?name=2026.12.6) | v1.7.0 | 2026-12-13T04:23:10Z |
@@ -1183,6 +1184,7 @@ Generated at: 2026-12-17T05:50:01Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.12.3](https://hub.docker.com/r/vibepod/tau/tags?name=2026.12.3) | 0.4.15 | 2026-12-17T13:00:12Z |
 | [2026.12.2](https://hub.docker.com/r/vibepod/tau/tags?name=2026.12.2) | 0.4.14 | 2026-12-13T04:23:10Z |
 | [2026.12.1](https://hub.docker.com/r/vibepod/tau/tags?name=2026.12.1) | 0.4.13 | 2026-12-03T07:14:32Z |
 | [2026.11.4](https://hub.docker.com/r/vibepod/tau/tags?name=2026.11.4) | 0.4.12 | 2026-11-21T19:13:51Z |

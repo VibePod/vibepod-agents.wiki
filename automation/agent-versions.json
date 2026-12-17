@@ -5260,11 +5260,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.4.14",
-        "image_tag": "2026.12.2",
-        "last_updated": "2026-12-13T04:23:10Z"
+        "agent_version": "0.4.15",
+        "image_tag": "2026.12.3",
+        "last_updated": "2026-12-17T13:00:12Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T13:00:12Z",
+          "image_tag": "2026.12.3",
+          "agent_version": "0.4.15",
+          "reason": "Upstream pypi:tau-ai updated"
+        },
         {
           "released_at": "2026-12-13T04:23:10Z",
           "image_tag": "2026.12.2",
@@ -5441,11 +5447,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v1.9.0",
-        "image_tag": "2026.12.8",
-        "last_updated": "2026-12-15T13:54:18Z"
+        "agent_version": "v1.10.0",
+        "image_tag": "2026.12.9",
+        "last_updated": "2026-12-17T13:00:12Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T13:00:12Z",
+          "image_tag": "2026.12.9",
+          "agent_version": "v1.10.0",
+          "reason": "Upstream github:1jehuang/jcode updated"
+        },
         {
           "released_at": "2026-12-15T13:54:18Z",
           "image_tag": "2026.12.8",
