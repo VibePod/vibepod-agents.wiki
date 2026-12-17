@@ -21,11 +21,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v2.1.351",
-        "image_tag": "2026.12.11",
-        "last_updated": "2026-12-17T05:50:01Z"
+        "agent_version": "v2.1.352",
+        "image_tag": "2026.12.12",
+        "last_updated": "2026-12-17T22:02:30Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T22:02:30Z",
+          "image_tag": "2026.12.12",
+          "agent_version": "v2.1.352",
+          "reason": "Upstream github:anthropics/claude-code updated"
+        },
         {
           "released_at": "2026-12-17T05:50:01Z",
           "image_tag": "2026.12.11",
@@ -1215,11 +1221,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.74.0",
-        "image_tag": "2026.12.5",
-        "last_updated": "2026-12-17T05:50:01Z"
+        "agent_version": "0.74.1",
+        "image_tag": "2026.12.6",
+        "last_updated": "2026-12-17T22:02:30Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T22:02:30Z",
+          "image_tag": "2026.12.6",
+          "agent_version": "0.74.1",
+          "reason": "Upstream npm:@google/gemini-cli updated"
+        },
         {
           "released_at": "2026-12-17T05:50:01Z",
           "image_tag": "2026.12.5",
@@ -4670,11 +4682,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.5.32",
-        "image_tag": "2026.12.11",
-        "last_updated": "2026-12-17T05:50:01Z"
+        "agent_version": "1.6.0",
+        "image_tag": "2026.12.12",
+        "last_updated": "2026-12-17T22:02:30Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T22:02:30Z",
+          "image_tag": "2026.12.12",
+          "agent_version": "1.6.0",
+          "reason": "Upstream github:google-antigravity/antigravity-cli updated"
+        },
         {
           "released_at": "2026-12-17T05:50:01Z",
           "image_tag": "2026.12.11",
@@ -5839,11 +5857,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.30.5",
-        "image_tag": "2026.12.12",
-        "last_updated": "2026-12-17T05:50:01Z"
+        "agent_version": "0.30.6",
+        "image_tag": "2026.12.13",
+        "last_updated": "2026-12-17T22:02:30Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T22:02:30Z",
+          "image_tag": "2026.12.13",
+          "agent_version": "0.30.6",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-12-17T05:50:01Z",
           "image_tag": "2026.12.12",
@@ -7067,11 +7091,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v0.2026.12.09.08.19.stable_01",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-11T15:02:45Z"
+        "agent_version": "v0.2026.12.16.08.18.stable_00",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-17T22:02:30Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-17T22:02:30Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "v0.2026.12.16.08.18.stable_00",
+          "reason": "Upstream redirect:https://app.warp.dev/download/agent-cli/artifact?os=linux&arch=x86_64 updated"
+        },
         {
           "released_at": "2026-12-11T15:02:45Z",
           "image_tag": "2026.12.3",
