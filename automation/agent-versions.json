@@ -2392,11 +2392,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v3.2.4",
-        "image_tag": "2026.12.5",
-        "last_updated": "2026-12-17T05:50:01Z"
+        "agent_version": "v3.2.5",
+        "image_tag": "2026.12.6",
+        "last_updated": "2026-12-18T12:42:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-18T12:42:29Z",
+          "image_tag": "2026.12.6",
+          "agent_version": "v3.2.5",
+          "reason": "Upstream github:mistralai/mistral-vibe updated"
+        },
         {
           "released_at": "2026-12-17T05:50:01Z",
           "image_tag": "2026.12.5",
@@ -6611,11 +6617,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.3.0-rc.3",
-        "image_tag": "2026.12.2",
-        "last_updated": "2026-12-17T05:50:01Z"
+        "agent_version": "0.3.0-rc.4",
+        "image_tag": "2026.12.3",
+        "last_updated": "2026-12-18T12:42:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-18T12:42:29Z",
+          "image_tag": "2026.12.3",
+          "agent_version": "0.3.0-rc.4",
+          "reason": "Upstream npm:@deepseek-ai/dsh updated"
+        },
         {
           "released_at": "2026-12-17T05:50:01Z",
           "image_tag": "2026.12.2",
@@ -6721,11 +6733,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v1.0.6",
-        "image_tag": "2026.12.7",
-        "last_updated": "2026-12-17T05:50:01Z"
+        "agent_version": "v1.0.7",
+        "image_tag": "2026.12.8",
+        "last_updated": "2026-12-18T12:42:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-18T12:42:29Z",
+          "image_tag": "2026.12.8",
+          "agent_version": "v1.0.7",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-12-17T05:50:01Z",
           "image_tag": "2026.12.7",
