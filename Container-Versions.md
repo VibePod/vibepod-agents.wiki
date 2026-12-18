@@ -1,7 +1,7 @@
 # Container Versions
 
 This file is generated from `automation/agent-versions.json`.
-Generated at: 2026-12-17T22:02:30Z
+Generated at: 2026-12-18T05:19:43Z
 
 ## Latest Versions
 
@@ -11,7 +11,7 @@ Generated at: 2026-12-17T22:02:30Z
 | [auggie](https://hub.docker.com/r/vibepod/auggie) | [npm:@augmentcode/auggie](https://www.npmjs.com/package/@augmentcode/auggie) | 1.3.0 | [latest](https://hub.docker.com/r/vibepod/auggie/tags?name=latest) | 2026-12-17T05:50:01Z |
 | [claude](https://hub.docker.com/r/vibepod/claude) | [github:anthropics/claude-code](https://github.com/anthropics/claude-code/releases/latest) | v2.1.352 | [latest](https://hub.docker.com/r/vibepod/claude/tags?name=latest) | 2026-12-17T22:02:30Z |
 | [cline](https://hub.docker.com/r/vibepod/cline) | [npm:cline](https://www.npmjs.com/package/cline) | 3.0.77 | [latest](https://hub.docker.com/r/vibepod/cline/tags?name=latest) | 2026-12-17T05:50:01Z |
-| [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.178.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-12-17T05:50:01Z |
+| [codex](https://hub.docker.com/r/vibepod/codex) | [npm:@openai/codex](https://www.npmjs.com/package/@openai/codex) | 0.179.0 | [latest](https://hub.docker.com/r/vibepod/codex/tags?name=latest) | 2026-12-18T05:19:43Z |
 | [copilot](https://hub.docker.com/r/vibepod/copilot) | [npm:@github/copilot](https://www.npmjs.com/package/@github/copilot) | 1.0.128 | [latest](https://hub.docker.com/r/vibepod/copilot/tags?name=latest) | 2026-12-17T05:50:01Z |
 | [cursor](https://hub.docker.com/r/vibepod/cursor) | [script:https://cursor.com/install](https://cursor.com/install) | 2026.12.15-99da7c2 | [latest](https://hub.docker.com/r/vibepod/cursor/tags?name=latest) | 2026-12-17T05:50:01Z |
 | [devstral](https://hub.docker.com/r/vibepod/devstral) | [github:mistralai/mistral-vibe](https://github.com/mistralai/mistral-vibe/releases/latest) | v3.2.4 | [latest](https://hub.docker.com/r/vibepod/devstral/tags?name=latest) | 2026-12-17T05:50:01Z |
@@ -379,6 +379,7 @@ Generated at: 2026-12-17T22:02:30Z
 
 | Image Tag | Agent Version | Released At (UTC) |
 | --- | --- | --- |
+| [2026.12.9](https://hub.docker.com/r/vibepod/codex/tags?name=2026.12.9) | 0.179.0 | 2026-12-18T05:19:43Z |
 | [2026.12.8](https://hub.docker.com/r/vibepod/codex/tags?name=2026.12.8) | 0.178.0 | 2026-12-17T05:50:01Z |
 | [2026.12.7](https://hub.docker.com/r/vibepod/codex/tags?name=2026.12.7) | 0.177.4 | 2026-12-13T04:23:10Z |
 | [2026.12.6](https://hub.docker.com/r/vibepod/codex/tags?name=2026.12.6) | 0.177.3 | 2026-12-12T09:32:04Z |
