@@ -2885,11 +2885,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.3.0",
-        "image_tag": "2026.12.2",
-        "last_updated": "2026-12-17T05:50:01Z"
+        "agent_version": "1.3.1",
+        "image_tag": "2026.12.3",
+        "last_updated": "2026-12-20T04:57:27Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-20T04:57:27Z",
+          "image_tag": "2026.12.3",
+          "agent_version": "1.3.1",
+          "reason": "Upstream npm:@augmentcode/auggie updated"
+        },
         {
           "released_at": "2026-12-17T05:50:01Z",
           "image_tag": "2026.12.2",
@@ -5917,11 +5923,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.30.6",
-        "image_tag": "2026.12.13",
-        "last_updated": "2026-12-17T22:02:30Z"
+        "agent_version": "0.30.8",
+        "image_tag": "2026.12.14",
+        "last_updated": "2026-12-20T04:57:27Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-20T04:57:27Z",
+          "image_tag": "2026.12.14",
+          "agent_version": "0.30.8",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-12-17T22:02:30Z",
           "image_tag": "2026.12.13",
