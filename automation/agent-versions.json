@@ -6865,11 +6865,17 @@
         }
       },
       "tracked": {
-        "agent_version": "v1.0.8",
-        "image_tag": "2026.12.9",
-        "last_updated": "2026-12-20T12:11:53Z"
+        "agent_version": "v1.1.0",
+        "image_tag": "2026.12.10",
+        "last_updated": "2026-12-23T22:54:52Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-23T22:54:52Z",
+          "image_tag": "2026.12.10",
+          "agent_version": "v1.1.0",
+          "reason": "Upstream github:NousResearch/hermes-agent updated"
+        },
         {
           "released_at": "2026-12-20T12:11:53Z",
           "image_tag": "2026.12.9",
@@ -7104,11 +7110,17 @@
         }
       },
       "tracked": {
-        "agent_version": "2026.12.15-99da7c2",
-        "image_tag": "2026.12.6",
-        "last_updated": "2026-12-17T05:50:01Z"
+        "agent_version": "2026.12.23-045d656",
+        "image_tag": "2026.12.7",
+        "last_updated": "2026-12-23T22:54:52Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-23T22:54:52Z",
+          "image_tag": "2026.12.7",
+          "agent_version": "2026.12.23-045d656",
+          "reason": "Upstream script:https://cursor.com/install updated"
+        },
         {
           "released_at": "2026-12-17T05:50:01Z",
           "image_tag": "2026.12.6",
