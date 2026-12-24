@@ -5995,11 +5995,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.31.0",
-        "image_tag": "2026.12.16",
-        "last_updated": "2026-12-22T13:58:13Z"
+        "agent_version": "0.31.1",
+        "image_tag": "2026.12.17",
+        "last_updated": "2026-12-24T13:50:38Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-24T13:50:38Z",
+          "image_tag": "2026.12.17",
+          "agent_version": "0.31.1",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-12-22T13:58:13Z",
           "image_tag": "2026.12.16",
