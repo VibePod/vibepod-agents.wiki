@@ -4394,11 +4394,17 @@
         }
       },
       "tracked": {
-        "agent_version": "1.11.0",
-        "image_tag": "2026.12.6",
-        "last_updated": "2026-12-22T00:32:52Z"
+        "agent_version": "1.12.0",
+        "image_tag": "2026.12.7",
+        "last_updated": "2026-12-25T22:52:35Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-25T22:52:35Z",
+          "image_tag": "2026.12.7",
+          "agent_version": "1.12.0",
+          "reason": "Upstream npm:@earendil-works/pi-coding-agent updated"
+        },
         {
           "released_at": "2026-12-22T00:32:52Z",
           "image_tag": "2026.12.6",
