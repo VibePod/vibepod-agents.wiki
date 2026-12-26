@@ -6001,11 +6001,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.31.1",
-        "image_tag": "2026.12.17",
-        "last_updated": "2026-12-24T13:50:38Z"
+        "agent_version": "0.32.0",
+        "image_tag": "2026.12.18",
+        "last_updated": "2026-12-26T12:59:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-26T12:59:29Z",
+          "image_tag": "2026.12.18",
+          "agent_version": "0.32.0",
+          "reason": "Upstream npm:@qwen-code/qwen-code updated"
+        },
         {
           "released_at": "2026-12-24T13:50:38Z",
           "image_tag": "2026.12.17",
@@ -6773,11 +6779,17 @@
         }
       },
       "tracked": {
-        "agent_version": "0.3.0-rc.4",
-        "image_tag": "2026.12.3",
-        "last_updated": "2026-12-18T12:42:29Z"
+        "agent_version": "0.3.0-rc.5",
+        "image_tag": "2026.12.4",
+        "last_updated": "2026-12-26T12:59:29Z"
       },
       "release_history": [
+        {
+          "released_at": "2026-12-26T12:59:29Z",
+          "image_tag": "2026.12.4",
+          "agent_version": "0.3.0-rc.5",
+          "reason": "Upstream npm:@deepseek-ai/dsh updated"
+        },
         {
           "released_at": "2026-12-18T12:42:29Z",
           "image_tag": "2026.12.3",
